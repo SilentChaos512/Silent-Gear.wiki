@@ -2,7 +2,7 @@ Silent Gear allows additional tool/armor materials to be defined with JSON files
 
 If you add a file with the same name as an existing material (main_iron.json, for example), you can override properties of the material. You only need to include the data you want to change when overriding.
 
-**This was written for preview build 3 on Minecraft 1.12.2.** It is likely things will change in 1.13, thanks it part to the removal of metadata from most items. If I have not updated this, go bug me on my **Discord server** (https://discord.gg/gh84eWK)
+**This was written for preview build 3 on Minecraft 1.12.2.** It is likely things will change in 1.13, thanks in part to the removal of metadata from most items. If I have not updated this, go bug me on my **Discord server** (https://discord.gg/gh84eWK)
 
 # How Stats Work
 
