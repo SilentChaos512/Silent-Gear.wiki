@@ -1,10 +1,16 @@
 Silent Gear allows additional tool/armor materials to be defined with JSON files. Place the files in `config/silentchaos512/silentgear/materials`. The file name must be in the form `type_name.json`, where `type` is the part type (main, rod, tip, bowstring, etc.) and `name` is your choice, but try to _make it unique so it does not override another part_.
 
-If you add a file with the same name as an existing material (main_iron.json, for example), you can override properties of the material. You only need to include the data you want to change when overriding.
+If you add a file with the same name as an existing material (main_iron.json, for example), you can override properties of the material. You only need to include the data you want to change when overriding. Also see the [material overrides page](https://github.com/SilentChaos512/Silent-Gear/wiki/Material-Overrides).
 
-**This was written for preview build 3 on Minecraft 1.12.2.** It is likely things will change in 1.13, thanks in part to the removal of metadata from most items. If I have not updated this, go bug me on my **Discord server** (https://discord.gg/gh84eWK)
+**Updated for 0.2.0 on Minecraft 1.12.2.** If something seems off, go bug me on my **Discord server** (https://discord.gg/gh84eWK).
+
+## Where are the files?
+
+Pre-defined materials from Silent Gear can be found [here](https://github.com/SilentChaos512/Silent-Gear/tree/1.12/src/main/resources/assets/silentgear/materials), or in the JAR file on the same path. **Copying from GitHub is recommended**, as those files will be up-to-date. Silent's Gems will have its materials in a similar location.
 
 # How Stats Work
+
+Full list of stats and more details here: https://github.com/SilentChaos512/Silent-Gear/wiki/Stats
 
 Stats are calculated with a modifier system (the `stats` array in the JSON files). Modifiers have a value and an operator. The operator is often omitted in mains, and it defaults to `AVG`. When an item calculates it stats, it collects all the modifiers from all its parts and applies them in the order of operations (which is a bit different than you may expect).
 
@@ -23,7 +29,12 @@ Here are some simple, if slightly silly examples. In most cases, you will want t
 
 ### Note On Textures
 
-I have not tested this yet, but it should be possible to add unique textures for user-defined materials. A resource pack might work for this purpose. Otherwise, I guess modifying the JAR file would be the only way. But for most purposes, recolored iron should be fine.
+I have not tested this yet, but it should be possible to add unique textures for user-defined materials. A resource pack might work for this purpose. Otherwise, I guess modifying the JAR file would be the only way. But for most purposes, recolored existing "white" textures should be fine (see next section).
+
+### Recommended Texture Suffixes
+* main, rod, tip: "iron"
+* grip: "wool"
+* binding: "generic"
 
 ### Mains (Tool Heads and Armor)
 
@@ -33,6 +44,7 @@ main_red.json
     "type": "main",
     "stats": [
         {"name": "durability",      "value":  999},
+        {"name": "armor_durability","value":   99},
         {"name": "enchantability",  "value":   30},
         {"name": "harvest_level",   "value":    1},
         {"name": "harvest_speed",   "value":   20},
@@ -143,3 +155,9 @@ tip_dirt.json
     }
 }
 ```
+
+### Others
+
+Other part types will be more or less identical, so I won't give specific examples. Check the link under the "Where are the files?" section near the top if you need something more specific. Otherwise, just change the `type` field to the appropriate type, like "grip" or "binding".
+
+**Note:** As of 0.2.0, there are no binding materials defined by the mod. They can only be added as custom parts. If you want to require bindings in tool recipes, see the [equipment overrides](https://github.com/SilentChaos512/Silent-Gear/wiki/Equipment-Overrides) page.
