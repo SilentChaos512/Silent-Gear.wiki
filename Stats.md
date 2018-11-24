@@ -17,6 +17,7 @@ List updated for version 0.2.0, includes Silent's Gems. Includes the **identifie
   * Chestplate = 16
   * Leggings = 15
   * Boots = 13
+For reference, iron armor is 15 and diamond is 33.
 * **Repair Efficiency** (`repair_efficiency`) (defaults to 1) - Multiplier for durability restored when repairing the item, both in anvils and quick repair (crafting grid repairs). Most tools have a repair efficiency base modifier listed in their JSON file, but most are just default (shovels being a notable exception, with 2x repair efficiency). Some upgrade parts boost repair efficiency.
 * **Enchantability** (`enchantability`) - Item enchantability, affects what enchantments (and level of enchantment) you could get out of an enchanting table, just like vanilla Minecraft.
 * **Rarity** (`rarity`) - Affects a couple of things, most notably **synergy calculations**. Main materials with similar rarities will mix together better, producing higher stat bonuses. Also affects name color.
