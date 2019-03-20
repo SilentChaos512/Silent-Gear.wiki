@@ -1,10 +1,12 @@
+**Note**: _This feature is no longer available as of Minecraft 1.13.2_.
+
 Gear classes (tools, weapons, and armor) have many of their properties defined in JSON files. Like materials, these can be overridden in the config folder. To override, make a copy of the JSON, place it in `config/silentchaos512/silentgear/equipment`, and modify it. There are currently three main objects in the file, `modifiers`, `base_modifiers`, and `crafting`.
 
 _This page was written around the release of 0.2.0 for Minecraft 1.12.2. If something seems wrong, message me somewhere (like my Discord server: https://discord.gg/gh84eWK)._
 
 ## Where are the files?
 
-Equipment JSONs can be found [here](https://github.com/SilentChaos512/Silent-Gear/tree/1.12/src/main/resources/assets/silentgear/equipment) (remind me to update the link in 1.13...) or in the assets folder in the JAR (data folder in 1.13?)
+Equipment JSONs can be found [here](https://github.com/SilentChaos512/Silent-Gear/tree/1.12/src/main/resources/assets/silentgear/equipment) or in the assets folder in the JAR
 
 # File Structure
 
