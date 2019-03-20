@@ -1,0 +1,68 @@
+# Introduction
+
+Gear parts are items which as used to construct Silent Gear tools, weapons, and armor. There are a few different types of parts. The most notable are **mains**, which are used to craft tool heads and are typically the sole part used to craft armor. Other types include rods, grips, bindings, bowstrings, and tip upgrades. See the part types page (under Related Pages below) for a complete list.
+
+## Related Pages
+
+* [Part Types](https://github.com/SilentChaos512/Silent-Gear/wiki/Part-Types)
+* [Stats](https://github.com/SilentChaos512/Silent-Gear/wiki/Stats)
+* [Traits](https://github.com/SilentChaos512/Silent-Gear/wiki/Traits)
+* [Old page for user-defined parts in 1.12.2](https://github.com/SilentChaos512/Silent-Gear/wiki/User-Defined-Materials-(Custom-Parts))
+
+## Stat and Traits
+
+Parts have a set of **stat modifiers** and **traits**. When a tool, weapon, or armor item (collectively called "gear items") is crafted, its stats and traits are based on the stats and traits of **all the parts it was made with**, including upgrades that were added later on. Stats and traits are "recalculated" occasionally, typically when the item is modified or damaged past a certain point. Other events may trigger recalculations as well.
+
+> In the JSON files, stat modifiers are in the `stats` array, and traits are in the `traits` array. These arrays may contain any number of objects, or may be left empty.
+
+## Crafting Items (Materials)
+
+Parts are associated with certain items, sometimes called their **crafting items**, or **materials**. Parts can be defined with both a "normal" and "small" crafting item, but only the normal one is currently used. Crafting items can specify both a specific item and a tag (ore dictionary entry in 1.12.2). Only one of the two is required, but both may be set.
+
+> In the JSON files, crafting items are specified inside the `crafting_items` object. The `normal` object inside this one is **required**, while the `small` object is not.
+
+## Textures (Display Properties)
+
+The appearance of parts are controlled in the JSON files as well. Parts can optionally have their own unique textures. A few "generic" textures are included for custom parts to make use of.
+
+In Minecraft 1.13.2, the object is called `textures`. In 1.12.2, it is called `display`. This object can contain a variable number of objects which let you set different properties per gear type. An `all` object should be included in all part files. This will apply to an gear item without more specific settings. Another commonly used object is `armor` which will override for all armor types. You can also have objects for specific gear types, though this is rarely needed.
+
+### Picking Textures
+
+Silent Gear separates texture paths into two parts, domain and suffix (this is because the actual path to the texture is more complex, but the gear and part type determine the rest). The domain will typically be `silentgear`. A few textures are included specifically for custom parts. These are gray-scale textures which you can apply a color to. The `generic_hc` are "high contrast" textures which tend to make shiny-looking items. `generic_lc` is "low contrast" and looks duller. `iron` is also suitable for custom parts, and lands somewhere between the "hc" and "lc" textures.
+
+Available textures:
+
+* main: generic_hc, generic_lc, or iron
+* rod: generic_hc, generic_lc, or iron
+* tip: iron
+* grip: wool
+* binding: generic
+
+### Notes on Models
+
+Silent Gear uses dynamic, multi-layer models for rendering tools. These models are considerably slower than normal vanilla models due to their complexity, but are reasonably well-optimized for what they are. Performance is at least on par with similar mods. Still, having a large number (as in many dozens or even hundreds) of tools (or tool heads in 1.12.2) on-screen will hit FPS pretty hard.
+
+In Minecraft 1.13.2, at time of writing (version 1.0.5), Forge is still missing a chunk of its model system. Tools are using temporary models which do not render all parts and cannot use custom textures. I am aware of this and there is nothing I can do until Forge finishes their update. On the plus side, these models are probably much easier on your FPS! Maybe I'll make them a feature?
+
+# Adding Parts
+
+Silent Gear allows users to add additional parts using JSON files. These parts can reference any item, tag (1.13+), or ore dictionary entry (1.12.2) from any mod. You can fully customize their stats and traits as well. The file format and the location the files need to be differ between Minecraft 1.13.2 and 1.12.2, so make sure to read the correct section!
+
+For examples, your can browse builtin parts here: [1.13.2](https://github.com/SilentChaos512/Silent-Gear/tree/1.13/src/main/resources/data/silentgear/silentgear/parts) | [1.12.2](https://github.com/SilentChaos512/Silent-Gear/tree/1.12/src/main/resources/assets/silentgear/materials)
+
+## Minecraft 1.13.2 and Higher
+
+Parts can be added with data packs. This means adding additional part could be as simple as downloading a ZIP file and placing it in your world's data pack folder. Of course, you can also create and distribute these files yourself.
+
+To create new parts, place the JSON files in `data/*/silentgear/parts`, where `*` is the namespace of your data pack. Choose a unique namespace to prevent accidentally overriding other parts. You can further organize your files into folder if you like. Silent Gear has a folder for each part type, as you can see [here](https://github.com/SilentChaos512/Silent-Gear/tree/1.13/src/main/resources/data/silentgear/silentgear/parts).
+
+If your goal is to **override existing parts**, place the files in the same path in your data pack as the original file. For example, to override iron mains, you would place your modified file at `data/silentgear/silentgear/parts/main/iron.json` (yes, there is a "silentgear" folder inside a "silentgear" folder, that is NOT a mistake).
+
+Parts are intended to sync with clients when connecting to a server. When hosting a dedicated server, simply add the data pack to the server. Clients should download any relevant information when connecting. At time of writing (version 1.0.5), this does not work quite as intended. Clients will receive part information, but it comes in too late and tooltips may not update. Players can still craft and use gear items correctly.
+
+## Minecraft 1.12.2
+
+Parts are added in the config folder. All part files should be placed in `config/silentchaos512/silentgear/materials`. Files should be named `type_name.json`, where `type` is the part type and `name` is a unique name to identify the part.
+
+In order for clients to see parts correctly, the client must have an exact copy of the part files on the server. No data is sent from the server to the client.
