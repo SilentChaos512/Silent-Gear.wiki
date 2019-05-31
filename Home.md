@@ -1,1 +1,34 @@
-Welcome to the Silent-Gear wiki!
+Welcome to the Silent-Gear wiki! Below are **two sections**, one with pages that should be useful for **those just playing** with the mod, the other for **those who are creating a mod/data pack**.
+
+# For Players
+
+* [Blueprint Package](https://github.com/SilentChaos512/Silent-Gear/wiki/Blueprint-Package) - You may have spawned with this
+* [Crafting Station](https://github.com/SilentChaos512/Silent-Gear/wiki/Crafting-Station) - A slightly better crafting table
+* [Grades](https://github.com/SilentChaos512/Silent-Gear/wiki/Grades) - Grading and the part analyzer
+* [Stats](https://github.com/SilentChaos512/Silent-Gear/wiki/Stats) - I recommend players at least skim over the list of stats
+* [Synergy](https://github.com/SilentChaos512/Silent-Gear/wiki/Synergy) - Mixing parts for additional bonuses
+* [Supercharger](https://github.com/SilentChaos512/SilentGems/wiki/Supercharger-(SGear)) (_Silent's Gems_) - Supercharging parts greatly increases their stats
+* [Traits](https://github.com/SilentChaos512/Silent-Gear/wiki/Traits) - Those things that many parts have
+
+# For Pack Makers
+
+Pages useful for anyone creating a mod pack or data pack. Remember to **check the log file** if things are not working out! If Silent Gear is unable to read a file you created, it will tell you _why_ it failed, giving you clues of how to fix it.
+
+* [Gear Parts](https://github.com/SilentChaos512/Silent-Gear/wiki/Gear-Parts) - Add new parts/materials which can be used to craft tools and armor
+    * Older Page for 1.12.2 can be found [here](https://github.com/SilentChaos512/Silent-Gear/wiki/User-Defined-Materials-(Custom-Parts)) - While the new page covers version differences, this one was written before 1.13.
+* [Equipment Overrides](https://github.com/SilentChaos512/Silent-Gear/wiki/Equipment-Overrides) (_1.12.2 only_) - Customize base properties of gear
+* [Stats](https://github.com/SilentChaos512/Silent-Gear/wiki/Stats) - All the nitty-gritty details
+
+# When Something Goes Wrong...
+
+## Check Your Logs!
+
+Because it's worth saying a second time. The logs will give you clues when something fails. Don't forget to _load a world first_ in 1.13+, as most files are loaded after the world starts loading, same as other data pack resources.
+
+Silent Gear should never crash (keyword being _should_) because of malformed JSON files. Such files will either be ignored or partially loaded, to whatever extent the mod is able to do so.
+
+### Or If All Else Fails...
+
+You can ask me on my Discord server: https://discord.gg/gh84eWK. I don't accept private messages, but you will get a response to questions in the `#silent-gear` channel.
+
+If your are sure something is actually broken or you feel it could be improved, open a new issue on the [issue tracker](https://github.com/SilentChaos512/Silent-Gear/issues). Issues are the best way to ensure bugs get fixed.
