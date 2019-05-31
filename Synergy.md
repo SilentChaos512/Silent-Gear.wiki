@@ -7,5 +7,9 @@ Theoretical, the max synergy value is about 131% with the formula used in versio
 
 (TL;DR) In other words, **add different parts when crafting tool heads and armor**, but try to pick parts with **similar tier and rarity**. Matching tiers is easy enough, but odds are you won't be able to match rarity exactly most of the time.
 
-## Synergistic Trait
-The trait, synergistic (`silentgear:synergy_boost`) will increase synergy if it is greater than 100%. If base synergy is 100% or less, it does nothing.
+# Traits
+
+Some traits may affect synergy. Silent Gear adds two: **synergistic** and **crude**. These two traits cancel out.
+
+* **Synergistic** - Increases synergy if it is greater than 100%. If base synergy is 100% or less, it does nothing.
+* **Crude** - Decreases synergy, regardless of the base synergy value. This trait is found on **rough rods**.
