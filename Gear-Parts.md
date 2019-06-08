@@ -49,7 +49,9 @@ In Minecraft 1.13.2, at time of writing (version 1.0.5), Forge is still missing 
 
 Silent Gear allows users to add additional parts using JSON files. These parts can reference any item, tag (1.13+), or ore dictionary entry (1.12.2) from any mod. You can fully customize their stats and traits as well. The file format and the location the files need to be differ between Minecraft 1.13.2 and 1.12.2, so make sure to read the correct section!
 
-For examples, your can browse builtin parts here: [1.13.2](https://github.com/SilentChaos512/Silent-Gear/tree/1.13/src/main/resources/data/silentgear/silentgear/parts) | [1.12.2](https://github.com/SilentChaos512/Silent-Gear/tree/1.12/src/main/resources/assets/silentgear/materials)
+Examples:  
+**Silent Gear's** builtin parts are found here: [1.13.2](https://github.com/SilentChaos512/Silent-Gear/tree/1.13/src/main/resources/data/silentgear/silentgear/parts) | [1.12.2](https://github.com/SilentChaos512/Silent-Gear/tree/1.12/src/main/resources/assets/silentgear/materials)  
+**Silent's Gems'** part files are found here: [1.13.2](https://github.com/SilentChaos512/SilentGems/tree/1.13/src/main/resources/data/silentgems/silentgear/parts) | [1.12.2](https://github.com/SilentChaos512/SilentGems/tree/1.12/src/main/resources/assets/silentgems/materials)
 
 ## Minecraft 1.13.2 and Higher
 
