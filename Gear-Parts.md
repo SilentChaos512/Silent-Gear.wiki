@@ -17,15 +17,36 @@ Parts have a set of **stat modifiers** and **traits**. When a tool, weapon, or a
 
 ## Crafting Items (Materials)
 
-Parts are associated with certain items, sometimes called their **crafting items**, or **materials**. Parts can be defined with both a "normal" and "small" crafting item, but only the normal one is currently used. Crafting items can specify both a specific item and a tag (ore dictionary entry in 1.12.2). Only one of the two is required, but both may be set.
+Parts are associated with certain items, sometimes called their **crafting items**, or **materials**. Most parts are defined with a "normal" and possibly a "small" crafting item, but only the normal one is currently used. Crafting items consist of an ingredient (same as in recipes) or an array of ingredients.
 
 > In the JSON files, crafting items are specified inside the `crafting_items` object. The `normal` object inside this one is **required**, while the `small` object is not.
+
+### Custom Tipped Upgrades
+
+If you are trying to add new tipped upgrades, but don't have an item to use for them, you can use custom tipped upgrades. You cannot use the same item for multiple parts after all. For these, the crafting items should consist of an empty `custom_tipped_upgrade` object. The item is inferred, so nothing you add to this object will change anything.
+
+```json
+"crafting_items": {
+    "custom_tipped_upgrade": {}
+}
+```
+
+**Note you will also need to add a recipe for the upgrade item.** The type of recipe is up to you, anything that allows NBT to be set on the result will work. You must set `PartID` in the NBT to your tipped upgrade's part ID.
+
+```json
+"result": {
+    "item": "silentgear:custom_tipped_upgrade",
+    "nbt": {
+        "PartID": "your_namespace:tip/your_part_name"
+    }
+}
+```
 
 ## Textures (Display Properties)
 
 The appearance of parts are controlled in the JSON files as well. Parts can optionally have their own unique textures. A few "generic" textures are included for custom parts to make use of.
 
-In Minecraft 1.13.2, the object is called `textures`. In 1.12.2, it is called `display`. This object can contain a variable number of objects which let you set different properties per gear type. An `all` object should be included in all part files. This will apply to an gear item without more specific settings. Another commonly used object is `armor` which will override for all armor types. You can also have objects for specific gear types, though this is rarely needed.
+In Minecraft 1.14.x, the object is called `textures`. In 1.12.2, it is called `display`. This object can contain a variable number of objects which let you set different properties per gear type. An `all` object should be included in all part files. This will apply to an gear item without more specific settings. Another commonly used object is `armor` which will override for all armor types. You can also have objects for specific gear types, though this is rarely needed.
 
 ### Picking Textures
 
@@ -43,21 +64,21 @@ Available textures:
 
 Silent Gear uses dynamic, multi-layer models for rendering tools. These models are considerably slower than normal vanilla models due to their complexity, but are reasonably well-optimized for what they are. Performance is at least on par with similar mods. Still, having a large number (as in many dozens or even hundreds) of tools (or tool heads in 1.12.2) on-screen will hit FPS pretty hard.
 
-In Minecraft 1.13.2, at time of writing (version 1.0.5), Forge is still missing a chunk of its model system. Tools are using temporary models which do not render all parts and cannot use custom textures. I am aware of this and there is nothing I can do until Forge finishes their update. On the plus side, these models are probably much easier on your FPS! Maybe I'll make them a feature?
+In Minecraft 1.14.x, at time of writing (version 1.3.1), Forge is still missing a chunk of its model system. Tools are using temporary models which do not render all parts and cannot use custom textures. I am aware of this and there is nothing I can do until Forge finishes their update. On the plus side, these models are probably much easier on your FPS! Maybe I'll make them a feature?
 
 # Adding Parts
 
-Silent Gear allows users to add additional parts using JSON files. These parts can reference any item, tag (1.13+), or ore dictionary entry (1.12.2) from any mod. You can fully customize their stats and traits as well. The file format and the location the files need to be differ between Minecraft 1.13.2 and 1.12.2, so make sure to read the correct section!
+Silent Gear allows users to add additional parts using JSON files. These parts can reference any item, tag (1.13+), or ore dictionary entry (1.12.2) from any mod. You can fully customize their stats and traits as well. The file format and the location the files need to be differ between Minecraft 1.14.x and 1.12.2, so make sure to read the correct section!
 
 Examples:  
-**Silent Gear's** builtin parts are found here: [1.13.2](https://github.com/SilentChaos512/Silent-Gear/tree/1.13/src/main/resources/data/silentgear/silentgear/parts) | [1.12.2](https://github.com/SilentChaos512/Silent-Gear/tree/1.12/src/main/resources/assets/silentgear/materials)  
-**Silent's Gems'** part files are found here: [1.13.2](https://github.com/SilentChaos512/SilentGems/tree/1.13/src/main/resources/data/silentgems/silentgear/parts) | [1.12.2](https://github.com/SilentChaos512/SilentGems/tree/1.12/src/main/resources/assets/silentgems/materials)
+**Silent Gear's** builtin parts are found here: [1.14.x](https://github.com/SilentChaos512/Silent-Gear/tree/1.14/src/main/resources/data/silentgear/silentgear/parts) | [1.12.2](https://github.com/SilentChaos512/Silent-Gear/tree/1.12/src/main/resources/assets/silentgear/materials)  
+**Silent's Gems'** part files are found here: [1.14.x](https://github.com/SilentChaos512/SilentGems/tree/1.14/src/main/resources/data/silentgems/silentgear/parts) | [1.12.2](https://github.com/SilentChaos512/SilentGems/tree/1.12/src/main/resources/assets/silentgems/materials)
 
-## Minecraft 1.13.2 and Higher
+## Minecraft 1.14.x and Higher
 
 Parts can be added with data packs. This means adding additional part could be as simple as downloading a ZIP file and placing it in your world's data pack folder. Of course, you can also create and distribute these files yourself.
 
-To create new parts, place the JSON files in `data/*/silentgear/parts`, where `*` is the namespace of your data pack. Choose a unique namespace to prevent accidentally overriding other parts. You can further organize your files into folder if you like. Silent Gear has a folder for each part type, as you can see [here](https://github.com/SilentChaos512/Silent-Gear/tree/1.13/src/main/resources/data/silentgear/silentgear/parts).
+To create new parts, place the JSON files in `data/*/silentgear/parts`, where `*` is the namespace of your data pack. Choose a unique namespace to prevent accidentally overriding other parts. You can further organize your files into folder if you like. Silent Gear has a folder for each part type, as you can see [here](https://github.com/SilentChaos512/Silent-Gear/tree/1.14/src/main/resources/data/silentgear/silentgear/parts).
 
 If your goal is to **override existing parts**, place the files in the same path in your data pack as the original file. For example, to override iron mains, you would place your modified file at `data/silentgear/silentgear/parts/main/iron.json` (yes, there is a "silentgear" folder inside a "silentgear" folder, that is NOT a mistake).
 
