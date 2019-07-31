@@ -82,7 +82,7 @@ To create new parts, place the JSON files in `data/*/silentgear/parts`, where `*
 
 If your goal is to **override existing parts**, place the files in the same path in your data pack as the original file. For example, to override iron mains, you would place your modified file at `data/silentgear/silentgear/parts/main/iron.json` (yes, there is a "silentgear" folder inside a "silentgear" folder, that is NOT a mistake).
 
-Parts are intended to sync with clients when connecting to a server. When hosting a dedicated server, simply add the data pack to the server. Clients should download any relevant information when connecting. At time of writing (version 1.0.5), this does not work quite as intended. Clients will receive part information, but it comes in too late and tooltips may not update. Players can still craft and use gear items correctly.
+Parts are intended to sync with clients when connecting to a server. When hosting a dedicated server, simply add the data pack to the server. Clients should download any relevant information when connecting. If clients receive an error message when attempting to join, something may have gone wrong with this process.
 
 ## Minecraft 1.12.2
 
