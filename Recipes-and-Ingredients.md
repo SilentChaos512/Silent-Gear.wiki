@@ -1,4 +1,4 @@
-silent Gear expands the crafting system a bit with some new ingredient and recipe types.
+Silent Gear expands the crafting system a bit with some new ingredient and recipe types.
 
 # Ingredient Types
 
