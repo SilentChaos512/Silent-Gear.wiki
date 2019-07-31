@@ -42,13 +42,43 @@ If you are trying to add new tipped upgrades, but don't have an item to use for 
 }
 ```
 
+## Name
+
+The `name` object controls... the name of the part. For custom parts, you will want to set it to **not translate** (`"translate": false`) the name and type in the name as you want it to appear. Mods should preferably translate names, so enter a key from your lang file and set `translate` to `true`.
+
+```json
+"name": {
+    "translate": false,
+    "name": "This Is My Name!"
+}
+```
+
 ## Textures (Display Properties)
 
 The appearance of parts are controlled in the JSON files as well. Parts can optionally have their own unique textures. A few "generic" textures are included for custom parts to make use of.
 
 In Minecraft 1.14.x, the object is called `textures`. In 1.12.2, it is called `display`. This object can contain a variable number of objects which let you set different properties per gear type. An `all` object should be included in all part files. This will apply to an gear item without more specific settings. Another commonly used object is `armor` which will override for all armor types. You can also have objects for specific gear types, though this is rarely needed.
 
-### Picking Textures
+### Notes on Models
+
+(1.12.2) Silent Gear uses dynamic, multi-layer models for rendering tools. These models are considerably slower than normal vanilla models due to their complexity, but are reasonably well-optimized for what they are. Performance is at least on par with similar mods. Still, having a large number (as in many dozens or even hundreds) of tools (or tool heads in 1.12.2) on-screen will hit FPS pretty hard.
+
+(1.14.x) At time of writing (version 1.3.2), Forge is still missing a chunk of its model system. Tools are using simpler "lite models" which do not render all parts and cannot use custom textures. I am aware of this and there is nothing I can do until Forge finishes their update. On the plus side, these models are probably much easier on your FPS! When/if the old system is implemented again, there will be a config to use lite models instead.
+
+> SIDE NOTE: Honestly, the lite models are pretty good as they are now. Most tools "look right" with the 1.3.2 update. The major downside being that the models are limited to just five layers, and adding new layers and texture options grows the model JSON files exponentially...
+
+### Lite Textures
+
+1.14.x is currently missing the older, more powerful model system. The simpler models (called "lite models") have a very limited set of textures. The texture can be changed using the `lite_texture` property, but only for mains and rods right now. The options are `low_contrast` and `high_contrast`. The `highlight` property (mains only) will apply a semi-transparent "shine" layer on top of most tools. _Brightly-colored parts_ made from gems or ingots typically use high contrast with highlight, while _duller materials_ like wood or stone use low contrast without highlight.
+
+These are the supported textures by part type:
+* main: low_contrast, high_contrast (plus "highlight")
+* rod: low_contrast, high_contrast
+* grip: low_contrast
+* tip: high_contrast
+* bowstring: low_contrast
+
+### Picking Textures (Old System)
 
 Silent Gear separates texture paths into two parts, domain and suffix (this is because the actual path to the texture is more complex, but the gear and part type determine the rest). The domain will typically be `silentgear`. A few textures are included specifically for custom parts. These are gray-scale textures which you can apply a color to. The `generic_hc` are "high contrast" textures which tend to make shiny-looking items. `generic_lc` is "low contrast" and looks duller. `iron` is also suitable for custom parts, and lands somewhere between the "hc" and "lc" textures.
 
@@ -60,11 +90,22 @@ Available textures:
 * grip: wool
 * binding: generic
 
-### Notes on Models
+### An Example
 
-Silent Gear uses dynamic, multi-layer models for rendering tools. These models are considerably slower than normal vanilla models due to their complexity, but are reasonably well-optimized for what they are. Performance is at least on par with similar mods. Still, having a large number (as in many dozens or even hundreds) of tools (or tool heads in 1.12.2) on-screen will hit FPS pretty hard.
+An example textures object, containing both properties for the old model system and lite models. Colors can be either hex codes (with optional leading '#'), or CSS color names (case-insensitive, no spaces or symbols, just letters).
 
-In Minecraft 1.14.x, at time of writing (version 1.3.1), Forge is still missing a chunk of its model system. Tools are using temporary models which do not render all parts and cannot use custom textures. I am aware of this and there is nothing I can do until Forge finishes their update. On the plus side, these models are probably much easier on your FPS! Maybe I'll make them a feature?
+```json
+"textures": {
+    "all": {
+        "lite_texture": "high_contrast",
+        "highlight": true,
+        "texture_domain": "silentgear",
+        "texture_suffix": "generic_hc",
+        "normal_color": "red",
+        "broken_color": "#FF0000"
+    }
+}
+```
 
 # Adding Parts
 
