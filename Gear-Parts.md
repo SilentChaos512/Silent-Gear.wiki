@@ -42,6 +42,16 @@ If you are trying to add new tipped upgrades, but don't have an item to use for 
 }
 ```
 
+### Uncraftable Parts
+
+If you want a part to be unobtainable through crafting, just add an empty `uncraftable` object as shown below. Uncraftable parts will still exist, and can be added to gear with commands or loot tables. But no items will be associated with the part.
+
+```json
+"crafting_items": {
+    "uncraftable": {}
+}
+```
+
 ## Name
 
 The `name` object controls... the name of the part. For custom parts, you will want to set it to **not translate** (`"translate": false`) the name and type in the name as you want it to appear. Mods should preferably translate names, so enter a key from your lang file and set `translate` to `true`.
