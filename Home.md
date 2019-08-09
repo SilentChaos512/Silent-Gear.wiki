@@ -15,6 +15,8 @@ Welcome to the Silent-Gear wiki! Below are **two sections**, one with pages that
 Pages useful for anyone creating a mod, mod pack, or data pack. Remember to **check the log file** if things are not working out! If Silent Gear is unable to read a file you created, it will tell you _why_ it failed, giving you clues of how to fix it.
 
 * [Gear Parts](https://github.com/SilentChaos512/Silent-Gear/wiki/Gear-Parts) - Add new parts/materials which can be used to craft tools and armor
+    * [Gear Types](https://github.com/SilentChaos512/Silent-Gear/wiki/Gear-Types)
+    * [Part Types](https://github.com/SilentChaos512/Silent-Gear/wiki/Part-Types)
     * Older Page for 1.12.2 can be found [here](https://github.com/SilentChaos512/Silent-Gear/wiki/User-Defined-Materials-(Custom-Parts)) - While the new page covers version differences, this one was written before 1.13.
 * [Equipment Overrides](https://github.com/SilentChaos512/Silent-Gear/wiki/Equipment-Overrides) (_1.12.2 only_) - Customize base properties of gear
 * [Loot Table Stuff](https://github.com/SilentChaos512/Silent-Gear/wiki/Loot-Table-Stuff) - If you want to add custom gear to loot tables, or consider the properties of tools when selecting drops
@@ -22,9 +24,9 @@ Pages useful for anyone creating a mod, mod pack, or data pack. Remember to **ch
 
 ## For Mod Developers
 
-If you want to add new parts or traits with your mod, the process is very similar to creating a data pack. Just create the part/trait JSON files and make sure they are in the [correct location](https://github.com/SilentChaos512/Silent-Gear/wiki/Gear-Parts#minecraft-1132-and-higher).
+If you want to add new parts or traits with your mod, the process is very similar to creating a data pack. Just create the part/trait JSON files and make sure they are in the [correct location](https://github.com/SilentChaos512/Silent-Gear/wiki/Gear-Parts#adding-parts).
 
-If you are adding a new part type or none of the existing trait types do what you need, you will need to register a new serializer for them. See the `register` method in `PartSerializers` and `TraitSerializers`. The concept is very similar to vanilla's recipe serializers and the like.
+If you are adding a new part type or none of the existing trait types do what you need, ~~you will need to register a new serializer for them. See the `register` method in `PartSerializers` and `TraitSerializers`.~~ Creating a new [part type](https://github.com/SilentChaos512/Silent-Gear/wiki/Part-Types) as soon as your mod begins constructing should also register the serializer for you. The concept is very similar to vanilla's recipe serializers and the like.
 
 # When Something Goes Wrong...
 
