@@ -1,6 +1,43 @@
-# Introduction
+## Introduction
 
 Gear parts are items which as used to construct Silent Gear tools, weapons, and armor. There are a few different types of parts. The most notable are **mains**, which are used to craft tool heads and are typically the sole part used to craft armor. Other types include rods, grips, bindings, bowstrings, and tip upgrades. See the part types page (under Related Pages below) for a complete list.
+
+## Specification
+
+This is an outline of the JSON format. Many items are described in greater detail below.
+
+- `type` (string) - [Part type](https://github.com/SilentChaos512/Silent-Gear/wiki/Part-Types) (serializer)
+- `stats` (array) - Stat modifiers
+    - (object)
+        - `name` (string) - [Stat name](https://github.com/SilentChaos512/Silent-Gear/wiki/Stats)
+        - `value` (float) - Modifier value
+        - `op` (string, optional, defaults to AVG) - Modifier operator (AVG, ADD, MUL1, MUL2, MAX)
+- `traits` (array) - Traits
+    - (object)
+        - `name` (string) - Trait ID
+        - `level` (int) - Trait level
+        - `conditions` (array, optional) - Conditions for trait to apply to gear items
+- `crafting_items` (object)
+    - `normal` or `custom_tipped_upgrade` or `uncraftable` (object)
+    - `small` (object, optional)
+- `name` (object or string)
+    - `text` or `translate`
+- `name_prefix` (object or string)
+    - `text` or `translate`
+- `textures` (object, variable number of properties) - Display properties
+    - `all` or any [gear type](https://github.com/SilentChaos512/Silent-Gear/wiki/Gear-Types) (object)
+        - `lite_texture` (string)
+            - low_contrast or high_contrast
+        - `highlight` (boolean) - Applies a "shine" layer on top of "high_contrast" main parts
+        - `texture_domain` (string)
+        - `texture_suffix` (string)
+        - `normal_color` (string)
+        - `broken_color` (string)
+        - `fallback_color` (string)
+- `availability`
+    - `tier` (int)
+    - `gear_blacklist` (array) - [Gear types](https://github.com/SilentChaos512/Silent-Gear/wiki/Gear-Types) this part is not allowed to craft
+    - `visible` (boolean) - If false, the part may be hidden from players in some cases
 
 ## Related Pages
 
@@ -54,7 +91,17 @@ If you want a part to be unobtainable through crafting, just add an empty `uncra
 
 ## Name
 
-The `name` object controls... the name of the part. For custom parts, you will want to set it to **not translate** (`"translate": false`) the name and type in the name as you want it to appear. Mods should preferably translate names, so enter a key from your lang file and set `translate` to `true`.
+The `name` object controls... the name of the part. This is currently handled the same way as vanilla handles text (like in advancements). An object with a single `text` property is usually the best option for data pack custom parts. Mods should use `translate`.
+
+```json
+"name": {
+    "text": "This Is My Name!"
+}
+```
+
+### Old Name Format
+
+For custom parts, you will want to set it to **not translate** (`"translate": false`) the name and type in the name as you want it to appear. Mods should preferably translate names, so enter a key from your lang file and set `translate` to `true`.
 
 ```json
 "name": {
@@ -62,6 +109,10 @@ The `name` object controls... the name of the part. For custom parts, you will w
     "name": "This Is My Name!"
 }
 ```
+
+## Name Prefix
+
+You can attach a prefix to the name of items that use a particular part with a `name_prefix` object. For example, rough rods will attach a "Crude" prefix to the item name. This feature should be used sparingly. Available in version 1.3.10+. The JSON format is the same as `name`.
 
 ## Textures (Display Properties)
 
@@ -100,9 +151,15 @@ Available textures:
 * grip: wool
 * binding: generic
 
+### Colors
+
+There are three color properties: `normal_color`, `broken_color`, and `fallback_color`. Typically, you will only need the normal color. The broken color defaults to normal, and fallback defaults to broken. The broken color is used when the item is broken. Fallback is used when lite models are being used.
+
+Colors can be either hex codes (with optional leading '#'), or CSS color names (case-insensitive, no spaces or symbols, just letters). Examples: "#8B4513" or "saddlebrown".
+
 ### An Example
 
-An example textures object, containing both properties for the old model system and lite models. Colors can be either hex codes (with optional leading '#'), or CSS color names (case-insensitive, no spaces or symbols, just letters).
+An example textures object, containing both properties for the old model system and lite models.
 
 ```json
 "textures": {
