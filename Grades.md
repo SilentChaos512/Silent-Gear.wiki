@@ -34,14 +34,14 @@ Whether your lost your stuff in an unfortunate accident or you are a map/modpack
 
 Something like this:
 
-1.13+: `/give @p <item>{silentgear_grade: "<grade>"} [count]`  
+1.14.4: `/give @p <item>{SGear_Grade: "<grade>"} [count]`  
 1.12.2: `/give @p <item> <count> <meta> {silentgear_grade: "<grade>"}`
 
 Where `<grade>` is replaced by the grade level (keep the quotes, not the brackets).  
 
 Here's a more specific example:
 
-1.13+: `/give @p minecraft:diamond{silentgear_grade: "SSS"} 64`  
+1.14.4: `/give @p minecraft:diamond{SGear_Grade: "SSS"} 64`  
 1.12.2: `/give @p minecraft:diamond 64 0 {silentgear_grade: "SSS"}`
 
 This gives a stack of SSS grade diamonds. This will of course "work" on any item, but it's only *useful* for main parts.
