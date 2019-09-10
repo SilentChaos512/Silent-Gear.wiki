@@ -179,16 +179,16 @@ An example textures object, containing both properties for the old model system 
 Silent Gear allows users to add additional parts using JSON files. These parts can reference any item, tag (1.13+), or ore dictionary entry (1.12.2) from any mod. You can fully customize their stats and traits as well. The file format and the location the files need to be differ between Minecraft 1.14.x and 1.12.2, so make sure to read the correct section!
 
 Examples:  
-**Silent Gear's** builtin parts are found here: [1.14.x](https://github.com/SilentChaos512/Silent-Gear/tree/1.14/src/main/resources/data/silentgear/silentgear/parts) | [1.12.2](https://github.com/SilentChaos512/Silent-Gear/tree/1.12/src/main/resources/assets/silentgear/materials)  
+**Silent Gear's** builtin parts are found here: [1.14.x](https://github.com/SilentChaos512/Silent-Gear/tree/1.14/src/main/resources/data/silentgear/silentgear_parts) | [1.12.2](https://github.com/SilentChaos512/Silent-Gear/tree/1.12/src/main/resources/assets/silentgear/materials)  
 **Silent's Gems'** part files are found here: [1.14.x](https://github.com/SilentChaos512/SilentGems/tree/1.14/src/main/resources/data/silentgems/silentgear/parts) | [1.12.2](https://github.com/SilentChaos512/SilentGems/tree/1.12/src/main/resources/assets/silentgems/materials)
 
 ## Minecraft 1.14.x and Higher
 
 Parts can be added with data packs. This means adding additional part could be as simple as downloading a ZIP file and placing it in your world's data pack folder. Of course, you can also create and distribute these files yourself.
 
-To create new parts, place the JSON files in `data/*/silentgear/parts`, where `*` is the namespace of your data pack. Choose a unique namespace to prevent accidentally overriding other parts. You can further organize your files into folder if you like. Silent Gear has a folder for each part type, as you can see [here](https://github.com/SilentChaos512/Silent-Gear/tree/1.14/src/main/resources/data/silentgear/silentgear/parts).
+To create new parts, place the JSON files in `data/*/silentgear_parts`, where `*` is the namespace of your data pack. Choose a unique namespace to prevent accidentally overriding other parts. You can further organize your files into folder if you like. Silent Gear has a folder for each part type, as you can see [here](https://github.com/SilentChaos512/Silent-Gear/tree/1.14/src/main/resources/data/silentgear/silentgear_parts).
 
-If your goal is to **override existing parts**, place the files in the same path in your data pack as the original file. For example, to override iron mains, you would place your modified file at `data/silentgear/silentgear/parts/main/iron.json` (yes, there is a "silentgear" folder inside a "silentgear" folder, that is NOT a mistake).
+If your goal is to **override existing parts**, place the files in the same path in your data pack as the original file. For example, to override iron mains, you would place your modified file at `data/silentgear/silentgear_parts/main/iron.json`.
 
 Parts are intended to sync with clients when connecting to a server. When hosting a dedicated server, simply add the data pack to the server. Clients should download any relevant information when connecting. If clients receive an error message when attempting to join, something may have gone wrong with this process.
 
