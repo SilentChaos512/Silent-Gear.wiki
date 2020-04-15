@@ -31,9 +31,11 @@ This is an outline of the JSON format. Many items are described in greater detai
         - `highlight` (boolean) - Applies a "shine" layer on top of "high_contrast" main parts
         - `texture_domain` (string)
         - `texture_suffix` (string)
+        - `armor_texture` (string) - Prefix of armor texture path. Defaults to the value of `texture_suffix`. Can be left out in most cases.
         - `normal_color` (string)
-        - `broken_color` (string)
-        - `fallback_color` (string)
+        - `broken_color` (string) - Defaults to the value of `normal_color`
+        - `fallback_color` (string) - Defaults to the value of `broken_color`
+        - `armor_color` (string) - Color of the worn armor model (separate from item color). Defaults to the value of `fallback_color`. Can be left out in most cases.
 - `availability`
     - `tier` (int)
     - `gear_blacklist` (array) - [Gear types](https://github.com/SilentChaos512/Silent-Gear/wiki/Gear-Types) this part is not allowed to craft
@@ -118,19 +120,19 @@ You can attach a prefix to the name of items that use a particular part with a `
 
 The appearance of parts are controlled in the JSON files as well. Parts can optionally have their own unique textures. A few "generic" textures are included for custom parts to make use of.
 
-In Minecraft 1.14.x, the object is called `textures`. In 1.12.2, it is called `display`. This object can contain a variable number of objects which let you set different properties per gear type. An `all` object should be included in all part files. This will apply to an gear item without more specific settings. Another commonly used object is `armor` which will override for all armor types. You can also have objects for specific gear types, though this is rarely needed.
+In Minecraft 1.14+, the object is called `textures`. In 1.12.2, it is called `display`. This object can contain a variable number of objects which let you set different properties per gear type. An `all` object should be included in all part files. This will apply to an gear item without more specific settings. Another commonly used object is `armor` which will override for all armor types. You can also have objects for specific gear types, though this is rarely needed.
 
 ### Notes on Models
 
 (1.12.2) Silent Gear uses dynamic, multi-layer models for rendering tools. These models are considerably slower than normal vanilla models due to their complexity, but are reasonably well-optimized for what they are. Performance is at least on par with similar mods. Still, having a large number (as in many dozens or even hundreds) of tools (or tool heads in 1.12.2) on-screen will hit FPS pretty hard.
 
-(1.14.x) At time of writing (version 1.3.2), Forge is still missing a chunk of its model system. Tools are using simpler "lite models" which do not render all parts and cannot use custom textures. I am aware of this and there is nothing I can do until Forge finishes their update. On the plus side, these models are probably much easier on your FPS! When/if the old system is implemented again, there will be a config to use lite models instead.
+(1.14+) At time of writing (version 1.3.2), Forge is still missing a chunk of its model system. Tools are using simpler "lite models" which do not render all parts and cannot use custom textures. I am aware of this and there is nothing I can do until Forge finishes their update. On the plus side, these models are probably much easier on your FPS! When/if the old system is implemented again, there will be a config to use lite models instead.
 
 > SIDE NOTE: Honestly, the lite models are pretty good as they are now. Most tools "look right" with the 1.3.2 update. The major downside being that the models are limited to just five layers, and adding new layers and texture options grows the model JSON files exponentially...
 
 ### Lite Textures
 
-1.14.x is currently missing the older, more powerful model system. The simpler models (called "lite models") have a very limited set of textures. The texture can be changed using the `lite_texture` property, but only for mains and rods right now. The options are `low_contrast` and `high_contrast`. The `highlight` property (mains only) will apply a semi-transparent "shine" layer on top of most tools. _Brightly-colored parts_ made from gems or ingots typically use high contrast with highlight, while _duller materials_ like wood or stone use low contrast without highlight.
+1.14+ is currently missing the older, more powerful model system. The simpler models (called "lite models") have a very limited set of textures. The texture can be changed using the `lite_texture` property, but only for mains and rods right now. The options are `low_contrast` and `high_contrast`. The `highlight` property (mains only) will apply a semi-transparent "shine" layer on top of most tools. _Brightly-colored parts_ made from gems or ingots typically use high contrast with highlight, while _duller materials_ like wood or stone use low contrast without highlight.
 
 These are the supported textures by part type:
 * main: low_contrast, high_contrast (plus "highlight")
@@ -153,7 +155,7 @@ Available textures:
 
 ### Colors
 
-There are three color properties: `normal_color`, `broken_color`, and `fallback_color`. Typically, you will only need the normal color. The broken color defaults to normal, and fallback defaults to broken. The broken color is used when the item is broken. Fallback is used when lite models are being used.
+There are four color properties: `normal_color`, `broken_color`, `fallback_color`, and `armor_color`. Typically, you will only need the normal color. The broken color defaults to normal, and fallback defaults to broken. The broken color is used when the item is broken. Fallback is used when lite models are being used. Armor color affects the armor model's color, not the item.
 
 Colors can be either hex codes (with optional leading '#'), or CSS color names (case-insensitive, no spaces or symbols, just letters). Examples: "#8B4513" or "saddlebrown".
 
@@ -176,17 +178,17 @@ An example textures object, containing both properties for the old model system 
 
 # Adding Parts
 
-Silent Gear allows users to add additional parts using JSON files. These parts can reference any item, tag (1.13+), or ore dictionary entry (1.12.2) from any mod. You can fully customize their stats and traits as well. The file format and the location the files need to be differ between Minecraft 1.14.x and 1.12.2, so make sure to read the correct section!
+Silent Gear allows users to add additional parts using JSON files. These parts can reference any item, tag (1.13+), or ore dictionary entry (1.12.2) from any mod. You can fully customize their stats and traits as well. The file format and the location the files need to be differ between Minecraft 1.14+ and 1.12.2, so make sure to read the correct section!
 
 Examples:  
-**Silent Gear's** builtin parts are found here: [1.14.x](https://github.com/SilentChaos512/Silent-Gear/tree/1.14/src/main/resources/data/silentgear/silentgear_parts) | [1.12.2](https://github.com/SilentChaos512/Silent-Gear/tree/1.12/src/main/resources/assets/silentgear/materials)  
-**Silent's Gems'** part files are found here: [1.14.x](https://github.com/SilentChaos512/SilentGems/tree/1.14/src/main/resources/data/silentgems/silentgear/parts) | [1.12.2](https://github.com/SilentChaos512/SilentGems/tree/1.12/src/main/resources/assets/silentgems/materials)
+**Silent Gear's** builtin parts are found here: [1.15.x](https://github.com/SilentChaos512/Silent-Gear/tree/1.15/src/main/resources/data/silentgear/silentgear_parts) | [1.14.x](https://github.com/SilentChaos512/Silent-Gear/tree/1.14/src/main/resources/data/silentgear/silentgear_parts) | [1.12.2](https://github.com/SilentChaos512/Silent-Gear/tree/1.12/src/main/resources/assets/silentgear/materials)  
+**Silent's Gems'** part files are found here: [1.15.x](https://github.com/SilentChaos512/SilentGems/tree/1.15/src/main/resources/data/silentgems/silentgear_parts) | [1.14.x](https://github.com/SilentChaos512/SilentGems/tree/1.14/src/main/resources/data/silentgems/silentgear_parts) | [1.12.2](https://github.com/SilentChaos512/SilentGems/tree/1.12/src/main/resources/assets/silentgems/materials)
 
 ## Minecraft 1.14.x and Higher
 
 Parts can be added with data packs. This means adding additional part could be as simple as downloading a ZIP file and placing it in your world's data pack folder. Of course, you can also create and distribute these files yourself.
 
-To create new parts, place the JSON files in `data/*/silentgear_parts`, where `*` is the namespace of your data pack. Choose a unique namespace to prevent accidentally overriding other parts. You can further organize your files into folder if you like. Silent Gear has a folder for each part type, as you can see [here](https://github.com/SilentChaos512/Silent-Gear/tree/1.14/src/main/resources/data/silentgear/silentgear_parts).
+To create new parts, place the JSON files in `data/*/silentgear_parts`, where `*` is the namespace of your data pack. Choose a unique namespace to prevent accidentally overriding other parts. You can further organize your files into folder if you like. Silent Gear has a folder for each part type, as you can see [here](https://github.com/SilentChaos512/Silent-Gear/tree/1.15/src/main/resources/data/silentgear/silentgear_parts).
 
 If your goal is to **override existing parts**, place the files in the same path in your data pack as the original file. For example, to override iron mains, you would place your modified file at `data/silentgear/silentgear_parts/main/iron.json`.
 
