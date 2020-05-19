@@ -1,4 +1,4 @@
-**Written for version 1.4.3 on 2019-10-12**
+**Updated for version 1.7.0 on 2020-05-18**
  
 Traits are unique abilities or properties of materials. Some will increase or decrease stats (often based on remaining durability), some give the user potion effects, and some change damage dealt to certain types of mobs. They can be attached to any part type, even upgrade parts.
  
@@ -57,9 +57,17 @@ These lists are more-or-less a copy-paste from the en_us.lang file of multiple m
 - `silentgear:holy`
 - Deals extra damage to the undead
 - Max Level: 5
+### Indestructible
+- `silentgear:indestructible`
+- Items with this trait will no longer lose durability, but will retain the damage they had when given the trait. Indestructible items can still be repaired.
+- Max Level: 1
 ### Jagged
 - `silentgear:jagged`
 - Increases attack damage as tool is damaged
+- Max Level: 5
+### Lucky
+- `silentgear:lucky`
+- Tools gain a luck-increasing attribute (amount depends on level)
 - Max Level: 5
 ### Lustrous
 - `silentgear:lustrous`
@@ -67,7 +75,7 @@ These lists are more-or-less a copy-paste from the en_us.lang file of multiple m
 - Max Level: 5
 ### Magmatic
 - `silentgear:magmatic`
-- Auto-smelting
+- Auto-smelts mined blocks
 - Max Level: 1
 ### Malleable
 - `silentgear:malleable`
@@ -85,7 +93,7 @@ These lists are more-or-less a copy-paste from the en_us.lang file of multiple m
 - Example trait
 ### Refractive
 - `silentgear:refractive`
-- Places lights in dark areas nearby
+- Place phantom lights ~in dark areas nearby~ by right-clicking (costs 5 durability per use)
 - Max Level: 5
 ### Silky
 - `silentgear:silky`
@@ -95,6 +103,10 @@ These lists are more-or-less a copy-paste from the en_us.lang file of multiple m
 - `silentgear:soft`
 - Reduces harvest speed as tool is damaged
 - Max Level: 5
+### Spoon
+- `silentgear:spoon`
+- Allows pickaxes (and only pickaxes) to work as both a pickaxe and shovel
+- Max Level: 1
 ### Stellar
 - `silentgear:stellar`
 - Armor gives speed and jump boost, items slowly repair themselves
@@ -128,7 +140,7 @@ These lists are more-or-less a copy-paste from the en_us.lang file of multiple m
 - Max Level: 1
 ### Imperial
 - `silentgems:imperial`
-- Non-functional; intended to increase gem drops
+- Sometimes increases gems dropped from blocks (ores). Works on any item tagged as `forge:gems`, which includes diamonds and more.
 - Max Level: 5
 ### Ironclad
 - `silentgems:ironclad`
@@ -175,7 +187,7 @@ These lists are more-or-less a copy-paste from the en_us.lang file of multiple m
 - Max Level: 5
 ### Skull Collector
 - `silentgems:soul/skull_collector`
-- [UNKNOWN](W)
+- Adds a chance for some mobs to drop a head/skull when killed
 - Max Level: 5
 ### Warm
 - `silentgems:soul/warm`
@@ -209,14 +221,15 @@ All traits require a JSON file, but not all properties of traits can be controll
 
 These are the available trait types at time of writing:
 
-- `silentgear:simple_trait` - Does nothing by itself, typically used by mods for adding new behaviors. Could also be used as a "marker" trait, which could be [checked in loot tables](https://github.com/SilentChaos512/Silent-Gear/wiki/Loot-Table-Stuff#has_trait). [Example](https://github.com/SilentChaos512/Silent-Gear/blob/1.14/src/main/resources/data/silentgear/silentgear_traits/lustrous.json)
-- `silentgear:durability_trait` - Gives a random chance of taking extra durability damage (brittle) or not taking damage (flexible, malleable) [Example](https://github.com/SilentChaos512/Silent-Gear/blob/1.14/src/main/resources/data/silentgear/silentgear_traits/malleable.json)
-- `silentgear:enchantment_trait` - Adds enchantments to a gear item when crafted. Note that this will prevent the item from being enchanted through an enchanting table! Other means of enchanting (books, etc.) will still work of course. [Example](https://github.com/SilentChaos512/Silent-Gear/blob/1.14/src/main/resources/data/silentgear/silentgear_traits/fiery.json)
-- `silentgear:nbt_trait` - Adds arbitrary NBT to a gear item when crafted. This could be used to enable features from other mods. [Example](https://github.com/SilentChaos512/Silent-Gear/blob/1.14/src/main/resources/data/silentgear/silentgear_traits/nc_radiation_protection.json)
-- `silentgear:potion_effect_trait` - Gives potion effects when gear is equipped. Effects can vary by gear type and can require full suits of armor (each piece has the trait). [Example](https://github.com/SilentChaos512/Silent-Gear/blob/1.14/src/main/resources/data/silentgear/silentgear_traits/stellar.json)
-- `silentgear:stat_modifier_trait` - Adjusts the stats of the item based on durability. [Example](https://github.com/SilentChaos512/Silent-Gear/blob/1.14/src/main/resources/data/silentgear/silentgear_traits/chipping.json)
+- `silentgear:simple_trait` - Does nothing by itself, typically used by mods for adding new behaviors. Could also be used as a "marker" trait, which could be [checked in loot tables](https://github.com/SilentChaos512/Silent-Gear/wiki/Loot-Table-Stuff#has_trait). [Example](https://github.com/SilentChaos512/Silent-Gear/blob/1.15/src/main/resources/data/silentgear/silentgear_traits/lustrous.json)
+- `silentgear:durability_trait` - Gives a random chance of taking extra durability damage (brittle) or not taking damage (flexible, malleable) [Example](https://github.com/SilentChaos512/Silent-Gear/blob/1.15/src/main/resources/data/silentgear/silentgear_traits/malleable.json)
+- `silentgear:enchantment_trait` - Adds enchantments to a gear item when crafted. Note that this will prevent the item from being enchanted through an enchanting table! Other means of enchanting (books, etc.) will still work of course. [Example](https://github.com/SilentChaos512/Silent-Gear/blob/1.15/src/main/resources/data/silentgear/silentgear_traits/fiery.json)
+- `silentgear:nbt_trait` - Adds arbitrary NBT to a gear item when crafted. This could be used to enable features from other mods. [Example](https://github.com/SilentChaos512/Silent-Gear/blob/1.15/src/main/resources/data/silentgear/silentgear_traits/nc_radiation_protection.json)
+- `silentgear:potion_effect_trait` - Gives potion effects when gear is equipped. Effects can vary by gear type and can require full suits of armor (each piece has the trait). [Example](https://github.com/SilentChaos512/Silent-Gear/blob/1.15/src/main/resources/data/silentgear/silentgear_traits/stellar.json)
+- `silentgear:stat_modifier_trait` - Adjusts the stats of the item based on durability. [Example](https://github.com/SilentChaos512/Silent-Gear/blob/1.15/src/main/resources/data/silentgear/silentgear_traits/chipping.json)
  
 Built-In Trait JSON files can be found in these locations:
+- [1.15.2](https://github.com/SilentChaos512/Silent-Gear/tree/1.15/src/main/resources/data/silentgear/silentgear_traits)
 - [1.14.x](https://github.com/SilentChaos512/Silent-Gear/tree/1.14/src/main/resources/data/silentgear/silentgear_traits)
 - [1.13.x](https://github.com/SilentChaos512/Silent-Gear/tree/1.13/src/main/resources/data/silentgear/silentgear/traits)
 - [1.12.2](https://github.com/SilentChaos512/Silent-Gear/tree/1.12/src/main/resources/assets/silentgear/traits)
