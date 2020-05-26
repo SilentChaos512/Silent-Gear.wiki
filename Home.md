@@ -3,6 +3,7 @@ Welcome to the Silent-Gear wiki! Below are **two sections**, one with pages that
 # For Players
 
 * [Blueprint Package](https://github.com/SilentChaos512/Silent-Gear/wiki/Blueprint-Package) - You may have spawned with this
+* [Commands](https://github.com/SilentChaos512/Silent-Gear/wiki/Commands) - List of available commands
 * [Crafting Station](https://github.com/SilentChaos512/Silent-Gear/wiki/Crafting-Station) - A slightly better crafting table
 * [Grades](https://github.com/SilentChaos512/Silent-Gear/wiki/Grades) - Grading and the part analyzer
 * [Stats](https://github.com/SilentChaos512/Silent-Gear/wiki/Stats) - I recommend players at least skim over the list of stats
