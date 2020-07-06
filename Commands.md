@@ -10,6 +10,18 @@ Silent Gear provides a number of commands, mostly for debugging and testing. The
 
 - If the item is already locked, this will unlock it (assuming the item does not contain invalid parts)
 
+# Materials
+
+Commands pertaining to the new material system (WIP) from newer builds.
+
+## `sgear_mats dump`
+
+- `/sgear_mats dump [includeChildren]`
+
+- Dumps information on all loaded materials to a TSV file, which can be opened in any spreadsheet program. Includes all stats, traits, and rendering data. The output path is printed into your chat when the command is run. Clicking on it will open the file for you.
+
+- If `includeChildren` is false (defaults to true), all child materials will be excluded from the spreadsheet. This includes wood and wool variants by default, but not the base wood and wool materials. Child materials usually have the same stats and traits as their parent.
+
 # Parts
 
 ## `sgear_parts add`
@@ -34,7 +46,7 @@ Silent Gear provides a number of commands, mostly for debugging and testing. The
 
 - `/sgear_parts dump`
 
-- Dumps information on all loaded parts to a TSV file, which can be opened in any spreadsheet program. Includes all stats, traits, and rendering data. The output path is printed into your chat when the command is run.
+- Dumps information on all loaded parts to a TSV file, which can be opened in any spreadsheet program. Includes all stats, traits, and rendering data. The output path is printed into your chat when the command is run. Clicking on it will open the file for you.
 
 ## `sgear_parts show_gui`
 
