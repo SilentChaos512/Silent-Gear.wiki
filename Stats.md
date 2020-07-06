@@ -21,23 +21,23 @@ Includes the **identifier used in JSON files** (which are always in `snake_case`
   * Leggings = 15
   * Boots = 13
 For reference, iron armor is 15 and diamond is 33. **NOTE**: See note for durability stat as well. The same applies here, but the cap is 16x lower because of how the math works out.
-* **Repair Efficiency** (`repair_efficiency`) (defaults to 1) - Multiplier for durability restored when repairing the item, both in anvils and quick repair (crafting grid repairs). Most tools have a repair efficiency base modifier listed in their JSON file, but most are just default (shovels being a notable exception, with 2x repair efficiency). Some upgrade parts boost repair efficiency.
+* **Repair Efficiency** (`repair_efficiency`) (defaults to 1) - Multiplier for durability restored when repairing the item, both in anvils and quick repair (crafting grid repairs). Most tools have a repair efficiency base modifier, but most are just default (shovels being a notable exception, with 2x repair efficiency). Some upgrade parts boost repair efficiency.
 * **Enchantability** (`enchantability`) - Item enchantability, affects what enchantments (and level of enchantment) you could get out of an enchanting table, just like vanilla Minecraft.
 * **Rarity** (`rarity`) - Affects a couple of things, most notably **synergy calculations**. Main materials with similar rarities will mix together better, producing higher stat bonuses. Also affects name color.
 
 ### Harvest Tools
 * **Harvest Level** (`harvest_level`) - Mining/harvest level. Determines what blocks a tool can mine. Harvest level is usually calculated differently from most stats, taking the highest number from all parts used. Grades and synergy have no affect.
 * **Harvest Speed** (`harvest_speed`) - How quickly a tool can mine blocks it is effective on.
-* **Reach Distance** (`reach_distance`) - Changes the player's reach distance by this many blocks when holding the tool. Can be a negative number, shortening the wielder's reach. This is filed under harvest tools, but it **applies to weapons as well**.
+* **Reach Distance** (`reach_distance`) - Changes the player's reach distance by this many blocks when holding the tool. Can be a negative number, shortening the wielder's reach.
 
 ### Melee Weapons
-* **Melee Damage** (`melee_damage`) - Standard attack damage.
+* **Melee Damage (Attack Damage)** (`melee_damage`) - Standard attack damage.
 * **Magic Damage** (`magic_damage`) - _Currently unused_, this is a relic of the Silent's Gems tool system and may or may not be removed some time in the future.
-* **Attack Speed** (`attack_speed`) (min -4, max 0?) - Recovery speed after swinging the item. The way Minecraft handles attack speed is weird: it's stored as a negative number, but is displayed as that number plus four (might need to verify that).
+* **Attack Speed** (`attack_speed`) (min -4, max 0?) - Recovery speed after swinging the item. The way Minecraft handles attack speed is weird: it's stored as a negative number, but is displayed as that number plus four.
 
 ### Ranged Weapons
 * **Ranged Damage** (`ranged_damage`) - Damage added to projectiles fired by ranged weapons (bows).
-* **Ranged Speed** (`ranged_speed`) (max 10) - Draw speed for ranged weapons. Unlike the funky attack speed for ranged weapons, this is straight multiplier. Bows are currently the only ranged weapon. Note that bows clamp their draw speed to between 0.5 and 5 seconds (standard is 1 second), so the max is more like 2 for bows.
+* **Ranged Speed** (`ranged_speed`) (max 10) - Draw speed for ranged weapons. Unlike the funky attack speed for melee weapons, this is straight multiplier. Bows are currently the only ranged weapon. Note that bows clamp their draw speed to between 0.5 and 5 seconds (standard is 1 second), so the max is more like 2 for bows.
 
 ### Armor
 For materials, armor stats are listed as the value you would get from a full set. For example, diamond has 20 armor, but each individual piece gives only part of that.
