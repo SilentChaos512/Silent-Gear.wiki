@@ -1,10 +1,12 @@
-**Updated for version 1.7.0 on 2020-05-18**
+**Updated for version 1.8.2 on 2020-07-07**
  
 Traits are unique abilities or properties of materials. Some will increase or decrease stats (often based on remaining durability), some give the user potion effects, and some change damage dealt to certain types of mobs. They can be attached to any part type, even upgrade parts.
+
+Some traits are not included on any materials by default, and most materials do not reach the max level of any trait. It's up to pack makers to make use of these, should they choose to.
  
 These lists are more-or-less a copy-paste from the en_us.lang file of multiple mods, so excuse the rough descriptions. I'll try to refine the lists as each mod develops more.
  
-## Built-In Trait List
+## Built-In Traits
  
 ### Adamant
 - `silentgear:adamant`
@@ -33,10 +35,19 @@ These lists are more-or-less a copy-paste from the en_us.lang file of multiple m
 - `silentgear:chipping`
 - Reduces armor protection or increases harvest speed as gear is damaged
 - Max Level: 5
+### Confetti!
+- `silentgear:confetti`
+- I like big boom boom
+- Max Level: 1
 ### Crude
 - `silentgear:crude`
 - Reduces synergy (cancels with Synergy Boost)
 - Max Level: 5
+### Cursed
+- `silentgear:cursed`
+- Reduces luck (cancels with Lucky)
+    - Luck is a vanilla attribute which influences loot in some cases
+- Max Level: 7
 ### Eroded
 - `silentgear:eroded`
 - Increases harvest speed and decreases attack damaged as gear is damaged
@@ -45,6 +56,10 @@ These lists are more-or-less a copy-paste from the en_us.lang file of multiple m
 - `silentgear:fiery`
 - Adds Fire Aspect or Flame to appropriate gear
 - Max Level: 2
+### Flammable
+- `silentgear:flammable`
+- Item takes extra damage and can be destroyed permanently when wielder is on fire. Can be used as fuel in a furnace.
+- Max Level: 1
 ### Flame Ward
 - `silentgear:flame_ward`
 - Gives fire resistance on armor (full set only)
@@ -52,6 +67,10 @@ These lists are more-or-less a copy-paste from the en_us.lang file of multiple m
 ### Flexible
 - `silentgear:flexible`
 - Gear occasionally takes less damage (cancels with Brittle)
+- Max Level: 5
+### Hard
+- `silentgear:hard`
+- Increases harvest speed or decreases ranged damage as item is damaged (cancels with Soft)
 - Max Level: 5
 ### Holy
 - `silentgear:holy`
@@ -61,14 +80,19 @@ These lists are more-or-less a copy-paste from the en_us.lang file of multiple m
 - `silentgear:indestructible`
 - Items with this trait will no longer lose durability, but will retain the damage they had when given the trait. Indestructible items can still be repaired.
 - Max Level: 1
+### Jabberwocky
+- `silentgear:jabberwocky`
+- _’Twas brillig, and the slithy toves / Did gyre and gimble in the wabe_
+- Max Level: 1
 ### Jagged
 - `silentgear:jagged`
 - Increases attack damage as tool is damaged
 - Max Level: 5
 ### Lucky
 - `silentgear:lucky`
-- Tools gain a luck-increasing attribute (amount depends on level)
-- Max Level: 5
+- Items gain a luck-increasing attribute, amount depends on level, cancels with Cursed
+    - Luck is a vanilla attribute which influences loot in some cases
+- Max Level: 7
 ### Lustrous
 - `silentgear:lustrous`
 - Tools gain a large harvest speed boost when in light
@@ -77,6 +101,9 @@ These lists are more-or-less a copy-paste from the en_us.lang file of multiple m
 - `silentgear:magmatic`
 - Auto-smelts mined blocks
 - Max Level: 1
+### Magnetic
+- `silentgear:magnetic`
+- Pulls in nearby items
 ### Malleable
 - `silentgear:malleable`
 - Gear sometimes takes less damage (cancels with Brittle)
@@ -93,7 +120,11 @@ These lists are more-or-less a copy-paste from the en_us.lang file of multiple m
 - Example trait
 ### Refractive
 - `silentgear:refractive`
-- Place phantom lights ~in dark areas nearby~ by right-clicking (costs 5 durability per use)
+- Place phantom lights by right-clicking (costs 3 durability per use)
+- Max Level: 1
+### Rustic
+- `silentgear:rustic`
+- Increases synergy if it's 100% or less
 - Max Level: 5
 ### Silky
 - `silentgear:silky`
@@ -101,7 +132,7 @@ These lists are more-or-less a copy-paste from the en_us.lang file of multiple m
 - Max Level: 1
 ### Soft
 - `silentgear:soft`
-- Reduces harvest speed as tool is damaged
+- Reduces harvest speed as tool is damaged (cancels with Hard)
 - Max Level: 5
 ### Spoon
 - `silentgear:spoon`
@@ -115,8 +146,11 @@ These lists are more-or-less a copy-paste from the en_us.lang file of multiple m
 - `silentgear:synergistic`
 - Gear gets a synergy bonus (if base value is more than 100%)
 - Max Level: 5
+### Terminus
+- `silentgear:terminus`
+- Creates and places stone when item is used (1 durability per use)
  
-## Silent's Gems Tool Trait List
+## Silent's Gems Traits
  
 ### Chaotic
 - `silentgems:chaotic`
@@ -138,9 +172,14 @@ These lists are more-or-less a copy-paste from the en_us.lang file of multiple m
 - `silentgems:ice_aura`
 - Armor gives insulated effect (full set)
 - Max Level: 1
+### Icy
+- `silentgems:icy`
+- Gives swords the Ice Aspect enchantment
+- Max Level: 2
 ### Imperial
 - `silentgems:imperial`
 - Sometimes increases gems dropped from blocks (ores). Works on any item tagged as `forge:gems`, which includes diamonds and more.
+- 10% chance per level
 - Max Level: 5
 ### Ironclad
 - `silentgems:ironclad`
@@ -154,6 +193,9 @@ These lists are more-or-less a copy-paste from the en_us.lang file of multiple m
 - `silentgems:luna`
 - Attacks sometimes deal more damage during the night
 - Max Level: 5
+### Racker
+- `silentgems:racker`
+- Creates and places netherrack when used, 1 durability per use
 ### Runic
 - `silentgems:runic`
 - Deals additional magic damage, base on magic damage stat
@@ -162,8 +204,12 @@ These lists are more-or-less a copy-paste from the en_us.lang file of multiple m
 - `silentgems:sol`
 - Attacks sometimes deal more damage during the day
 - Max Level: 5
+### Icy
+- `silentgems:sparking`
+- Gives swords the Lightning Aspect enchantment
+- Max Level: 2
  
-## Silent's Gems Gear Soul Trait List
+## Silent's Gems Gear Soul Traits
  
 ### Aerial
 - `silentgems:soul/aerial`
