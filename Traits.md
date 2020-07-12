@@ -43,6 +43,10 @@ These lists are more-or-less a copy-paste from the en_us.lang file of multiple m
 - `silentgear:crude`
 - Reduces synergy (cancels with Synergy Boost)
 - Max Level: 5
+### Crushing
+- `silentgear:crushing`
+- Increases armor or decreases attack damage as gear is damaged
+- Max Level: 5
 ### Cursed
 - `silentgear:cursed`
 - Reduces luck (cancels with Lucky)
