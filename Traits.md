@@ -2,9 +2,15 @@
  
 Traits are unique abilities or properties of materials. Some will increase or decrease stats (often based on remaining durability), some give the user potion effects, and some change damage dealt to certain types of mobs. They can be attached to any part type, even upgrade parts.
 
-Some traits are not included on any materials by default, and most materials do not reach the max level of any trait. It's up to pack makers to make use of these, should they choose to.
+**Some traits are not included on any materials by default**, and most materials do not reach the max level of any trait. It's up to pack makers to make use of these, should they choose to.
  
 These lists are more-or-less a copy-paste from the en_us.lang file of multiple mods, so excuse the rough descriptions. I'll try to refine the lists as each mod develops more.
+
+## Conditional Traits
+
+Some materials will have "conditions" attached to some of their traits. When viewing the material tooltip, an asterisk (*) will be shown after the trait name and level if it has conditions.
+
+Unfortunately there is no way currently to see the conditions in-game. But most often, trait conditions will check that a **certain number of or percentage of the materials have the trait**. Some traits will only appear on certain types of gear. When trying to obtain a conditional trait, be careful when mixing materials. Check the trait you want will be on the item before you finish crafting it!
  
 ## Built-In Traits
  
