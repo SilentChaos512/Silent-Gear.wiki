@@ -17,6 +17,10 @@ This is a list of all part types added by Silent Gear and Silent's Gems. These a
     * `tip` - Optional upgrade for all items
 * Silent's Gems
     * `silentgems:gear_soul` - Gear souls
+* Super Multi-Drills
+    * `supermultidrills:battery` - Drill batteries
+    * `supermultidrills:chassis` - Drill chassis
+    * `supermultidrills:motor` - Drill motors
 
 ## Adding New Types
 
