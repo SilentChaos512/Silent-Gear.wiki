@@ -4,31 +4,35 @@ Gear type identifiers are like most others in Minecraft, but are **not namespace
 
 ## List
 
-Includes all gear types added by Silent Gear. Items from other mods will likely have one of these types as their "parent".
+Includes all gear types added by Silent Gear. Items from other mods will likely have one of these types as their "parent". Gear types will "match" with themselves or their parent(s). The types of all gear items share "all" as a common parent, which is useful for assigning textures.
 
-In addition to this list, you can use "all" to match all items, including tools and armor. You may have noticed that "all" is used to define the textures for basically all parts.
+The "none" gear type which match nothing. The "part" gear type matches compound parts, instead of gear items.
 
-- tool
-    - harvest_tool
-        - axe
-        - excavator
-        - hammer
-        - mattock
-        - pickaxe
-        - shovel
-        - sickle
-    - melee_weapon
-        - dagger
-        - katana
-        - machete
-        - spear
-        - sword
-    - ranged_weapon
-        - bow
-        - crossbow
-        - slingshot
-- armor
-    - boots
-    - chestplate
-    - helmet
-    - leggings
+- all
+    - tool
+        - harvest_tool
+            - axe
+            - excavator
+            - hammer
+            - mattock
+            - pickaxe
+            - saw (or lumber_axe in 1.15.2)
+            - shovel
+            - sickle
+        - melee_weapon
+            - dagger
+            - katana
+            - machete
+            - spear
+            - sword
+        - ranged_weapon
+            - bow
+            - crossbow
+            - slingshot
+    - armor
+        - boots
+        - chestplate
+        - helmet
+        - leggings
+- none
+- part
