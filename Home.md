@@ -21,7 +21,6 @@ Pages useful for anyone creating a mod, mod pack, or data pack. Remember to **ch
     * [Gear Types](https://github.com/SilentChaos512/Silent-Gear/wiki/Gear-Types)
     * [Part Types](https://github.com/SilentChaos512/Silent-Gear/wiki/Part-Types)
     * Older Page for 1.12.2 can be found [here](https://github.com/SilentChaos512/Silent-Gear/wiki/User-Defined-Materials-(Custom-Parts)) - While the new page covers version differences, this one was written before 1.13.
-* [Equipment Overrides](https://github.com/SilentChaos512/Silent-Gear/wiki/Equipment-Overrides) (_1.12.2 only_) - Customize base properties of gear
 * [Loot Table Stuff](https://github.com/SilentChaos512/Silent-Gear/wiki/Loot-Table-Stuff) - If you want to add custom gear to loot tables, or consider the properties of tools when selecting drops
 * [Stats](https://github.com/SilentChaos512/Silent-Gear/wiki/Stats) - All the nitty-gritty details
 
