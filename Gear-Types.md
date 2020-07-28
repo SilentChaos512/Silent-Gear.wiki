@@ -30,6 +30,7 @@ The "none" gear type which match nothing. The "part" gear type matches compound 
                 - bow
                 - crossbow
                 - slingshot
+        - shield
     - armor
         - boots
         - chestplate
