@@ -19,16 +19,17 @@ The "none" gear type which match nothing. The "part" gear type matches compound 
             - saw (or lumber_axe in 1.15.2)
             - shovel
             - sickle
-        - melee_weapon
-            - dagger
-            - katana
-            - machete
-            - spear
-            - sword
-        - ranged_weapon
-            - bow
-            - crossbow
-            - slingshot
+        -weapon
+            - melee_weapon
+                - dagger
+                - katana
+                - machete
+                - spear
+                - sword
+            - ranged_weapon
+                - bow
+                - crossbow
+                - slingshot
     - armor
         - boots
         - chestplate
