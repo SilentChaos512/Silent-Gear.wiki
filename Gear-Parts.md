@@ -1,3 +1,9 @@
+## Valid Versions
+
+### This format is valid for **Minecraft 1.14.4 and 1.15.2 only**.
+
+For Minecraft 1.16.1 and up, see the page on materials: https://github.com/SilentChaos512/Silent-Gear/wiki/Materials
+
 ## Introduction
 
 Gear parts are items which as used to construct Silent Gear tools, weapons, and armor. There are a few different types of parts. The most notable are **mains**, which are used to craft tool heads and are typically the sole part used to craft armor. Other types include rods, grips, bindings, bowstrings, and tip upgrades. See the part types page (under Related Pages below) for a complete list.
