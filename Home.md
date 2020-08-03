@@ -17,10 +17,11 @@ Welcome to the Silent-Gear wiki! Below are **two sections**, one with pages that
 
 Pages useful for anyone creating a mod, mod pack, or data pack. Remember to **check the log file** if things are not working out! If Silent Gear is unable to read a file you created, it will tell you _why_ it failed, giving you clues of how to fix it.
 
-* [Gear Parts](https://github.com/SilentChaos512/Silent-Gear/wiki/Gear-Parts) - Add new parts/materials which can be used to craft tools and armor
+* [Materials](https://github.com/SilentChaos512/Silent-Gear/wiki/Materials) - Custom materials (Minecraft 1.15.2 and up)
     * [Gear Types](https://github.com/SilentChaos512/Silent-Gear/wiki/Gear-Types)
     * [Part Types](https://github.com/SilentChaos512/Silent-Gear/wiki/Part-Types)
-    * Older Page for 1.12.2 can be found [here](https://github.com/SilentChaos512/Silent-Gear/wiki/User-Defined-Materials-(Custom-Parts)) - While the new page covers version differences, this one was written before 1.13.
+* [~Old page on gear parts~](https://github.com/SilentChaos512/Silent-Gear/wiki/Gear-Parts) - Add new parts/materials which can be used to craft tools and armor (Minecraft 1.14.4 and 1.15.2)
+* [~Even older Page for 1.12.2~](https://github.com/SilentChaos512/Silent-Gear/wiki/User-Defined-Materials-(Custom-Parts)) - Why you do this to yourself?
 * [Loot Table Stuff](https://github.com/SilentChaos512/Silent-Gear/wiki/Loot-Table-Stuff) - If you want to add custom gear to loot tables, or consider the properties of tools when selecting drops
 * [Stats](https://github.com/SilentChaos512/Silent-Gear/wiki/Stats) - All the nitty-gritty details
 
