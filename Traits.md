@@ -214,7 +214,7 @@ Unfortunately there is no way currently to see the conditions in-game. But most 
 - `silentgems:sol`
 - Attacks sometimes deal more damage during the day
 - Max Level: 5
-### Icy
+### Sparking
 - `silentgems:sparking`
 - Gives swords the Lightning Aspect enchantment
 - Max Level: 2
