@@ -1,8 +1,8 @@
 Gear can be repaired in one of two ways, with **repair kits** or an **anvil**. Anvil repairs will get more durability out of the materials, but at the cost of XP. Repair kits have no XP cost and are easier to use, but are slightly less efficient with materials.
 
-# Repair Efficiency
+# Repair Efficiency and Repair Value
 
-Repair kits and some gear items and parts have a "repair efficiency" multiplier. When performing repairs, the repair efficiency of all involved items is multiplied by the durability of the repair material.
+Repair kits and some gear items and parts have a "repair efficiency" multiplier. When performing repairs, the repair efficiency of all involved items is multiplied by the durability of the repair material. Some materials also have a repair value stat, which their durability is multiplied by. This makes some materials more or less effective at repairing items.
 
 # Selecting Repair Materials
 
@@ -34,4 +34,4 @@ Repair kit capacity and repair efficiency can be changed for each repair kit tie
 
 # Anvil Repairs
 
-Works like vanilla. Place the gear item in the left slot and a stack of one or more compatible materials in the right slot.
+Works like vanilla. Place the gear item in the left slot and a stack of one or more compatible materials in the right slot. By default, anvil repairs have 50% repair efficiency, same as the azure repair kit.
