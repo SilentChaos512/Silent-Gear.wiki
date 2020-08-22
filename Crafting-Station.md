@@ -1,3 +1,5 @@
+# This block was removed in 1.16
+
 The crafting station is an upgraded crafting table. It has a modest internal inventory for storing frequently used items. A common use is for storing blueprints, but you can use the space for anything.
 
 Unlike the vanilla crafting table, the crafting station will keep items in its crafting grid when closing the interface. This also means it cannot be used by multiple players at once, and other players can see what is being crafted.
