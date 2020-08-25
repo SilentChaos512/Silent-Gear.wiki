@@ -26,6 +26,10 @@ Unfortunately there is no way currently to see the conditions in-game. But most 
 - `silentgear:aquatic`
 - Full set of armor gives water breathing, deals more damage to aquatic mobs
 - Max Level: 5
+### Brilliant
+- `silentgear:brilliant`
+- Piglins will not attack the wearer
+- Max Level: 1
 ### Brittle
 - `silentgear:brittle`
 - Gear sometimes takes extra damage (cancels with Malleable)
