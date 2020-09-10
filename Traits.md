@@ -1,4 +1,4 @@
-**Updated for version 1.8.2 on 2020-07-07**
+**Updated for version 2.1.x on 2020-09-10**
  
 Traits are unique abilities or properties of materials. Some will increase or decrease stats (often based on remaining durability), some give the user potion effects, and some change damage dealt to certain types of mobs. They can be attached to any part type, even upgrade parts.
 
@@ -14,155 +14,221 @@ Unfortunately there is no way currently to see the conditions in-game. But most 
  
 ## Built-In Traits
  
+### Accelerate
+- `silentgear:accelerate`
+- Increases harvest speed, attack speed, and ranged speed as the item is damaged. Repairing reverts the bonuses, same as all stat modifier traits.
+- Max Level: 5
+
 ### Adamant
 - `silentgear:adamant`
 - Armor increases damage resistance, tools deal more damage to mobs with a base health of more than 10 hearts
 - Max Level: 5
+
 ### Ancient
 - `silentgear:ancient`
 - Increases XP dropped by blocks and mobs
 - Max Level: 5
+
 ### Aquatic
 - `silentgear:aquatic`
 - Full set of armor gives water breathing, deals more damage to aquatic mobs
 - Max Level: 5
+
 ### Brilliant
 - `silentgear:brilliant`
 - Piglins will not attack the wearer
 - Max Level: 1
+
 ### Brittle
 - `silentgear:brittle`
 - Gear sometimes takes extra damage (cancels with Malleable)
 - Max Level: 5
+
 ### Bulky
 - `silentgear:bulky`
 - TODO, not tested
+
 ### Chilled
 - `silentgear:chilled`
 - Deals more damage the Nether and fire-immune mobs
 - Max Level: 5
+
 ### Chipping
 - `silentgear:chipping`
 - Reduces armor protection or increases harvest speed as gear is damaged
 - Max Level: 5
+
 ### Confetti!
 - `silentgear:confetti`
 - I like big boom boom
 - Max Level: 1
+
 ### Crude
 - `silentgear:crude`
 - Reduces synergy (cancels with Synergy Boost)
 - Max Level: 5
+
 ### Crushing
 - `silentgear:crushing`
 - Increases armor or decreases attack damage as gear is damaged
 - Max Level: 5
+
 ### Cursed
 - `silentgear:cursed`
 - Reduces luck (cancels with Lucky)
     - Luck is a vanilla attribute which influences loot in some cases
 - Max Level: 7
+
 ### Eroded
 - `silentgear:eroded`
 - Increases harvest speed and decreases attack damaged as gear is damaged
 - Max Level: 5
+
 ### Fiery
 - `silentgear:fiery`
 - Adds Fire Aspect or Flame to appropriate gear
 - Max Level: 2
+
 ### Flammable
 - `silentgear:flammable`
 - Item takes extra damage and can be destroyed permanently when wielder is on fire. Can be used as fuel in a furnace.
 - Max Level: 1
+
 ### Flame Ward
 - `silentgear:flame_ward`
 - Gives fire resistance on armor (full set only)
 - Max Level: 1
+
 ### Flexible
 - `silentgear:flexible`
 - Gear occasionally takes less damage (cancels with Brittle)
 - Max Level: 5
+
 ### Hard
 - `silentgear:hard`
 - Increases harvest speed or decreases ranged damage as item is damaged (cancels with Soft)
 - Max Level: 5
+
+### Heavy
+- `silentgear:heavy`
+- Armor decreases movement speed slightly
+- Max Level: 5
+
 ### Holy
 - `silentgear:holy`
 - Deals extra damage to the undead
 - Max Level: 5
+
 ### Indestructible
 - `silentgear:indestructible`
 - Items with this trait will no longer lose durability, but will retain the damage they had when given the trait. Indestructible items can still be repaired.
+- No material or part has this trait by default
 - Max Level: 1
+
 ### Jabberwocky
 - `silentgear:jabberwocky`
 - _’Twas brillig, and the slithy toves / Did gyre and gimble in the wabe_
 - Max Level: 1
+
 ### Jagged
 - `silentgear:jagged`
 - Increases attack damage as tool is damaged
 - Max Level: 5
+
+### Light
+- `silentgear:light`
+- Armor increases movement speed slightly
+- Max Level: 5
+
 ### Lucky
 - `silentgear:lucky`
 - Items gain a luck-increasing attribute, amount depends on level, cancels with Cursed
     - Luck is a vanilla attribute which influences loot in some cases
 - Max Level: 7
+
 ### Lustrous
 - `silentgear:lustrous`
 - Tools gain a large harvest speed boost when in light
 - Max Level: 5
+
 ### Magmatic
 - `silentgear:magmatic`
 - Auto-smelts mined blocks
 - Max Level: 1
+
 ### Magnetic
 - `silentgear:magnetic`
 - Pulls in nearby items
+
 ### Malleable
 - `silentgear:malleable`
 - Gear sometimes takes less damage (cancels with Brittle)
 - Max Level: 5
+
+### Moonwalker
+- `silentgear:moonwalker`
+- Reduces gravity for the wearer and reduces fall damage
+- Max Level: 5
+
 ### Multi-break
 - `silentgear:multi_break`
 - TODO, not coded
+
 ### Organic
 - `silentgear:organic`
 - Gains enchantability, but loses magic damage as the item is damaged
 - Max Level: 5
+
+### Racker
+- `silentgear:racker`
+- Creates and places netherrack when used at the cost of durability
+
 ### Radiation Protection
 - `silentgear:nc_radiation_protection`
 - Example trait
+
 ### Refractive
 - `silentgear:refractive`
 - Place phantom lights by right-clicking (costs 3 durability per use)
 - Max Level: 1
+
 ### Rustic
 - `silentgear:rustic`
 - Increases synergy if it's 100% or less
 - Max Level: 5
+
 ### Silky
 - `silentgear:silky`
 - Adds Silk Touch to harvest tools
 - Max Level: 1
+
 ### Soft
 - `silentgear:soft`
 - Reduces harvest speed as tool is damaged (cancels with Hard)
 - Max Level: 5
+
 ### Spoon
 - `silentgear:spoon`
 - Allows pickaxes (and only pickaxes) to work as both a pickaxe and shovel
 - Max Level: 1
+
 ### Stellar
 - `silentgear:stellar`
 - Armor gives speed and jump boost, items slowly repair themselves
 - Max Level: 5
+
 ### Synergistic
 - `silentgear:synergistic`
 - Gear gets a synergy bonus (if base value is more than 100%)
 - Max Level: 5
+
 ### Terminus
 - `silentgear:terminus`
-- Creates and places stone when item is used (1 durability per use)
+- Creates and places stone when item is used at the cost of durability
+
+### Vulcan
+- `silentgear:vulcan`
+- Creates and places obsidian when item is used. Has a high durability cost and a 5 second cooldown.
  
 ## Silent's Gems Traits
  
@@ -207,9 +273,6 @@ Unfortunately there is no way currently to see the conditions in-game. But most 
 - `silentgems:luna`
 - Attacks sometimes deal more damage during the night
 - Max Level: 5
-### Racker
-- `silentgems:racker`
-- Creates and places netherrack when used, 1 durability per use
 ### Runic
 - `silentgems:runic`
 - Deals additional magic damage, base on magic damage stat
