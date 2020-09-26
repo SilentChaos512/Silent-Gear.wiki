@@ -1,6 +1,6 @@
 **Updated for version 2.1.x on 2020-09-10**
  
-Traits are unique abilities or properties of materials. Some will increase or decrease stats (often based on remaining durability), some give the user potion effects, and some change damage dealt to certain types of mobs. They can be attached to any part type, even upgrade parts.
+Traits are unique abilities or properties of materials. Some will increase or decrease stats (often based on remaining durability), some give the user potion effects, and some change damage dealt to certain types of mobs. They can be attached to any material or part type, even upgrade parts.
 
 **Some traits are not included on any materials by default**, and most materials do not reach the max level of any trait. It's up to pack makers to make use of these, should they choose to.
  
@@ -143,7 +143,8 @@ Unfortunately there is no way currently to see the conditions in-game. But most 
 ### Lucky
 - `silentgear:lucky`
 - Items gain a luck-increasing attribute, amount depends on level, cancels with Cursed
-    - Luck is a vanilla attribute which influences loot in some cases
+    - Luck is a vanilla attribute which influences loot in some cases (typically just loot chests)
+    - **This has nothing to do with the Fortune enchantment!** Lucky will not increase drops from ores!
 - Max Level: 7
 
 ### Lustrous
@@ -159,6 +160,7 @@ Unfortunately there is no way currently to see the conditions in-game. But most 
 ### Magnetic
 - `silentgear:magnetic`
 - Pulls in nearby items
+- Max Level: 5
 
 ### Malleable
 - `silentgear:malleable`
@@ -185,11 +187,11 @@ Unfortunately there is no way currently to see the conditions in-game. But most 
 
 ### Radiation Protection
 - `silentgear:nc_radiation_protection`
-- Example trait
+- Example trait that adds NBT to gear
 
 ### Refractive
 - `silentgear:refractive`
-- Place phantom lights by right-clicking (costs 3 durability per use)
+- Place phantom lights by right-clicking, at the cost of durability
 - Max Level: 1
 
 ### Rustic
