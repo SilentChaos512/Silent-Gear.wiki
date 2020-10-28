@@ -346,15 +346,21 @@ All traits require a JSON file, but not all properties of traits can be controll
 
 These are the available trait types at time of writing:
 
-- `silentgear:simple_trait` - Does nothing by itself, typically used by mods for adding new behaviors. Could also be used as a "marker" trait, which could be [checked in loot tables](https://github.com/SilentChaos512/Silent-Gear/wiki/Loot-Table-Stuff#has_trait). [Example](https://github.com/SilentChaos512/Silent-Gear/blob/1.15/src/main/resources/data/silentgear/silentgear_traits/lustrous.json)
-- `silentgear:durability_trait` - Gives a random chance of taking extra durability damage (brittle) or not taking damage (flexible, malleable) [Example](https://github.com/SilentChaos512/Silent-Gear/blob/1.15/src/main/resources/data/silentgear/silentgear_traits/malleable.json)
-- `silentgear:enchantment_trait` - Adds enchantments to a gear item when crafted. Note that this will prevent the item from being enchanted through an enchanting table! Other means of enchanting (books, etc.) will still work of course. [Example](https://github.com/SilentChaos512/Silent-Gear/blob/1.15/src/main/resources/data/silentgear/silentgear_traits/fiery.json)
-- `silentgear:nbt_trait` - Adds arbitrary NBT to a gear item when crafted. This could be used to enable features from other mods. [Example](https://github.com/SilentChaos512/Silent-Gear/blob/1.15/src/main/resources/data/silentgear/silentgear_traits/nc_radiation_protection.json)
-- `silentgear:potion_effect_trait` - Gives potion effects when gear is equipped. Effects can vary by gear type and can require full suits of armor (each piece has the trait). [Example](https://github.com/SilentChaos512/Silent-Gear/blob/1.15/src/main/resources/data/silentgear/silentgear_traits/stellar.json)
-- `silentgear:stat_modifier_trait` - Adjusts the stats of the item based on durability. [Example](https://github.com/SilentChaos512/Silent-Gear/blob/1.15/src/main/resources/data/silentgear/silentgear_traits/chipping.json)
+- `silentgear:simple_trait` - Does nothing by itself, typically used by mods for adding new behaviors. Could also be used as a "marker" trait, which could be [checked in loot tables](https://github.com/SilentChaos512/Silent-Gear/wiki/Loot-Table-Stuff#has_trait). [Example](https://github.com/SilentChaos512/Silent-Gear/blob/1.16.x/src/generated/resources/data/silentgear/silentgear_traits/lustrous.json)
+
+- `silentgear:durability_trait` - Gives a random chance of taking extra durability damage (brittle) or not taking damage (flexible, malleable) [Example](https://github.com/SilentChaos512/Silent-Gear/blob/1.16.x/src/generated/resources/data/silentgear/silentgear_traits/malleable.json)
+
+- `silentgear:enchantment_trait` - Adds enchantments to a gear item when crafted. Note that this will prevent the item from being enchanted through an enchanting table! Other means of enchanting (books, etc.) will still work of course. [Example](https://github.com/SilentChaos512/Silent-Gear/blob/1.16.x/src/generated/resources/data/silentgear/silentgear_traits/fiery.json)
+
+- `silentgear:nbt_trait` - Adds arbitrary NBT to a gear item when crafted. This could be used to enable features from other mods. [Example](https://github.com/SilentChaos512/Silent-Gear/blob/1.16.x/src/main/resources/data/silentgear/silentgear_traits/nc_radiation_protection.json)
+
+- `silentgear:potion_effect_trait` - Gives potion effects when gear is equipped. Effects can vary by gear type and can require full suits of armor (each piece has the trait). [Example](https://github.com/SilentChaos512/Silent-Gear/tree/1.16.x/src/generated/resources/data/silentgear/silentgear_traits)
+
+- `silentgear:stat_modifier_trait` - Adjusts the stats of the item based on durability. [Example](https://github.com/SilentChaos512/Silent-Gear/blob/1.16.x/src/generated/resources/data/silentgear/silentgear_traits/chipping.json)
  
 Built-In Trait JSON files can be found in these locations:
-- [1.15.2](https://github.com/SilentChaos512/Silent-Gear/tree/1.15/src/main/resources/data/silentgear/silentgear_traits)
+- [1.16.x](https://github.com/SilentChaos512/Silent-Gear/tree/1.16.x/src/generated/resources/data/silentgear/silentgear_traits)
+- [1.15.2](https://github.com/SilentChaos512/Silent-Gear/tree/1.15/src/generated/resources/data/silentgear/silentgear_traits)
 - [1.14.x](https://github.com/SilentChaos512/Silent-Gear/tree/1.14/src/main/resources/data/silentgear/silentgear_traits)
 - [1.13.x](https://github.com/SilentChaos512/Silent-Gear/tree/1.13/src/main/resources/data/silentgear/silentgear/traits)
 - [1.12.2](https://github.com/SilentChaos512/Silent-Gear/tree/1.12/src/main/resources/assets/silentgear/traits)
