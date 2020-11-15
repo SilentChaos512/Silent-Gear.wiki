@@ -8,7 +8,7 @@ Welcome to the Silent-Gear wiki! Below are **two sections**, one with pages that
 * [Synergy](https://github.com/SilentChaos512/Silent-Gear/wiki/Synergy) - Mixing materials for additional bonuses
 * [Grades](https://github.com/SilentChaos512/Silent-Gear/wiki/Grades) - Grading and the material grader
 * [Stats](https://github.com/SilentChaos512/Silent-Gear/wiki/Stats) - I recommend players at least skim over the list of stats
-* [Traits](https://github.com/SilentChaos512/Silent-Gear/wiki/Traits) - Those things that many materials have
+* [Traits](https://github.com/SilentChaos512/Silent-Gear/wiki/Trait-List) (old page [here](https://github.com/SilentChaos512/Silent-Gear/wiki/Traits)) - Those things that many materials have
 * [Blueprint Book](https://github.com/SilentChaos512/Silent-Gear/wiki/Blueprint-Book) - Efficient storage for blueprints
 * [Commands](https://github.com/SilentChaos512/Silent-Gear/wiki/Commands) - List of available commands
 * [Supercharger](https://github.com/SilentChaos512/SilentGems/wiki/Supercharger-(SGear)) (_Silent's Gems_) - Supercharging parts greatly increases their stats
