@@ -48,11 +48,15 @@ For reference, iron armor is 15 and diamond is 33. **NOTE**: See note for durabi
 
 * **Attack Speed** (`silentgear:attack_speed`) (min -4, max 0?) - Recovery speed after swinging the item. The way Minecraft handles attack speed is weird: it's stored as a negative number, but is displayed as that number plus four.
 
-### Ranged Weapons
+### Ranged Weapons and Projectiles/Ammo
 
 * **Ranged Damage** (`silentgear:ranged_damage`) - Damage added to projectiles fired by ranged weapons (bows).
 
 * **Ranged Speed** (`silentgear:ranged_speed`) (max 10) - Draw speed for ranged weapons. Unlike the funky attack speed for melee weapons, this is straight multiplier. Bows are currently the only ranged weapon. Note that bows clamp their draw speed to between 0.5 and 5 seconds (standard is 1 second), so the max is more like 2 for bows.
+
+* **Projectile Speed** (`silentgear:projectile_speed`) - Multiplier for speed of projectiles when fired
+
+* **Projectile Accuracy** (`silentgear:projectile_accuracy`) - Higher values will reduce the inaccuracy added by weapons such as bows, reducing spread
 
 ### Armor
 
