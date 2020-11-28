@@ -1,15 +1,13 @@
-Synergy is a measure of how well the main parts in a gear item are working together. The synergy value applies a multiplier to some of the gear's stats. A single-material gear item will have 100% synergy, which adds no multiplier. By mixing materials, that value can be increased (or decreased if the parts are drastically different).
+Synergy is a measure of how well the materials in a part are working together. The synergy value applies a multiplier to some of the part's stats. A single-material part will have 100% synergy, which adds no multiplier. By mixing materials, that value can be increased (or decreased if the materials are drastically different).
+
+In older versions, synergy was calculated for the final gear item, based on the main parts only. In recent versions, synergy only applies to parts. The parts will contribute whatever stats they have to the final item (after synergy is applied).
 
 # How Synergy is Calculated
-Synergy is first based on the **number of unique main parts** (as in different type, not the number of items used in crafting). This has diminishing returns. Second, synergy is reduced based on the **differences in tier and rarity**, compared to the highest tier and rarity in the gear. With poorly matched parts, synergy can drop below 100%, weakening the item crafted, but that's difficult to pull off.
 
-Theoretical, the max synergy value is about 131% with the formula used in version 0.3.2. In version 0.4.0, the formula is changing to reduce how quickly the curve levels off. That means more increase for the first few parts, and the max will be higher, probably 140-150%.
+Synergy is first based on the **number of unique materials** (as in different type, not the number of items used in crafting). This has diminishing returns. Second, synergy is _reduced_ based on the **differences in tier and rarity**, compared to the highest tier and rarity in the gear. With poorly matched parts, synergy can drop below 100%, weakening the crafted part.
 
-(TL;DR) In other words, **add different parts when crafting tool heads and armor**, but try to pick parts with **similar tier and rarity**. Matching tiers is easy enough, but odds are you won't be able to match rarity exactly most of the time.
+(TL;DR) In other words, **add different materials when crafting gear parts**, but try to pick materials with **similar tier and rarity**. Matching tiers is easy enough, but odds are you will not be able to match rarity exactly most of the time.
 
 # Traits
 
-Some traits may affect synergy. Silent Gear adds two: **synergistic** and **crude**. These two traits cancel out.
-
-* **Synergistic** - Increases synergy if it is greater than 100%. If base synergy is 100% or less, it does nothing.
-* **Crude** - Decreases synergy, regardless of the base synergy value. This trait is found on **rough rods**.
+Some traits may affect synergy, increasing or decreasing it depending on the value before traits are applied. Please see the [trait list page](https://github.com/SilentChaos512/Silent-Gear/wiki/Trait-List) and search for `silentgear:synergy` traits. Your mod pack's author may have provided a similar page on their own wiki. If not, they can easily generate one with a command.
