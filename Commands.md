@@ -78,6 +78,12 @@ Commands pertaining to the new material system (WIP) from newer builds.
 
 - Provides the short description of the trait (if available)
 
+## `sgear_trais dump_md`
+
+- `/sgear_traits dump_md`
+- Creates a markdown text file containing information on all loaded traits
+- The [Trait List page](https://github.com/SilentChaos512/Silent-Gear/wiki/Trait-List) is generated with this command
+
 ## `sgear_traits list`
 
 - `/sgear_traits list`
