@@ -1,8 +1,14 @@
 # Traits
 
-Generated in-game by `sgear_traits dump_md` command on 2020/11/15 15:26:54
+Generated in-game by `sgear_traits dump_md` command on 2020/11/28 10:03:02
 
 This data may or may not be accurate depending on the mod pack you are playing and the mods or data packs installed.
+
+## Data Sources
+
+The following mods and data packs have added traits to the output. Running the dump command yourself may produce different results.
+
+- Silent Gear (silentgear)
 
 ## Trait Types
 
@@ -12,22 +18,24 @@ Code for traits and their serializers can be found in `net.silentchaos512.gear.g
 Note that "simple" traits are often used where custom code is required.
 They are not especially useful when just defined by a data pack.
 
-- `silentgear:synergy`
-- `silentgear:durability_trait`
-- `silentgear:stat_modifier_trait`
-- `silentgear:nbt_trait`
-- `silentgear:target_effect`
-- `silentgear:enchantment_trait`
-- `silentgear:simple_trait`
-- `silentgear:block_placer`
-- `silentgear:attribute_trait`
-- `silentgear:damage_type_trait`
-- `silentgear:potion_effect_trait`
+- `silentgear:block_filler` _(net.silentchaos512.gear.gear.trait.BlockFillerTrait)_
+- `silentgear:synergy` _(net.silentchaos512.gear.gear.trait.SynergyTrait)_
+- `silentgear:durability_trait` _(net.silentchaos512.gear.gear.trait.DurabilityTrait)_
+- `silentgear:stat_modifier_trait` _(net.silentchaos512.gear.gear.trait.StatModifierTrait)_
+- `silentgear:nbt_trait` _(net.silentchaos512.gear.gear.trait.NBTTrait)_
+- `silentgear:target_effect` _(net.silentchaos512.gear.gear.trait.TargetEffectTrait)_
+- `silentgear:enchantment_trait` _(net.silentchaos512.gear.gear.trait.EnchantmentTrait)_
+- `silentgear:simple_trait` _(net.silentchaos512.gear.gear.trait.SimpleTrait)_
+- `silentgear:block_placer` _(net.silentchaos512.gear.gear.trait.BlockPlacerTrait)_
+- `silentgear:attribute_trait` _(net.silentchaos512.gear.gear.trait.AttributeTrait)_
+- `silentgear:damage_type_trait` _(net.silentchaos512.gear.gear.trait.DamageTypeTrait)_
+- `silentgear:potion_effect_trait` _(net.silentchaos512.gear.gear.trait.PotionEffectTrait)_
 
 ## List of Traits
 ### [Accelerate](https://github.com/SilentChaos512/Silent-Gear/tree/1.16.x/src/generated/resources/data/silentgear/silentgear_traits/accelerate.json)
 - Gains harvest speed, attack speed, and ranged speed as damaged
-- Found On: Azure Electrum (Main, Tool Rod)
+- Found On:
+  - Materials: **Azure Electrum** _(Main, Tool Rod)_
 - ID: `silentgear:accelerate`
 - Type: `silentgear:stat_modifier_trait`
 - Max Level: 5
@@ -38,7 +46,8 @@ They are not especially useful when just defined by a data pack.
 
 ### [Adamant](https://github.com/SilentChaos512/Silent-Gear/tree/1.16.x/src/generated/resources/data/silentgear/silentgear_traits/adamant.json)
 - Armor increases damage resistance, tools deal more damage to mobs with a base health of more than 10 hearts
-- Found On: Nothing
+- Found On:
+  - Materials: Nothing
 - ID: `silentgear:adamant`
 - Type: `silentgear:potion_effect_trait`
 - Max Level: 5
@@ -48,14 +57,16 @@ They are not especially useful when just defined by a data pack.
 
 ### [Ancient](https://github.com/SilentChaos512/Silent-Gear/tree/1.16.x/src/generated/resources/data/silentgear/silentgear_traits/ancient.json)
 - Increases XP dropped by blocks and mobs
-- Found On: End Stone (Main, Tool Rod), Stone (Main)
+- Found On:
+  - Materials: **End Stone** _(Main, Tool Rod)_, **Stone** _(Main)_
 - ID: `silentgear:ancient`
 - Type: `silentgear:simple_trait`
 - Max Level: 5
 
 ### [Aquatic](https://github.com/SilentChaos512/Silent-Gear/tree/1.16.x/src/generated/resources/data/silentgear/silentgear_traits/aquatic.json)
 - Full set of armor gives water breathing, deals more damage to aquatic mobs
-- Found On: Prismarine (Coating)
+- Found On:
+  - Materials: **Prismarine** _(Coating)_
 - ID: `silentgear:aquatic`
 - Type: `silentgear:potion_effect_trait`
 - Max Level: 5
@@ -65,24 +76,27 @@ They are not especially useful when just defined by a data pack.
 
 ### [Brilliant](https://github.com/SilentChaos512/Silent-Gear/tree/1.16.x/src/generated/resources/data/silentgear/silentgear_traits/brilliant.json)
 - Shiny! Piglin like.
-- Found On: Blaze Gold (Main), Gold (Main)
+- Found On:
+  - Materials: **Blaze Gold** _(Main)_, **Gold** _(Main)_
 - ID: `silentgear:brilliant`
 - Type: `silentgear:simple_trait`
 - Max Level: 1
 
 ### [Brittle](https://github.com/SilentChaos512/Silent-Gear/tree/1.16.x/src/generated/resources/data/silentgear/silentgear_traits/brittle.json)
 - Gear sometimes takes extra damage (cancels with Malleable)
-- Found On: Basalt (Main, Tool Rod), Blackstone (Main, Tool Rod), Diamond (Tip Upgrade, Main, Tool Rod), Emerald (Tip Upgrade, Main, Tool Rod), Flint (Tool Rod), Obsidian (Tool Rod), Quartz (Tool Rod), Stone (Tool Rod), Terracotta (Main, Tool Rod)
+- Found On:
+  - Materials: **Basalt** _(Main, Tool Rod)_, **Blackstone** _(Main, Tool Rod)_, **Diamond** _(Tip Upgrade, Main, Tool Rod)_, **Emerald** _(Tip Upgrade, Main, Tool Rod)_, **Flint** _(Tool Rod)_, **Obsidian** _(Tool Rod)_, **Quartz** _(Tool Rod)_, **Stone** _(Tool Rod)_, **Terracotta** _(Main, Tool Rod)_
 - ID: `silentgear:brittle`
 - Type: `silentgear:durability_trait`
 - Max Level: 5
-- Cancels With: silentgear:malleable
+- Cancels With: `silentgear:malleable`
 - Extra Info:
   - 1.0 damage with a 10% chance per level
 
 ### [Bulky](https://github.com/SilentChaos512/Silent-Gear/tree/1.16.x/src/generated/resources/data/silentgear/silentgear_traits/bulky.json)
 - TODO, not tested
-- Found On: Nothing
+- Found On:
+  - Materials: Nothing
 - ID: `silentgear:bulky`
 - Type: `silentgear:stat_modifier_trait`
 - Max Level: 5
@@ -90,57 +104,65 @@ They are not especially useful when just defined by a data pack.
   - Attack Speed: -0.075 * level * damage
 
 ### [Chilled](https://github.com/SilentChaos512/Silent-Gear/tree/1.16.x/src/generated/resources/data/silentgear/silentgear_traits/chilled.json)
-- Deals more damage the Nether and fire-immune mobs
-- Found On: Nothing
+- Deals more damage to Nether and fire-immune mobs
+- Found On:
+  - Materials: Nothing
 - ID: `silentgear:chilled`
 - Type: `silentgear:simple_trait`
 - Max Level: 5
 
 ### [Chipping](https://github.com/SilentChaos512/Silent-Gear/tree/1.16.x/src/generated/resources/data/silentgear/silentgear_traits/chipping.json)
 - Reduces armor or increases harvest speed as gear is damaged
-- Found On: Basalt (Main, Tool Rod), Bone (Main), Obsidian (Tool Rod), Quartz (Tip Upgrade), Terracotta (Main)
+- Found On:
+  - Materials: **Basalt** _(Main, Tool Rod)_, **Bone** _(Main)_, **Obsidian** _(Tool Rod)_, **Quartz** _(Tip Upgrade)_, **Terracotta** _(Main)_
 - ID: `silentgear:chipping`
 - Type: `silentgear:stat_modifier_trait`
 - Max Level: 5
 - Extra Info:
-  - Harvest Speed: 0.25 * level * damage * value
   - Armor: -0.075 * level * damage * value
+  - Harvest Speed: 0.25 * level * damage * value
 
 ### [Confetti!](https://github.com/SilentChaos512/Silent-Gear/tree/1.16.x/src/generated/resources/data/silentgear/silentgear_traits/confetti.json)
 - I like big boom boom
-- Found On: Nothing
+- Found On:
+  - Materials: Nothing
 - ID: `silentgear:confetti`
 - Type: `silentgear:simple_trait`
 - Max Level: 5
 
 ### [Crude](https://github.com/SilentChaos512/Silent-Gear/tree/1.16.x/src/generated/resources/data/silentgear/silentgear_traits/crude.json)
 - Reduces synergy (cancels with Synergy Boost)
-- Found On: Rough Wood (Tool Rod)
+- Found On:
+  - Materials: **Rough Wood** _(Tool Rod)_
 - ID: `silentgear:crude`
 - Type: `silentgear:synergy`
 - Max Level: 5
-- Cancels With: silentgear:synergistic, silentgear:rustic
+- Cancels With: `silentgear:synergistic`, `silentgear:rustic`
 - Extra Info:
--0.04 synergy if greater than 0.0
+  - Please read [this page](https://github.com/SilentChaos512/Silent-Gear/wiki/Synergy) for more information on synergy
+  - -0.04 synergy if greater than 0%
 
 ### [Crushing](https://github.com/SilentChaos512/Silent-Gear/tree/1.16.x/src/generated/resources/data/silentgear/silentgear_traits/crushing.json)
 - Increases armor or decreases attack damage as gear is damaged
-- Found On: Obsidian (Main), Quartz (Main), Stone (Tool Rod), Terracotta (Tool Rod)
+- Found On:
+  - Materials: **Obsidian** _(Main)_, **Quartz** _(Main)_, **Stone** _(Tool Rod)_, **Terracotta** _(Tool Rod)_
 - ID: `silentgear:crushing`
 - Type: `silentgear:stat_modifier_trait`
 - Max Level: 5
 - Extra Info:
-  - Attack Damage: -0.1667 * level * damage * value
   - Armor: 0.05 * level * damage * value
+  - Attack Damage: -0.1667 * level * damage * value
 
 ### [Cursed](https://github.com/SilentChaos512/Silent-Gear/tree/1.16.x/src/generated/resources/data/silentgear/silentgear_traits/cursed.json)
 - Reduces luck, how unfortunate
-- Found On: Nothing
+- Found On:
+  - Materials: Nothing
 - ID: `silentgear:cursed`
 - Type: `silentgear:attribute_trait`
 - Max Level: 7
-- Cancels With: silentgear:lucky
+- Cancels With: `silentgear:lucky`
 - Extra Info:
+  - Please see the extra info on the Lucky trait and this wiki page: https://minecraft.gamepedia.com/Luck
   - all/mainhand
     - minecraft:generic.luck: ADDITION [-0.5, -1.0, -1.5, -2.0, -3.0, -4.0, -5.0]
   - all/offhand
@@ -148,18 +170,20 @@ They are not especially useful when just defined by a data pack.
 
 ### [Eroded](https://github.com/SilentChaos512/Silent-Gear/tree/1.16.x/src/generated/resources/data/silentgear/silentgear_traits/eroded.json)
 - Increases harvest speed and reduces attack damage as gear is damaged
-- Found On: Netherrack (Main, Tool Rod)
+- Found On:
+  - Materials: **Netherrack** _(Main, Tool Rod)_
 - ID: `silentgear:eroded`
 - Type: `silentgear:stat_modifier_trait`
 - Max Level: 5
-- Cancels With: silentgear:jagged
+- Cancels With: `silentgear:jagged`
 - Extra Info:
   - Attack Damage: -0.15 * level * damage * value
   - Harvest Speed: 0.15 * level * damage * value
 
 ### [Fiery](https://github.com/SilentChaos512/Silent-Gear/tree/1.16.x/src/generated/resources/data/silentgear/silentgear_traits/fiery.json)
 - Adds Fire Aspect or Flame to appropriate gear
-- Found On: Blaze Gold (Tip Upgrade), Crimson Iron (Tip Upgrade)
+- Found On:
+  - Materials: **Blaze Gold** _(Tip Upgrade)_, **Crimson Iron** _(Tip Upgrade)_
 - ID: `silentgear:fiery`
 - Type: `silentgear:enchantment_trait`
 - Max Level: 2
@@ -171,7 +195,8 @@ They are not especially useful when just defined by a data pack.
 
 ### [Flame Ward](https://github.com/SilentChaos512/Silent-Gear/tree/1.16.x/src/generated/resources/data/silentgear/silentgear_traits/flame_ward.json)
 - Gives fire resistance on armor (full set only)
-- Found On: Crimson Steel (Main)
+- Found On:
+  - Materials: **Crimson Steel** _(Main)_
 - ID: `silentgear:flame_ward`
 - Type: `silentgear:potion_effect_trait`
 - Max Level: 1
@@ -181,39 +206,43 @@ They are not especially useful when just defined by a data pack.
 
 ### [Flammable](https://github.com/SilentChaos512/Silent-Gear/tree/1.16.x/src/generated/resources/data/silentgear/silentgear_traits/flammable.json)
 - Takes damage when on fire and can be used as fuel
-- Found On: Wooden (Main)
+- Found On:
+  - Materials: **Wooden** _(Main)_
 - ID: `silentgear:flammable`
 - Type: `silentgear:simple_trait`
 - Max Level: 1
 
 ### [Flexible](https://github.com/SilentChaos512/Silent-Gear/tree/1.16.x/src/generated/resources/data/silentgear/silentgear_traits/flexible.json)
 - Gear occasionally takes less damage (cancels with Brittle)
-- Found On: Azure Electrum (Tool Rod), Azure Silver (Tool Rod), Blaze Gold (Tool Rod), Bone (Tool Rod), Flax (Binding), Leather (Grip), Netherrack (Main, Tool Rod), Netherwood (Main, Tool Rod), Sinew (Binding, Bowstring), String (Binding), Wooden (Main, Tool Rod)
+- Found On:
+  - Materials: **Azure Electrum** _(Tool Rod)_, **Azure Silver** _(Tool Rod)_, **Blaze Gold** _(Tool Rod)_, **Bone** _(Tool Rod)_, **Flax** _(Binding)_, **Leather** _(Grip)_, **Netherrack** _(Main, Tool Rod)_, **Netherwood** _(Main, Tool Rod)_, **Sinew** _(Binding, Bowstring)_, **String** _(Binding)_, **Wooden** _(Main, Tool Rod)_
 - ID: `silentgear:flexible`
 - Type: `silentgear:durability_trait`
 - Max Level: 5
-- Cancels With: silentgear:brittle
+- Cancels With: `silentgear:brittle`
 - Extra Info:
   - -1.0 damage with a 5% chance per level
 
 ### [Hard](https://github.com/SilentChaos512/Silent-Gear/tree/1.16.x/src/generated/resources/data/silentgear/silentgear_traits/hard.json)
 - Increases harvest speed or decreases ranged damage as item is damaged (cancels with Soft)
-- Found On: Blackstone (Main, Tool Rod), Crimson Iron (Main), Crimson Steel (Main)
+- Found On:
+  - Materials: **Blackstone** _(Main, Tool Rod)_, **Crimson Iron** _(Main)_, **Crimson Steel** _(Main)_
 - ID: `silentgear:hard`
 - Type: `silentgear:stat_modifier_trait`
 - Max Level: 5
-- Cancels With: silentgear:soft
+- Cancels With: `silentgear:soft`
 - Extra Info:
   - Ranged Damage: -0.1 * level * damage * value
   - Harvest Speed: 0.05 * level * damage * value
 
 ### [Heavy](https://github.com/SilentChaos512/Silent-Gear/tree/1.16.x/src/generated/resources/data/silentgear/silentgear_traits/heavy.json)
 - Armor decreases movement speed
-- Found On: Nothing
+- Found On:
+  - Materials: Nothing
 - ID: `silentgear:heavy`
 - Type: `silentgear:attribute_trait`
 - Max Level: 5
-- Cancels With: silentgear:light
+- Cancels With: `silentgear:light`
 - Extra Info:
   - armor/head
     - minecraft:generic.movement_speed: MULTIPLY_BASE [-0.01, -0.02, -0.03, -0.04, -0.05]
@@ -226,43 +255,48 @@ They are not especially useful when just defined by a data pack.
 
 ### [Holy](https://github.com/SilentChaos512/Silent-Gear/tree/1.16.x/src/generated/resources/data/silentgear/silentgear_traits/holy.json)
 - Deals extra damage to the undead
-- Found On: Lapis Lazuli (Tip Upgrade)
+- Found On:
+  - Materials: **Lapis Lazuli** _(Tip Upgrade)_
 - ID: `silentgear:holy`
 - Type: `silentgear:damage_type_trait`
 - Max Level: 5
 
 ### [Indestructible](https://github.com/SilentChaos512/Silent-Gear/tree/1.16.x/src/generated/resources/data/silentgear/silentgear_traits/indestructible.json)
 - Prevents durability loss
-- Found On: Nothing
+- Found On:
+  - Materials: Nothing
 - ID: `silentgear:indestructible`
 - Type: `silentgear:simple_trait`
 - Max Level: 1
 
 ### [Jabberwocky](https://github.com/SilentChaos512/Silent-Gear/tree/1.16.x/src/generated/resources/data/silentgear/silentgear_traits/jabberwocky.json)
 - ’Twas brillig, and the slithy toves / Did gyre and gimble in the wabe
-- Found On: Nothing
+- Found On:
+  - Materials: Nothing
 - ID: `silentgear:jabberwocky`
 - Type: `silentgear:simple_trait`
 - Max Level: 1
 
 ### [Jagged](https://github.com/SilentChaos512/Silent-Gear/tree/1.16.x/src/generated/resources/data/silentgear/silentgear_traits/jagged.json)
 - Increases attack damage or decreased ranged damage as item is damaged
-- Found On: Blackstone (Main, Tool Rod), End Stone (Main, Tool Rod), Flint (Main, Tool Rod), Netherwood (Main), Obsidian (Main), Quartz (Tip Upgrade, Main), Wooden (Main)
+- Found On:
+  - Materials: **Blackstone** _(Main, Tool Rod)_, **End Stone** _(Main, Tool Rod)_, **Flint** _(Main, Tool Rod)_, **Netherwood** _(Main)_, **Obsidian** _(Main)_, **Quartz** _(Tip Upgrade, Main)_, **Wooden** _(Main)_
 - ID: `silentgear:jagged`
 - Type: `silentgear:stat_modifier_trait`
 - Max Level: 5
-- Cancels With: silentgear:eroded
+- Cancels With: `silentgear:eroded`
 - Extra Info:
   - Ranged Damage: -0.1667 * level * damage * value
   - Attack Damage: 0.1667 * level * damage * value
 
 ### [Light](https://github.com/SilentChaos512/Silent-Gear/tree/1.16.x/src/generated/resources/data/silentgear/silentgear_traits/light.json)
 - Armor increases movement speed
-- Found On: Azure Electrum (Main)
+- Found On:
+  - Materials: **Azure Electrum** _(Main)_
 - ID: `silentgear:light`
 - Type: `silentgear:attribute_trait`
 - Max Level: 5
-- Cancels With: silentgear:heavy
+- Cancels With: `silentgear:heavy`
 - Extra Info:
   - armor/head
     - minecraft:generic.movement_speed: MULTIPLY_BASE [0.01, 0.02, 0.03, 0.04, 0.05]
@@ -275,12 +309,14 @@ They are not especially useful when just defined by a data pack.
 
 ### [Lucky](https://github.com/SilentChaos512/Silent-Gear/tree/1.16.x/src/generated/resources/data/silentgear/silentgear_traits/lucky.json)
 - Adds luck when held (this is not Fortune)
-- Found On: Lapis Lazuli (Tip Upgrade)
+- Found On:
+  - Materials: **Lapis Lazuli** _(Tip Upgrade)_
 - ID: `silentgear:lucky`
 - Type: `silentgear:attribute_trait`
 - Max Level: 7
-- Cancels With: silentgear:cursed
+- Cancels With: `silentgear:cursed`
 - Extra Info:
+  - **Luck has nothing to do with the Fortune enchantment!** It affects loot from some loot tables, but not most. It does not increase drops from normal ores. Please read here for more information: https://minecraft.gamepedia.com/Luck
   - all/mainhand
     - minecraft:generic.luck: ADDITION [0.5, 1.0, 1.5, 2.0, 3.0, 4.0, 5.0]
   - all/offhand
@@ -288,38 +324,43 @@ They are not especially useful when just defined by a data pack.
 
 ### [Lustrous](https://github.com/SilentChaos512/Silent-Gear/tree/1.16.x/src/generated/resources/data/silentgear/silentgear_traits/lustrous.json)
 - Tools gain a large harvest speed boost when in light
-- Found On: Diamond (Tip Upgrade, Main, Tool Rod), Glowstone (Tip Upgrade)
+- Found On:
+  - Materials: **Diamond** _(Tip Upgrade, Main, Tool Rod)_, **Glowstone** _(Tip Upgrade)_
 - ID: `silentgear:lustrous`
 - Type: `silentgear:simple_trait`
 - Max Level: 5
 
 ### [Magmatic](https://github.com/SilentChaos512/Silent-Gear/tree/1.16.x/src/generated/resources/data/silentgear/silentgear_traits/magmatic.json)
 - Auto-smelting
-- Found On: Crimson Steel (Tip Upgrade)
+- Found On:
+  - Materials: **Crimson Steel** _(Tip Upgrade)_
 - ID: `silentgear:magmatic`
 - Type: `silentgear:simple_trait`
 - Max Level: 1
 
 ### [Magnetic](https://github.com/SilentChaos512/Silent-Gear/tree/1.16.x/src/generated/resources/data/silentgear/silentgear_traits/magnetic.json)
 - Pulls in nearby items
-- Found On: Iron (Main, Tool Rod)
+- Found On:
+  - Materials: **Iron** _(Main, Tool Rod)_
 - ID: `silentgear:magnetic`
 - Type: `silentgear:simple_trait`
 - Max Level: 5
 
 ### [Malleable](https://github.com/SilentChaos512/Silent-Gear/tree/1.16.x/src/generated/resources/data/silentgear/silentgear_traits/malleable.json)
 - Gear sometimes takes less damage (cancels with Brittle)
-- Found On: Azure Electrum (Tip Upgrade, Main), Azure Silver (Tip Upgrade, Main), Blaze Gold (Main), Crimson Iron (Main, Tool Rod), Crimson Steel (Main, Tool Rod), Gold (Tip Upgrade, Main, Tool Rod), Iron (Tip Upgrade, Main)
+- Found On:
+  - Materials: **Azure Electrum** _(Tip Upgrade, Main)_, **Azure Silver** _(Tip Upgrade, Main)_, **Blaze Gold** _(Main)_, **Crimson Iron** _(Main, Tool Rod)_, **Crimson Steel** _(Main, Tool Rod)_, **Gold** _(Tip Upgrade, Main, Tool Rod)_, **Iron** _(Tip Upgrade, Main)_
 - ID: `silentgear:malleable`
 - Type: `silentgear:durability_trait`
 - Max Level: 5
-- Cancels With: silentgear:brittle
+- Cancels With: `silentgear:brittle`
 - Extra Info:
   - -1.0 damage with a 10% chance per level
 
 ### [Moonwalker](https://github.com/SilentChaos512/Silent-Gear/tree/1.16.x/src/generated/resources/data/silentgear/silentgear_traits/moonwalker.json)
 - I don't believe in gravity!
-- Found On: Azure Silver (Main)
+- Found On:
+  - Materials: **Azure Silver** _(Main)_
 - ID: `silentgear:moonwalker`
 - Type: `silentgear:attribute_trait`
 - Max Level: 5
@@ -329,25 +370,28 @@ They are not especially useful when just defined by a data pack.
 
 ### [Multi-break](https://github.com/SilentChaos512/Silent-Gear/tree/1.16.x/src/generated/resources/data/silentgear/silentgear_traits/multi_break.json)
 - TODO, not coded
-- Found On: Nothing
+- Found On:
+  - Materials: Nothing
 - ID: `silentgear:multi_break`
 - Type: `silentgear:simple_trait`
 - Max Level: 5
 
 ### [Organic](https://github.com/SilentChaos512/Silent-Gear/tree/1.16.x/src/generated/resources/data/silentgear/silentgear_traits/organic.json)
 - Gains enchantability, but loses magic damage as the item is damaged
-- Found On: String (Bowstring)
+- Found On:
+  - Materials: **String** _(Bowstring)_
 - ID: `silentgear:organic`
 - Type: `silentgear:stat_modifier_trait`
 - Max Level: 5
-- Cancels With: silentgear:eroded
+- Cancels With: `silentgear:eroded`
 - Extra Info:
   - Enchantability: 0.1 * level * damage * value
   - Magic Damage: -0.15 * level * damage * value
 
 ### [Racker](https://github.com/SilentChaos512/Silent-Gear/tree/1.16.x/src/generated/resources/data/silentgear/silentgear_traits/racker.json)
 - Places netherrack at the cost of durability
-- Found On: Nothing
+- Found On:
+  - Materials: Nothing
 - ID: `silentgear:racker`
 - Type: `silentgear:block_placer`
 - Max Level: 1
@@ -357,7 +401,8 @@ They are not especially useful when just defined by a data pack.
 
 ### [Refractive](https://github.com/SilentChaos512/Silent-Gear/tree/1.16.x/src/generated/resources/data/silentgear/silentgear_traits/refractive.json)
 - Place phantom lights when used
-- Found On: Glowstone (Tip Upgrade)
+- Found On:
+  - Materials: **Glowstone** _(Tip Upgrade)_
 - ID: `silentgear:refractive`
 - Type: `silentgear:block_placer`
 - Max Level: 1
@@ -365,19 +410,42 @@ They are not especially useful when just defined by a data pack.
   - Places: silentgear:phantom_light
   - Durability Cost: 5
 
+### [Road Maker](https://github.com/SilentChaos512/Silent-Gear/tree/1.16.x/src/generated/resources/data/silentgear/silentgear_traits/road_maker.json)
+- Turns dirt-like blocks into grass paths
+- Found On:
+  - Materials: Nothing
+  - Parts: **Road Maker Upgrade**
+- ID: `silentgear:road_maker`
+- Type: `silentgear:block_filler`
+- Max Level: 1
+- Extra Info:
+  - Fills with: minecraft:grass_path
+  - Replaces
+    - Block: minecraft:grass_block
+    - Does not replace tile entities
+  - Fill Area
+    - X: 3 (+1)
+    - Y: 1 (+0)
+    - Z: 3 (+1)
+    - On sneak: PASS
+  - Durability Cost: 0.5
+
 ### [Rustic](https://github.com/SilentChaos512/Silent-Gear/tree/1.16.x/src/generated/resources/data/silentgear/silentgear_traits/rustic.json)
 - Increases synergy if it's 100% or less
-- Found On: Terracotta (Main, Tool Rod)
+- Found On:
+  - Materials: **Terracotta** _(Main, Tool Rod)_
 - ID: `silentgear:rustic`
 - Type: `silentgear:synergy`
 - Max Level: 5
-- Cancels With: silentgear:synergistic
+- Cancels With: `silentgear:synergistic`
 - Extra Info:
-+0.05 synergy if between 0.749 and 1.001
+  - Please read [this page](https://github.com/SilentChaos512/Silent-Gear/wiki/Synergy) for more information on synergy
+  - +0.05 synergy if between 74% and 100%
 
 ### [Silky](https://github.com/SilentChaos512/Silent-Gear/tree/1.16.x/src/generated/resources/data/silentgear/silentgear_traits/silky.json)
 - Adds Silk Touch to harvest tools
-- Found On: Nothing
+- Found On:
+  - Materials: Nothing
 - ID: `silentgear:silky`
 - Type: `silentgear:enchantment_trait`
 - Max Level: 1
@@ -387,24 +455,28 @@ They are not especially useful when just defined by a data pack.
 
 ### [Soft](https://github.com/SilentChaos512/Silent-Gear/tree/1.16.x/src/generated/resources/data/silentgear/silentgear_traits/soft.json)
 - Reduces harvest speed as tool is damaged (cancels with Hard)
-- Found On: Azure Silver (Tip Upgrade, Main), Blaze Gold (Tip Upgrade, Main), Gold (Tip Upgrade, Main)
+- Found On:
+  - Materials: **Azure Silver** _(Tip Upgrade, Main)_, **Blaze Gold** _(Tip Upgrade, Main)_, **Gold** _(Tip Upgrade, Main)_
 - ID: `silentgear:soft`
 - Type: `silentgear:stat_modifier_trait`
 - Max Level: 5
-- Cancels With: silentgear:hard
+- Cancels With: `silentgear:hard`
 - Extra Info:
   - Harvest Speed: -0.15 * level * damage * value
 
 ### [Spoon](https://github.com/SilentChaos512/Silent-Gear/tree/1.16.x/src/generated/resources/data/silentgear/silentgear_traits/spoon.json)
 - Pickaxes can mine soil
-- Found On: Nothing
+- Found On:
+  - Materials: Nothing
+  - Parts: **Spoon Upgrade**
 - ID: `silentgear:spoon`
 - Type: `silentgear:simple_trait`
 - Max Level: 1
 
 ### [Stellar](https://github.com/SilentChaos512/Silent-Gear/tree/1.16.x/src/generated/resources/data/silentgear/silentgear_traits/stellar.json)
 - Armor gives speed and jump boost, items slowly repair themselves
-- Found On: Nothing
+- Found On:
+  - Materials: Nothing
 - ID: `silentgear:stellar`
 - Type: `silentgear:potion_effect_trait`
 - Max Level: 5
@@ -415,17 +487,20 @@ They are not especially useful when just defined by a data pack.
 
 ### [Synergistic](https://github.com/SilentChaos512/Silent-Gear/tree/1.16.x/src/generated/resources/data/silentgear/silentgear_traits/synergistic.json)
 - Gear gets a synergy bonus (if base value is more than 100%)
-- Found On: Blaze Gold (Tool Rod), Emerald (Tip Upgrade, Main, Tool Rod), Flax (Bowstring), Wool (Grip)
+- Found On:
+  - Materials: **Blaze Gold** _(Tool Rod)_, **Emerald** _(Tip Upgrade, Main, Tool Rod)_, **Flax** _(Bowstring)_, **Wool** _(Grip)_
 - ID: `silentgear:synergistic`
 - Type: `silentgear:synergy`
 - Max Level: 5
-- Cancels With: silentgear:crude
+- Cancels With: `silentgear:crude`
 - Extra Info:
-+0.04 synergy if greater than 1.0
+  - Please read [this page](https://github.com/SilentChaos512/Silent-Gear/wiki/Synergy) for more information on synergy
+  - +0.04 synergy if greater than 100%
 
 ### [Terminus](https://github.com/SilentChaos512/Silent-Gear/tree/1.16.x/src/generated/resources/data/silentgear/silentgear_traits/terminus.json)
 - Creates and places stone blocks when used
-- Found On: Nothing
+- Found On:
+  - Materials: Nothing
 - ID: `silentgear:terminus`
 - Type: `silentgear:block_placer`
 - Max Level: 1
@@ -435,7 +510,8 @@ They are not especially useful when just defined by a data pack.
 
 ### [Venom](https://github.com/SilentChaos512/Silent-Gear/tree/1.16.x/src/generated/resources/data/silentgear/silentgear_traits/venom.json)
 - Poisons the target when attacked
-- Found On: Nothing
+- Found On:
+  - Materials: Nothing
 - ID: `silentgear:venom`
 - Type: `silentgear:target_effect`
 - Max Level: 5
@@ -454,7 +530,8 @@ They are not especially useful when just defined by a data pack.
 
 ### [Vulcan](https://github.com/SilentChaos512/Silent-Gear/tree/1.16.x/src/generated/resources/data/silentgear/silentgear_traits/vulcan.json)
 - Places obsidian at a high durability cost
-- Found On: Nothing
+- Found On:
+  - Materials: Nothing
 - ID: `silentgear:vulcan`
 - Type: `silentgear:block_placer`
 - Max Level: 1
@@ -465,7 +542,8 @@ They are not especially useful when just defined by a data pack.
 
 ### [trait.silentgear.nc_radiation_protection](https://github.com/SilentChaos512/Silent-Gear/tree/1.16.x/src/generated/resources/data/silentgear/silentgear_traits/nc_radiation_protection.json)
 - trait.silentgear.nc_radiation_protection.desc
-- Found On: Nothing
+- Found On:
+  - Materials: Nothing
 - ID: `silentgear:nc_radiation_protection`
 - Type: `silentgear:nbt_trait`
 - Max Level: 5
