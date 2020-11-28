@@ -8,21 +8,21 @@ To check the grade on a material, view its stats in the tooltip (Ctrl key by def
 
 # How to Apply
 
-One interesting quirk with grades is they are **not completely random**. It follows a normal distribution (bell curve). That means there is an average value that is most likely, and the chance goes down the further out the grade is. So, **both low and high grades are less common**. The average value depends on the grader catalyst used.
-
 ## Material Grader
 
 The material grader applies grades to materials. The grader requires a catalyst (see next section) to function. Catalyst is consumed with each grading attempt. No additional fuel or energy is required. Items can be extracted by hoppers and other means.
 
-In 1.15.2 and later, the material grader can re-grade materials. Simply put the item back in the grader's input slot. The grader will consume catalyst until a higher grade is rolled. This may take many attempts, depending on the current grade on the item.
+One interesting quirk with grades is they are **not completely random**. It follows a normal distribution (bell curve). That means there is an average value that is most likely, and the chance goes down the further out the grade is. So, **both low and high grades are less common**. The average value depends on the grader catalyst used.
 
 ### Grader Catalysts
 
-There are five catalyst tiers, but only three contain any items by default. The items that can be used are controlled with item tags, so they can be overridden or added to. The tags are `silentgear:grader_catalysts/tier1` thru `silentgear:grader_catalysts/tier5`.
+There are five catalyst tiers, but only three contain any items by default. The items that can be used are controlled with item tags, so they can be overridden or added to. The tags are `silentgear:grader_catalysts/tier1` thru `silentgear:grader_catalysts/tier5`. Each tier of catalyst is consumed the same way. Higher tier catalysts produce higher grades on average.
 
-The default catalyst items are **glowstone dust** (tier 1), **blazing dust** (tier 2), and **glittery dust** (tier 3).
+The default catalyst items are **glowing dust** (tier 1), **blazing dust** (tier 2), and **glittery dust** (tier 3).
 
-Each tier of catalyst is consumed the same way. Higher tier catalysts produce higher grades on average.
+### Re-grading (re-rolling)
+
+In 1.15.2 and later, the material grader can **re-grade** materials. Simply put the graded item back in the grader's input slot. The grader will consume catalyst until a higher grade is rolled. This may take many attempts, depending on the current grade on the item.
 
 ## Adding Grades Via Command (Cheats Enabled)
 
