@@ -1,6 +1,6 @@
 # Traits
 
-Generated in-game by `sgear_traits dump_md` command on 2020/11/28 10:03:02
+Generated in-game by `sgear_traits dump_md` command on 2020/11/29 09:17:08
 
 This data may or may not be accurate depending on the mod pack you are playing and the mods or data packs installed.
 
@@ -40,9 +40,9 @@ They are not especially useful when just defined by a data pack.
 - Type: `silentgear:stat_modifier_trait`
 - Max Level: 5
 - Extra Info:
-  - Ranged Speed: 0.01 * level * damage
-  - Attack Speed: 0.01 * level * damage
   - Harvest Speed: 2.0 * level * damage
+  - Attack Speed: 0.01 * level * damage
+  - Ranged Speed: 0.01 * level * damage
 
 ### [Adamant](https://github.com/SilentChaos512/Silent-Gear/tree/1.16.x/src/generated/resources/data/silentgear/silentgear_traits/adamant.json)
 - Armor increases damage resistance, tools deal more damage to mobs with a base health of more than 10 hearts
@@ -53,7 +53,7 @@ They are not especially useful when just defined by a data pack.
 - Max Level: 5
 - Extra Info:
   - armor
-    - Resistance: [1, 1, 1, 2]
+    - Resistance: [1, 1, 1, 2] (by armor piece count)
 
 ### [Ancient](https://github.com/SilentChaos512/Silent-Gear/tree/1.16.x/src/generated/resources/data/silentgear/silentgear_traits/ancient.json)
 - Increases XP dropped by blocks and mobs
@@ -72,7 +72,7 @@ They are not especially useful when just defined by a data pack.
 - Max Level: 5
 - Extra Info:
   - armor
-    - Water Breathing: [1] (full set required)
+    - Water Breathing: [1] (requires full set of armor)
 
 ### [Brilliant](https://github.com/SilentChaos512/Silent-Gear/tree/1.16.x/src/generated/resources/data/silentgear/silentgear_traits/brilliant.json)
 - Shiny! Piglin like.
@@ -119,8 +119,8 @@ They are not especially useful when just defined by a data pack.
 - Type: `silentgear:stat_modifier_trait`
 - Max Level: 5
 - Extra Info:
-  - Armor: -0.075 * level * damage * value
   - Harvest Speed: 0.25 * level * damage * value
+  - Armor: -0.075 * level * damage * value
 
 ### [Confetti!](https://github.com/SilentChaos512/Silent-Gear/tree/1.16.x/src/generated/resources/data/silentgear/silentgear_traits/confetti.json)
 - I like big boom boom
@@ -129,6 +129,17 @@ They are not especially useful when just defined by a data pack.
 - ID: `silentgear:confetti`
 - Type: `silentgear:simple_trait`
 - Max Level: 5
+
+### [Crackler](https://github.com/SilentChaos512/Silent-Gear/tree/1.16.x/src/generated/resources/data/silentgear/silentgear_traits/crackler.json)
+- Creates and places basalt at the cost of durability
+- Found On:
+  - Materials: Nothing
+- ID: `silentgear:crackler`
+- Type: `silentgear:block_placer`
+- Max Level: 1
+- Extra Info:
+  - Places: minecraft:basalt
+  - Durability Cost: 3
 
 ### [Crude](https://github.com/SilentChaos512/Silent-Gear/tree/1.16.x/src/generated/resources/data/silentgear/silentgear_traits/crude.json)
 - Reduces synergy (cancels with Synergy Boost)
@@ -150,8 +161,8 @@ They are not especially useful when just defined by a data pack.
 - Type: `silentgear:stat_modifier_trait`
 - Max Level: 5
 - Extra Info:
-  - Armor: 0.05 * level * damage * value
   - Attack Damage: -0.1667 * level * damage * value
+  - Armor: 0.05 * level * damage * value
 
 ### [Cursed](https://github.com/SilentChaos512/Silent-Gear/tree/1.16.x/src/generated/resources/data/silentgear/silentgear_traits/cursed.json)
 - Reduces luck, how unfortunate
@@ -202,7 +213,7 @@ They are not especially useful when just defined by a data pack.
 - Max Level: 1
 - Extra Info:
   - armor
-    - Fire Resistance: [1] (full set required)
+    - Fire Resistance: [1] (requires full set of armor)
 
 ### [Flammable](https://github.com/SilentChaos512/Silent-Gear/tree/1.16.x/src/generated/resources/data/silentgear/silentgear_traits/flammable.json)
 - Takes damage when on fire and can be used as fuel
@@ -223,6 +234,17 @@ They are not especially useful when just defined by a data pack.
 - Extra Info:
   - -1.0 damage with a 5% chance per level
 
+### [Floatstoner](https://github.com/SilentChaos512/Silent-Gear/tree/1.16.x/src/generated/resources/data/silentgear/silentgear_traits/floatstoner.json)
+- Creates and places end stone at the cost of durability
+- Found On:
+  - Materials: Nothing
+- ID: `silentgear:floatstoner`
+- Type: `silentgear:block_placer`
+- Max Level: 1
+- Extra Info:
+  - Places: minecraft:end_stone
+  - Durability Cost: 3
+
 ### [Hard](https://github.com/SilentChaos512/Silent-Gear/tree/1.16.x/src/generated/resources/data/silentgear/silentgear_traits/hard.json)
 - Increases harvest speed or decreases ranged damage as item is damaged (cancels with Soft)
 - Found On:
@@ -232,8 +254,8 @@ They are not especially useful when just defined by a data pack.
 - Max Level: 5
 - Cancels With: `silentgear:soft`
 - Extra Info:
-  - Ranged Damage: -0.1 * level * damage * value
   - Harvest Speed: 0.05 * level * damage * value
+  - Ranged Damage: -0.1 * level * damage * value
 
 ### [Heavy](https://github.com/SilentChaos512/Silent-Gear/tree/1.16.x/src/generated/resources/data/silentgear/silentgear_traits/heavy.json)
 - Armor decreases movement speed
@@ -261,6 +283,17 @@ They are not especially useful when just defined by a data pack.
 - Type: `silentgear:damage_type_trait`
 - Max Level: 5
 
+### [Ignite](https://github.com/SilentChaos512/Silent-Gear/tree/1.16.x/src/generated/resources/data/silentgear/silentgear_traits/ignite.json)
+- Lights blocks on fire at a small durability cost
+- Found On:
+  - Materials: Nothing
+- ID: `silentgear:ignite`
+- Type: `silentgear:block_placer`
+- Max Level: 1
+- Extra Info:
+  - Places: minecraft:fire
+  - Durability Cost: 1
+
 ### [Indestructible](https://github.com/SilentChaos512/Silent-Gear/tree/1.16.x/src/generated/resources/data/silentgear/silentgear_traits/indestructible.json)
 - Prevents durability loss
 - Found On:
@@ -286,8 +319,19 @@ They are not especially useful when just defined by a data pack.
 - Max Level: 5
 - Cancels With: `silentgear:eroded`
 - Extra Info:
-  - Ranged Damage: -0.1667 * level * damage * value
   - Attack Damage: 0.1667 * level * damage * value
+  - Ranged Damage: -0.1667 * level * damage * value
+
+### [Kitty Vision](https://github.com/SilentChaos512/Silent-Gear/tree/1.16.x/src/generated/resources/data/silentgear/silentgear_traits/kitty_vision.json)
+- Gives night vision on helmets
+- Found On:
+  - Materials: Nothing
+- ID: `silentgear:kitty_vision`
+- Type: `silentgear:potion_effect_trait`
+- Max Level: 1
+- Extra Info:
+  - helmet
+    - Night Vision: [1] (by trait level)
 
 ### [Light](https://github.com/SilentChaos512/Silent-Gear/tree/1.16.x/src/generated/resources/data/silentgear/silentgear_traits/light.json)
 - Armor increases movement speed
@@ -357,6 +401,18 @@ They are not especially useful when just defined by a data pack.
 - Extra Info:
   - -1.0 damage with a 10% chance per level
 
+### [Mighty](https://github.com/SilentChaos512/Silent-Gear/tree/1.16.x/src/generated/resources/data/silentgear/silentgear_traits/mighty.json)
+- Gives strength and/or haste on tools based on trait level
+- Found On:
+  - Materials: Nothing
+- ID: `silentgear:mighty`
+- Type: `silentgear:potion_effect_trait`
+- Max Level: 5
+- Extra Info:
+  - tool
+    - Strength: [0, 0, 1, 1, 2] (by trait level)
+    - Haste: [1, 1, 1, 2, 3] (by trait level)
+
 ### [Moonwalker](https://github.com/SilentChaos512/Silent-Gear/tree/1.16.x/src/generated/resources/data/silentgear/silentgear_traits/moonwalker.json)
 - I don't believe in gravity!
 - Found On:
@@ -385,8 +441,8 @@ They are not especially useful when just defined by a data pack.
 - Max Level: 5
 - Cancels With: `silentgear:eroded`
 - Extra Info:
-  - Enchantability: 0.1 * level * damage * value
   - Magic Damage: -0.15 * level * damage * value
+  - Enchantability: 0.1 * level * damage * value
 
 ### [Racker](https://github.com/SilentChaos512/Silent-Gear/tree/1.16.x/src/generated/resources/data/silentgear/silentgear_traits/racker.json)
 - Places netherrack at the cost of durability
@@ -442,6 +498,17 @@ They are not especially useful when just defined by a data pack.
   - Please read [this page](https://github.com/SilentChaos512/Silent-Gear/wiki/Synergy) for more information on synergy
   - +0.05 synergy if between 74% and 100%
 
+### [Sharp](https://github.com/SilentChaos512/Silent-Gear/tree/1.16.x/src/generated/resources/data/silentgear/silentgear_traits/sharp.json)
+- Gain harvest speed and attack damage as durability is lost
+- Found On:
+  - Materials: Nothing
+- ID: `silentgear:sharp`
+- Type: `silentgear:stat_modifier_trait`
+- Max Level: 5
+- Extra Info:
+  - Attack Damage: 0.125 * level * damage * value
+  - Harvest Speed: 0.125 * level * damage * value
+
 ### [Silky](https://github.com/SilentChaos512/Silent-Gear/tree/1.16.x/src/generated/resources/data/silentgear/silentgear_traits/silky.json)
 - Adds Silk Touch to harvest tools
 - Found On:
@@ -482,8 +549,8 @@ They are not especially useful when just defined by a data pack.
 - Max Level: 5
 - Extra Info:
   - armor
-    - Speed: [0, 1, 2, 3]
-    - Jump Boost: [1, 2, 3, 4]
+    - Speed: [0, 1, 2, 3] (by armor piece count)
+    - Jump Boost: [1, 2, 3, 4] (by armor piece count)
 
 ### [Synergistic](https://github.com/SilentChaos512/Silent-Gear/tree/1.16.x/src/generated/resources/data/silentgear/silentgear_traits/synergistic.json)
 - Gear gets a synergy bonus (if base value is more than 100%)
