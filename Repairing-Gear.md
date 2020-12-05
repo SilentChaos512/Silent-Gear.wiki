@@ -12,7 +12,7 @@ _There are plans to add configs to allow more control over what materials are co
 
 # Repair Kits
 
-There are three tiers of repair kits. The more expensive kits can store more materials and are more efficient with repairs.
+There are several tiers of repair kits. The more expensive kits can store more materials and are more efficient with repairs.
 
 ## How to Use
 
