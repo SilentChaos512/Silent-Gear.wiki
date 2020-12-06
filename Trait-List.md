@@ -1,6 +1,6 @@
 # Traits
 
-Generated in-game by `sgear_traits dump_md` command on 2020/11/29 09:17:08
+Generated in-game by `sgear_traits dump_md` command on 2020/12/06 12:07:34
 
 This data may or may not be accurate depending on the mod pack you are playing and the mods or data packs installed.
 
@@ -40,9 +40,9 @@ They are not especially useful when just defined by a data pack.
 - Type: `silentgear:stat_modifier_trait`
 - Max Level: 5
 - Extra Info:
+  - Ranged Speed: 0.01 * level * damage
   - Harvest Speed: 2.0 * level * damage
   - Attack Speed: 0.01 * level * damage
-  - Ranged Speed: 0.01 * level * damage
 
 ### [Adamant](https://github.com/SilentChaos512/Silent-Gear/tree/1.16.x/src/generated/resources/data/silentgear/silentgear_traits/adamant.json)
 - Armor increases damage resistance, tools deal more damage to mobs with a base health of more than 10 hearts
@@ -73,6 +73,17 @@ They are not especially useful when just defined by a data pack.
 - Extra Info:
   - armor
     - Water Breathing: [1] (requires full set of armor)
+
+### [Bastion](https://github.com/SilentChaos512/Silent-Gear/tree/1.16.x/src/generated/resources/data/silentgear/silentgear_traits/bastion.json)
+- Provides bonus armor
+- Found On:
+  - Materials: **Diamond** _(Adornment)_
+- ID: `silentgear:bastion`
+- Type: `silentgear:attribute_trait`
+- Max Level: 5
+- Extra Info:
+  - all
+    - minecraft:generic.armor: ADDITION [1.0, 2.0, 3.0, 4.0, 5.0]
 
 ### [Brilliant](https://github.com/SilentChaos512/Silent-Gear/tree/1.16.x/src/generated/resources/data/silentgear/silentgear_traits/brilliant.json)
 - Shiny! Piglin like.
@@ -188,8 +199,8 @@ They are not especially useful when just defined by a data pack.
 - Max Level: 5
 - Cancels With: `silentgear:jagged`
 - Extra Info:
-  - Attack Damage: -0.15 * level * damage * value
   - Harvest Speed: 0.15 * level * damage * value
+  - Attack Damage: -0.15 * level * damage * value
 
 ### [Fiery](https://github.com/SilentChaos512/Silent-Gear/tree/1.16.x/src/generated/resources/data/silentgear/silentgear_traits/fiery.json)
 - Adds Fire Aspect or Flame to appropriate gear
@@ -254,8 +265,8 @@ They are not especially useful when just defined by a data pack.
 - Max Level: 5
 - Cancels With: `silentgear:soft`
 - Extra Info:
-  - Harvest Speed: 0.05 * level * damage * value
   - Ranged Damage: -0.1 * level * damage * value
+  - Harvest Speed: 0.05 * level * damage * value
 
 ### [Heavy](https://github.com/SilentChaos512/Silent-Gear/tree/1.16.x/src/generated/resources/data/silentgear/silentgear_traits/heavy.json)
 - Armor decreases movement speed
@@ -319,8 +330,8 @@ They are not especially useful when just defined by a data pack.
 - Max Level: 5
 - Cancels With: `silentgear:eroded`
 - Extra Info:
-  - Attack Damage: 0.1667 * level * damage * value
   - Ranged Damage: -0.1667 * level * damage * value
+  - Attack Damage: 0.1667 * level * damage * value
 
 ### [Kitty Vision](https://github.com/SilentChaos512/Silent-Gear/tree/1.16.x/src/generated/resources/data/silentgear/silentgear_traits/kitty_vision.json)
 - Gives night vision on helmets
@@ -354,7 +365,7 @@ They are not especially useful when just defined by a data pack.
 ### [Lucky](https://github.com/SilentChaos512/Silent-Gear/tree/1.16.x/src/generated/resources/data/silentgear/silentgear_traits/lucky.json)
 - Adds luck when held (this is not Fortune)
 - Found On:
-  - Materials: **Lapis Lazuli** _(Tip Upgrade)_
+  - Materials: **Lapis Lazuli** _(Tip Upgrade, Adornment)_
 - ID: `silentgear:lucky`
 - Type: `silentgear:attribute_trait`
 - Max Level: 7
@@ -404,7 +415,7 @@ They are not especially useful when just defined by a data pack.
 ### [Mighty](https://github.com/SilentChaos512/Silent-Gear/tree/1.16.x/src/generated/resources/data/silentgear/silentgear_traits/mighty.json)
 - Gives strength and/or haste on tools based on trait level
 - Found On:
-  - Materials: Nothing
+  - Materials: **Quartz** _(Adornment)_
 - ID: `silentgear:mighty`
 - Type: `silentgear:potion_effect_trait`
 - Max Level: 5
@@ -412,6 +423,8 @@ They are not especially useful when just defined by a data pack.
   - tool
     - Strength: [0, 0, 1, 1, 2] (by trait level)
     - Haste: [1, 1, 1, 2, 3] (by trait level)
+  - curio
+    - Haste: [1, 1, 2, 2, 3] (by trait level)
 
 ### [Moonwalker](https://github.com/SilentChaos512/Silent-Gear/tree/1.16.x/src/generated/resources/data/silentgear/silentgear_traits/moonwalker.json)
 - I don't believe in gravity!
@@ -454,6 +467,17 @@ They are not especially useful when just defined by a data pack.
 - Extra Info:
   - Places: minecraft:netherrack
   - Durability Cost: 3
+
+### [Reach](https://github.com/SilentChaos512/Silent-Gear/tree/1.16.x/src/generated/resources/data/silentgear/silentgear_traits/reach.json)
+- Increases block reach distance
+- Found On:
+  - Materials: **Emerald** _(Adornment)_
+- ID: `silentgear:reach`
+- Type: `silentgear:attribute_trait`
+- Max Level: 5
+- Extra Info:
+  - all
+    - forge:reach_distance: ADDITION [0.5, 1.0, 1.5, 2.0, 3.0]
 
 ### [Refractive](https://github.com/SilentChaos512/Silent-Gear/tree/1.16.x/src/generated/resources/data/silentgear/silentgear_traits/refractive.json)
 - Place phantom lights when used
@@ -506,8 +530,8 @@ They are not especially useful when just defined by a data pack.
 - Type: `silentgear:stat_modifier_trait`
 - Max Level: 5
 - Extra Info:
-  - Attack Damage: 0.125 * level * damage * value
   - Harvest Speed: 0.125 * level * damage * value
+  - Attack Damage: 0.125 * level * damage * value
 
 ### [Silky](https://github.com/SilentChaos512/Silent-Gear/tree/1.16.x/src/generated/resources/data/silentgear/silentgear_traits/silky.json)
 - Adds Silk Touch to harvest tools
@@ -551,6 +575,17 @@ They are not especially useful when just defined by a data pack.
   - armor
     - Speed: [0, 1, 2, 3] (by armor piece count)
     - Jump Boost: [1, 2, 3, 4] (by armor piece count)
+
+### [Swift Swim](https://github.com/SilentChaos512/Silent-Gear/tree/1.16.x/src/generated/resources/data/silentgear/silentgear_traits/swift_swim.json)
+- Increases swim speed
+- Found On:
+  - Materials: **Prismarine** _(Adornment)_
+- ID: `silentgear:swift_swim`
+- Type: `silentgear:attribute_trait`
+- Max Level: 5
+- Extra Info:
+  - all
+    - forge:swim_speed: ADDITION [0.2, 0.4, 0.6, 0.8, 1.0]
 
 ### [Synergistic](https://github.com/SilentChaos512/Silent-Gear/tree/1.16.x/src/generated/resources/data/silentgear/silentgear_traits/synergistic.json)
 - Gear gets a synergy bonus (if base value is more than 100%)
