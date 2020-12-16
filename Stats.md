@@ -46,7 +46,7 @@ For reference, iron armor is 15 and diamond is 33. **NOTE**: See note for durabi
 
 * **Magic Damage** (`silentgear:magic_damage`) - _Currently unused_, this is a relic of the Silent's Gems tool system and may or may not be removed some time in the future.
 
-* **Attack Speed** (`silentgear:attack_speed`) (min -4, max 0?) - Recovery speed after swinging the item. The way Minecraft handles attack speed is weird: it's stored as a negative number, but is displayed as that number plus four.
+* **Attack Speed** (`silentgear:attack_speed`) (min -3.9, max 4.0) (materials should be +/- a few tenths) - Recovery speed after swinging the item (tools, melee weapons). The way Minecraft handles attack speed is weird: it is stored as a negative number, but is displayed as that number plus four. **Materials should have attack speeds close to zero, as the value gets added to the base attack speed of the tool.**
 
 ### Ranged Weapons and Projectiles/Ammo
 
