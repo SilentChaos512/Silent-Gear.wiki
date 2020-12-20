@@ -43,6 +43,7 @@ Materials can optionally have a parent. The child material(s) will inherit stats
 - `parent` (string, optional) - The parent material ID, if there is one. See details above. Most materials should not have parents
 - `availability` (object)
   - `tier` (int) - The material's tier
+  - `categories` (array) - List of material categories. The built-in categories can be found [here](https://github.com/SilentChaos512/Silent-Gear/blob/1.16.x/src/main/java/net/silentchaos512/gear/gear/material/MaterialCategories.java#L10), but you can also make your own by just typing in any string (not case sensitive). Categories are relatively new and not used for many things yet. One example is that curio main parts can only be crafted with metals.
   - `visible` (boolean) - If false, the material will be hidden in some cases
   - `gear_blacklist` (array) - List of gear types the material is not allowed in (see [Gear Types](https://github.com/SilentChaos512/Silent-Gear/wiki/Gear-Types))
 - `crafting_items` (object)
