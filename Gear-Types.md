@@ -15,6 +15,7 @@ The "none" gear type which match nothing. The "part" gear type matches compound 
             - excavator
             - hammer
             - mattock
+            - paxel
             - pickaxe
             - saw (or lumber_axe in 1.15.2)
             - shovel
@@ -23,6 +24,7 @@ The "none" gear type which match nothing. The "part" gear type matches compound 
             - melee_weapon
                 - dagger
                 - katana
+                - knife
                 - machete
                 - spear
                 - sword
@@ -34,7 +36,8 @@ The "none" gear type which match nothing. The "part" gear type matches compound 
     - armor
         - boots
         - chestplate
+        - elytra
         - helmet
         - leggings
-- none
-- part
+- none - Matches nothing, mostly just used internally
+- part - Matches parts (tool heads, rods, etc.)
