@@ -18,6 +18,7 @@ The "none" gear type which match nothing. The "part" gear type matches compound 
             - paxel
             - pickaxe
             - saw (or lumber_axe in 1.15.2)
+            - shears
             - shovel
             - sickle
         - weapon
@@ -33,11 +34,17 @@ The "none" gear type which match nothing. The "part" gear type matches compound 
                 - crossbow
                 - slingshot
         - shield
+    - projectile
+        - arrow
     - armor
         - boots
         - chestplate
         - elytra
         - helmet
         - leggings
+    - curio
+        - bracelet
+        - ring
 - none - Matches nothing, mostly just used internally
 - part - Matches parts (tool heads, rods, etc.)
+- fragment - Material fragments
