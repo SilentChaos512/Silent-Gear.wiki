@@ -4,6 +4,7 @@ Welcome to the Silent-Gear wiki! Below are **two sections**, one with pages that
 
 * [Starter Guide](https://github.com/SilentChaos512/Silent-Gear/wiki/Starter-Guide) - An incomplete walkthrough, but it will get you started and answer some common questions
 * [Blueprint Package](https://github.com/SilentChaos512/Silent-Gear/wiki/Blueprint-Package) - You may have spawned with this
+* [Gear Classes](https://github.com/SilentChaos512/Silent-Gear/wiki/Gear-Classes) - Descriptions of most gear items which can be crafted
 * [Repairing Gear](https://github.com/SilentChaos512/Silent-Gear/wiki/Repairing-Gear) - How to repair your tools, weapons, and armor (repair kits)
 * [Synergy](https://github.com/SilentChaos512/Silent-Gear/wiki/Synergy) - Mixing materials for additional bonuses
 * [Grades](https://github.com/SilentChaos512/Silent-Gear/wiki/Grades) - Grading and the material grader (formerly "part analyzer")
