@@ -1,6 +1,6 @@
 # Traits
 
-Generated in-game by `sgear_traits dump_md` command on 2020/12/06 12:07:34
+Generated in-game by `sgear_traits dump_md` command on 2020/12/26 21:33:08
 
 This data may or may not be accurate depending on the mod pack you are playing and the mods or data packs installed.
 
@@ -18,18 +18,20 @@ Code for traits and their serializers can be found in `net.silentchaos512.gear.g
 Note that "simple" traits are often used where custom code is required.
 They are not especially useful when just defined by a data pack.
 
-- `silentgear:block_filler` _(net.silentchaos512.gear.gear.trait.BlockFillerTrait)_
-- `silentgear:synergy` _(net.silentchaos512.gear.gear.trait.SynergyTrait)_
-- `silentgear:durability_trait` _(net.silentchaos512.gear.gear.trait.DurabilityTrait)_
+- `silentgear:bonus_drops` _(net.silentchaos512.gear.gear.trait.BonusDropsTrait)_
 - `silentgear:stat_modifier_trait` _(net.silentchaos512.gear.gear.trait.StatModifierTrait)_
 - `silentgear:nbt_trait` _(net.silentchaos512.gear.gear.trait.NBTTrait)_
 - `silentgear:target_effect` _(net.silentchaos512.gear.gear.trait.TargetEffectTrait)_
+- `silentgear:attribute_trait` _(net.silentchaos512.gear.gear.trait.AttributeTrait)_
+- `silentgear:cancel_effects` _(net.silentchaos512.gear.gear.trait.CancelEffectsTrait)_
+- `silentgear:damage_type_trait` _(net.silentchaos512.gear.gear.trait.DamageTypeTrait)_
+- `silentgear:potion_effect_trait` _(net.silentchaos512.gear.gear.trait.PotionEffectTrait)_
+- `silentgear:block_filler` _(net.silentchaos512.gear.gear.trait.BlockFillerTrait)_
+- `silentgear:synergy` _(net.silentchaos512.gear.gear.trait.SynergyTrait)_
+- `silentgear:durability_trait` _(net.silentchaos512.gear.gear.trait.DurabilityTrait)_
 - `silentgear:enchantment_trait` _(net.silentchaos512.gear.gear.trait.EnchantmentTrait)_
 - `silentgear:simple_trait` _(net.silentchaos512.gear.gear.trait.SimpleTrait)_
 - `silentgear:block_placer` _(net.silentchaos512.gear.gear.trait.BlockPlacerTrait)_
-- `silentgear:attribute_trait` _(net.silentchaos512.gear.gear.trait.AttributeTrait)_
-- `silentgear:damage_type_trait` _(net.silentchaos512.gear.gear.trait.DamageTypeTrait)_
-- `silentgear:potion_effect_trait` _(net.silentchaos512.gear.gear.trait.PotionEffectTrait)_
 
 ## List of Traits
 ### [Accelerate](https://github.com/SilentChaos512/Silent-Gear/tree/1.16.x/src/generated/resources/data/silentgear/silentgear_traits/accelerate.json)
@@ -40,8 +42,8 @@ They are not especially useful when just defined by a data pack.
 - Type: `silentgear:stat_modifier_trait`
 - Max Level: 5
 - Extra Info:
-  - Ranged Speed: 0.01 * level * damage
   - Harvest Speed: 2.0 * level * damage
+  - Ranged Speed: 0.01 * level * damage
   - Attack Speed: 0.01 * level * damage
 
 ### [Adamant](https://github.com/SilentChaos512/Silent-Gear/tree/1.16.x/src/generated/resources/data/silentgear/silentgear_traits/adamant.json)
@@ -58,7 +60,7 @@ They are not especially useful when just defined by a data pack.
 ### [Ancient](https://github.com/SilentChaos512/Silent-Gear/tree/1.16.x/src/generated/resources/data/silentgear/silentgear_traits/ancient.json)
 - Increases XP dropped by blocks and mobs
 - Found On:
-  - Materials: **End Stone** _(Main, Tool Rod)_, **Stone** _(Main)_
+  - Materials: **End Stone** _(Main, Tool Rod)_, **Phantom Membrane** _(Grip)_, **Stone** _(Main)_
 - ID: `silentgear:ancient`
 - Type: `silentgear:simple_trait`
 - Max Level: 5
@@ -119,7 +121,7 @@ They are not especially useful when just defined by a data pack.
 - Found On:
   - Materials: Nothing
 - ID: `silentgear:chilled`
-- Type: `silentgear:simple_trait`
+- Type: `silentgear:damage_type_trait`
 - Max Level: 5
 
 ### [Chipping](https://github.com/SilentChaos512/Silent-Gear/tree/1.16.x/src/generated/resources/data/silentgear/silentgear_traits/chipping.json)
@@ -130,8 +132,8 @@ They are not especially useful when just defined by a data pack.
 - Type: `silentgear:stat_modifier_trait`
 - Max Level: 5
 - Extra Info:
-  - Harvest Speed: 0.25 * level * damage * value
   - Armor: -0.075 * level * damage * value
+  - Harvest Speed: 0.25 * level * damage * value
 
 ### [Confetti!](https://github.com/SilentChaos512/Silent-Gear/tree/1.16.x/src/generated/resources/data/silentgear/silentgear_traits/confetti.json)
 - I like big boom boom
@@ -172,8 +174,28 @@ They are not especially useful when just defined by a data pack.
 - Type: `silentgear:stat_modifier_trait`
 - Max Level: 5
 - Extra Info:
-  - Attack Damage: -0.1667 * level * damage * value
   - Armor: 0.05 * level * damage * value
+  - Attack Damage: -0.1667 * level * damage * value
+
+### [Cure Poison](https://github.com/SilentChaos512/Silent-Gear/tree/1.16.x/src/generated/resources/data/silentgear/silentgear_traits/cure_poison.json)
+- Removes poison effect when equipped
+- Found On:
+  - Materials: Nothing
+- ID: `silentgear:cure_poison`
+- Type: `silentgear:cancel_effects`
+- Max Level: 1
+- Extra Info:
+  - Cancels these effects: `minecraft:poison`
+
+### [Cure Wither](https://github.com/SilentChaos512/Silent-Gear/tree/1.16.x/src/generated/resources/data/silentgear/silentgear_traits/cure_wither.json)
+- Removes wither effect when equipped
+- Found On:
+  - Materials: Nothing
+- ID: `silentgear:cure_wither`
+- Type: `silentgear:cancel_effects`
+- Max Level: 1
+- Extra Info:
+  - Cancels these effects: `minecraft:wither`
 
 ### [Cursed](https://github.com/SilentChaos512/Silent-Gear/tree/1.16.x/src/generated/resources/data/silentgear/silentgear_traits/cursed.json)
 - Reduces luck, how unfortunate
@@ -237,7 +259,7 @@ They are not especially useful when just defined by a data pack.
 ### [Flexible](https://github.com/SilentChaos512/Silent-Gear/tree/1.16.x/src/generated/resources/data/silentgear/silentgear_traits/flexible.json)
 - Gear occasionally takes less damage (cancels with Brittle)
 - Found On:
-  - Materials: **Azure Electrum** _(Tool Rod)_, **Azure Silver** _(Tool Rod)_, **Blaze Gold** _(Tool Rod)_, **Bone** _(Tool Rod)_, **Flax** _(Binding)_, **Leather** _(Grip)_, **Netherrack** _(Main, Tool Rod)_, **Netherwood** _(Main, Tool Rod)_, **Sinew** _(Binding, Bowstring)_, **String** _(Binding)_, **Wooden** _(Main, Tool Rod)_
+  - Materials: **Azure Electrum** _(Tool Rod)_, **Azure Silver** _(Tool Rod)_, **Blaze Gold** _(Tool Rod)_, **Bone** _(Tool Rod)_, **Flax** _(Binding)_, **Leather** _(Grip, Lining)_, **Netherrack** _(Main, Tool Rod)_, **Netherwood** _(Main, Tool Rod)_, **Sinew** _(Binding, Bowstring)_, **String** _(Binding)_, **Wooden** _(Main, Tool Rod)_, **Wool** _(Grip, Lining)_
 - ID: `silentgear:flexible`
 - Type: `silentgear:durability_trait`
 - Max Level: 5
@@ -255,6 +277,16 @@ They are not especially useful when just defined by a data pack.
 - Extra Info:
   - Places: minecraft:end_stone
   - Durability Cost: 3
+
+### [Gold Digger](https://github.com/SilentChaos512/Silent-Gear/tree/1.16.x/src/generated/resources/data/silentgear/silentgear_traits/gold_digger.json)
+- Sometimes increases nugget drops when mining
+- Found On:
+  - Materials: Nothing
+- ID: `silentgear:gold_digger`
+- Type: `silentgear:bonus_drops`
+- Max Level: 5
+- Extra Info:
+  - 15% chance per level of dropping 50% more of `forge:nuggets` (tag)
 
 ### [Hard](https://github.com/SilentChaos512/Silent-Gear/tree/1.16.x/src/generated/resources/data/silentgear/silentgear_traits/hard.json)
 - Increases harvest speed or decreases ranged damage as item is damaged (cancels with Soft)
@@ -305,6 +337,16 @@ They are not especially useful when just defined by a data pack.
   - Places: minecraft:fire
   - Durability Cost: 1
 
+### [Imperial](https://github.com/SilentChaos512/Silent-Gear/tree/1.16.x/src/generated/resources/data/silentgear/silentgear_traits/imperial.json)
+- Sometimes increases gem drops when mining
+- Found On:
+  - Materials: Nothing
+- ID: `silentgear:imperial`
+- Type: `silentgear:bonus_drops`
+- Max Level: 5
+- Extra Info:
+  - 8% chance per level of dropping 100% more of `forge:gems` (tag)
+
 ### [Indestructible](https://github.com/SilentChaos512/Silent-Gear/tree/1.16.x/src/generated/resources/data/silentgear/silentgear_traits/indestructible.json)
 - Prevents durability loss
 - Found On:
@@ -347,7 +389,7 @@ They are not especially useful when just defined by a data pack.
 ### [Light](https://github.com/SilentChaos512/Silent-Gear/tree/1.16.x/src/generated/resources/data/silentgear/silentgear_traits/light.json)
 - Armor increases movement speed
 - Found On:
-  - Materials: **Azure Electrum** _(Main)_
+  - Materials: **Azure Electrum** _(Main)_, **Phantom Membrane** _(Lining)_
 - ID: `silentgear:light`
 - Type: `silentgear:attribute_trait`
 - Max Level: 5
@@ -590,7 +632,7 @@ They are not especially useful when just defined by a data pack.
 ### [Synergistic](https://github.com/SilentChaos512/Silent-Gear/tree/1.16.x/src/generated/resources/data/silentgear/silentgear_traits/synergistic.json)
 - Gear gets a synergy bonus (if base value is more than 100%)
 - Found On:
-  - Materials: **Blaze Gold** _(Tool Rod)_, **Emerald** _(Tip Upgrade, Main, Tool Rod)_, **Flax** _(Bowstring)_, **Wool** _(Grip)_
+  - Materials: **Blaze Gold** _(Tool Rod)_, **Emerald** _(Tip Upgrade, Main, Tool Rod)_, **Flax** _(Bowstring)_
 - ID: `silentgear:synergistic`
 - Type: `silentgear:synergy`
 - Max Level: 5
