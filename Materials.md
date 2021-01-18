@@ -17,7 +17,9 @@ Built-in files can be found in these locations:
 
 ### Material Data and Model
 
-Materials require two separate files, one with the bulk of the data, and one with rendering information. This allows for the creation of resource packs using custom textures.
+Materials currently require two separate files, one with the bulk of the data, and one with rendering information. This allows for the creation of resource packs using custom textures.
+
+One way to handle this is to pack both the data and model files in one place (folder, zip file). The copy in the data packs folder will load the data files and ignore the model files. Another copy of the pack must be loaded as a resource pack for materials to render correctly. **If your materials are all black, this is likely the issue.**
 
 #### File Locations
 
