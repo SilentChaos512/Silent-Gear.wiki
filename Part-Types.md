@@ -10,9 +10,10 @@ This is a list of all part types added by Silent Gear and Silent's Gems. These a
 * Silent Gear
     * `binding` - Not required in default Silent Gear recipes, but all tools support bindings as an upgrade
     * `bowstring` - Required by ranged weapons (bows, crossbows, slingshot)
-    * `coating` - Optional upgrade for all items
+    * `coating` - Optional upgrade for most items
     * `grip` - Optional upgrade for all tools and weapons
-    * `main` - Tool heads, blades, bow limbs, armor body, etc.
+    # `lining` - Optional upgrade for armor
+    * `main` - Tool heads, blades, bow limbs, armor body, etc. Every item requires at least a main part.
     * `rod` - Required by all tools and weapons
     * `tip` - Optional upgrade for all items
 * Silent's Gems
