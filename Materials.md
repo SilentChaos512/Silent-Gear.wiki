@@ -6,14 +6,24 @@ A material is valid for a given part type if its `stats` object contains the par
 
 See also: [Part Types](https://github.com/SilentChaos512/Silent-Gear/wiki/Part-Types)
 
-## Built-in Files
+## Examples
 
 > An example is worth a thousand words - Some intellectual
+
+Data packs are a vanilla Minecraft feature, so there is plenty of information and tutorials online. These examples should be more than enough to get you started, assuming you already know the basics of data packs from vanilla.
+
+### Complete Data Pack
+
+If you need a complete example of a data pack, try the [SGear-Just-Gems repo](https://github.com/SilentChaos512/SGear-Just-Gems). It tends to be _fairly_ up-to-date, and provides a good example of how the data pack should be structured. The gitignore, license, changelog, and readme, are of course not a required part of the data pack, but the pack.mcmeta, as well as the assets and data folders are.
+
+### Built-in Files
 
 Built-in files can be found in these locations:
 
 - Data: [1.16.x](https://github.com/SilentChaos512/Silent-Gear/tree/1.16.x/src/generated/resources/data/silentgear/silentgear_materials)
 - Models: [1.16.x](https://github.com/SilentChaos512/Silent-Gear/tree/1.16.x/src/generated/resources/assets/silentgear/silentgear_materials)
+
+They are excellent examples, as they make use of most features of the material system.
 
 ### Material Data and Model
 
