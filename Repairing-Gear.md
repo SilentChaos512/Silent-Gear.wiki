@@ -12,7 +12,7 @@ _There are plans to add configs to allow more control over what materials are co
 
 # Repair Kits
 
-There are several tiers of repair kits. The more expensive kits can store more materials and are more efficient with repairs.
+There are several tiers of repair kits. The more expensive kits can store more materials and are **more efficient** with repairs and have **higher capacities**.
 
 ## How to Use
 
@@ -20,11 +20,11 @@ You can optionally fill a repair kit with materials. Place one repair kit with o
 
 ![](https://imgur.com/5p8HpwR.png)
 
-Craft or filled repair kit with a gear item to repair it. You can also add additional materials into the crafting grid here if you don't want to fill the repair kit.
+Craft a filled repair kit with a gear item to repair it. You can also **add additional materials into the crafting grid** here if you don't want to fill the repair kit.
 
 ![](https://imgur.com/lj3xCsP.png)
 
-Repair kits can **use partial units of material**. For example, if it only takes half an ingot to repair an item, the other half is left in the repair kit.
+Repair kits can **use partial units of material**. For example, if it only takes half an ingot to repair an item, the other half is left in the repair kit. Any extra materials added into the crafting grid during repairs will be completely consumed instead, even if they exceed the item's durability.
 
 If for some reason you wish to **empty a repair kit**, just craft it with a stick. All stored materials will be deleted and you get an empty repair kit back.
 
