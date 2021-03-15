@@ -8,6 +8,7 @@ Most tools require only a **tool head** and a **tool rod** to function, but supp
 - **Mattock** - A hoe which also works as a shovel and axe. Has extra durability, but reduced harvest speed.
 - **Paxel** - A tool which can mine anything a pickaxe, a shovel, or an axe can mine. Has extra durability, but reduced harvest speed.
 - **Pickaxe** - Works mostly like a vanilla pickaxe, but is effective on some additional materials like glass. With the Spoon upgrade/trait, it can also mine anything a shovel can.
+- **Prospector Hammer** - It can mine stone and ores like a pickaxe and be used in any recipe that requires a hammer. Using (right-clicking) on a block will scan for blocks of interest (mostly ores, but also ancient debris) in that direction. 16 blocks is the default range, so it scans a 3x3x16 block area. The blocks to search for are defined in the `silentgear:prospector_hammer_targets` block tag.
 - **Saw** - An axe which will try to cut down entire trees by breaking one block.
 - **Shovel** - Works just like vanilla shovels. Can mine soil and make grass paths.
 - **Sickle** - Breaks plants in a small area by breaking one. Can harvest crops in a small area by right-clicking, automatically replanting them, but destroying the seeds in the process.
