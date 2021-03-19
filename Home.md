@@ -6,13 +6,13 @@ Welcome to the Silent-Gear wiki! Below are **two sections**, one with pages that
 * [Blueprint Package](https://github.com/SilentChaos512/Silent-Gear/wiki/Blueprint-Package) - You may have spawned with this
 * [Gear Classes](https://github.com/SilentChaos512/Silent-Gear/wiki/Gear-Classes) - Descriptions of most gear items which can be crafted
 * [Repairing Gear](https://github.com/SilentChaos512/Silent-Gear/wiki/Repairing-Gear) - How to repair your tools, weapons, and armor (repair kits)
-* [Synergy](https://github.com/SilentChaos512/Silent-Gear/wiki/Synergy) - Mixing materials for additional bonuses
+* [Synergy](https://github.com/SilentChaos512/Silent-Gear/wiki/Synergy) - Mixing materials for additional bonuses _(OUTDATED, but still useful)_
 * [Grades](https://github.com/SilentChaos512/Silent-Gear/wiki/Grades) - Grading and the material grader (formerly "part analyzer")
 * [Stats](https://github.com/SilentChaos512/Silent-Gear/wiki/Stats) - I recommend players at least skim over the list of stats
-* [Traits](https://github.com/SilentChaos512/Silent-Gear/wiki/Trait-List) - Those things that many materials have
+* [Traits](https://github.com/SilentChaos512/Silent-Gear/wiki/Trait-List) - A list of traits, those things that many materials have
   * [Extended Trait List](https://github.com/SilentChaos512/Silent-Gear/wiki/Trait-List-with-Add-ons) - Generated with several add-on mods installed. May not be updated as regularly as the main list.
 * [Blueprint Book](https://github.com/SilentChaos512/Silent-Gear/wiki/Blueprint-Book) - Efficient storage for blueprints
-* [Commands](https://github.com/SilentChaos512/Silent-Gear/wiki/Commands) - List of available commands
+* [Commands](https://github.com/SilentChaos512/Silent-Gear/wiki/Commands) - List of available commands _(BADLY OUTDATED!)_
 * [Supercharger](https://github.com/SilentChaos512/SilentGems/wiki/Supercharger-(SGear)) (_Silent's Gems_) - Supercharging parts greatly increases their stats
 
 # For Mod/Pack Makers
@@ -22,8 +22,8 @@ Pages useful for anyone creating a mod, mod pack, or data pack. Remember to **ch
 * [Materials](https://github.com/SilentChaos512/Silent-Gear/wiki/Materials) - Custom materials (Minecraft 1.15.2 and up)
     * [Gear Types](https://github.com/SilentChaos512/Silent-Gear/wiki/Gear-Types)
     * [Part Types](https://github.com/SilentChaos512/Silent-Gear/wiki/Part-Types)
-* [~Old page on gear parts~](https://github.com/SilentChaos512/Silent-Gear/wiki/Gear-Parts) - Add new parts which can be used to craft tools and armor (Minecraft 1.14.4 and 1.15.2)
-* [~Even older Page for 1.12.2~](https://github.com/SilentChaos512/Silent-Gear/wiki/User-Defined-Materials-(Custom-Parts)) - Why you do this to yourself?
+* [~Old page on gear parts~](https://github.com/SilentChaos512/Silent-Gear/wiki/Gear-Parts) - Add new parts which can be used to craft tools and armor _(Minecraft 1.14.4 and 1.15.2 only)_
+* [~Even older Page for 1.12.2~](https://github.com/SilentChaos512/Silent-Gear/wiki/User-Defined-Materials-(Custom-Parts)) - _Why you do this to yourself?_
 * [Recipes and Ingredients](https://github.com/SilentChaos512/Silent-Gear/wiki/Recipes-and-Ingredients) - Change recipes, use materials in recipes, etc.
 * [Loot Table Stuff](https://github.com/SilentChaos512/Silent-Gear/wiki/Loot-Table-Stuff) - If you want to add custom gear to loot tables, or consider the properties of tools when selecting drops
 * [Stats](https://github.com/SilentChaos512/Silent-Gear/wiki/Stats) - All the nitty-gritty details
