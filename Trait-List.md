@@ -1,6 +1,6 @@
 # Traits
 
-Generated in-game by `sgear_traits dump_md` command on 2021/02/24 14:55:23
+Generated in-game by `sgear_traits dump_md` command on 2021/03/20 17:18:00
 
 This data may or may not be accurate depending on the mod pack you are playing and the mods or data packs installed.
 
@@ -44,8 +44,8 @@ They are not especially useful when just defined by a data pack.
 - Type: `silentgear:stat_modifier_trait`
 - Max Level: 5
 - Extra Info:
-  - Ranged Speed: 0.01 * level * damage
   - Harvest Speed: 2.0 * level * damage
+  - Ranged Speed: 0.01 * level * damage
   - Attack Speed: 0.01 * level * damage
 
 ### [Adamant](https://github.com/SilentChaos512/Silent-Gear/tree/1.16.x/src/generated/resources/data/silentgear/silentgear_traits/adamant.json)
@@ -239,8 +239,8 @@ They are not especially useful when just defined by a data pack.
 - Max Level: 5
 - Cancels With: `silentgear:jagged`
 - Extra Info:
-  - Attack Damage: -0.15 * level * damage * value
   - Harvest Speed: 0.15 * level * damage * value
+  - Attack Damage: -0.15 * level * damage * value
 
 ### [Fiery](https://github.com/SilentChaos512/Silent-Gear/tree/1.16.x/src/generated/resources/data/silentgear/silentgear_traits/fiery.json)
 - Adds Fire Aspect or Flame to appropriate gear
@@ -405,8 +405,8 @@ Something may happen if you mine certain blocks with this
 - Max Level: 5
 - Cancels With: `silentgear:eroded`
 - Extra Info:
-  - Attack Damage: 0.1667 * level * damage * value
   - Ranged Damage: -0.1667 * level * damage * value
+  - Attack Damage: 0.1667 * level * damage * value
 
 ### [Kitty Vision](https://github.com/SilentChaos512/Silent-Gear/tree/1.16.x/src/generated/resources/data/silentgear/silentgear_traits/kitty_vision.json)
 - Gives night vision on helmets and curios
@@ -641,8 +641,8 @@ Higher levels increase range
 - Type: `silentgear:stat_modifier_trait`
 - Max Level: 5
 - Extra Info:
-  - Attack Damage: 0.125 * level * damage * value
   - Harvest Speed: 0.125 * level * damage * value
+  - Attack Damage: 0.125 * level * damage * value
 
 ### [Silky](https://github.com/SilentChaos512/Silent-Gear/tree/1.16.x/src/generated/resources/data/silentgear/silentgear_traits/silky.json)
 - Adds Silk Touch to harvest tools
@@ -791,6 +791,19 @@ When void damage is taken, the player is launched upward and given a levitation 
   - Durability Cost: 20
   - Cooldown: 100
 
+### [Widen](https://github.com/SilentChaos512/Silent-Gear/tree/1.16.x/src/generated/resources/data/silentgear/silentgear_traits/widen.json)
+- Increases the effect radius of hammers and excavators
+- Found On:
+  - Materials: Nothing
+  - Parts: **Wide Plate**
+- Conditions: (Gear Type: harvest_tool)
+- ID: `silentgear:widen`
+- Type: `silentgear:simple_trait`
+- Max Level: 3
+- Extra Info:
+  - Adds the trait level to the effect radius
+  - Level 1 = 5x5, 2 = 7x7, 3 = 9x9
+
 ### [trait.silentgear.nc_radiation_protection](https://github.com/SilentChaos512/Silent-Gear/tree/1.16.x/src/generated/resources/data/silentgear/silentgear_traits/nc_radiation_protection.json)
 - trait.silentgear.nc_radiation_protection.desc
 - Found On:
@@ -798,4 +811,3 @@ When void damage is taken, the player is launched upward and given a levitation 
 - ID: `silentgear:nc_radiation_protection`
 - Type: `silentgear:nbt_trait`
 - Max Level: 5
-
