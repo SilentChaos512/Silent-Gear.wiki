@@ -13,6 +13,7 @@ Welcome to the Silent-Gear wiki! Below are **two sections**, one with pages that
   * [Extended Trait List](https://github.com/SilentChaos512/Silent-Gear/wiki/Trait-List-with-Add-ons) - Generated with several add-on mods installed. May not be updated as regularly as the main list.
 * [Blueprint Book](https://github.com/SilentChaos512/Silent-Gear/wiki/Blueprint-Book) - Efficient storage for blueprints
 * [Commands](https://github.com/SilentChaos512/Silent-Gear/wiki/Commands) - List of available commands _(BADLY OUTDATED!)_
+* [Starlight Charger](https://github.com/SilentChaos512/Silent-Gear/wiki/Starlight-Charger) (_NEW!_) - Gives big stat bonuses to materials
 * [Supercharger](https://github.com/SilentChaos512/SilentGems/wiki/Supercharger-(SGear)) (_Silent's Gems_) - Supercharging parts greatly increases their stats
 
 # For Mod/Pack Makers
