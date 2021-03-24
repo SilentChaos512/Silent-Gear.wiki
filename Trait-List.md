@@ -1,6 +1,6 @@
 # Traits
 
-Generated in-game by `sgear_traits dump_md` command on 2021/03/20 17:18:00
+Generated in-game by `sgear_traits dump_md` command on 2021/03/24 15:14:07
 
 This data may or may not be accurate depending on the mod pack you are playing and the mods or data packs installed.
 
@@ -8,7 +8,7 @@ This data may or may not be accurate depending on the mod pack you are playing a
 
 The following mods and data packs have added traits to the output. Running the dump command yourself may produce different results.
 
-- Silent Gear (silentgear)
+- Silent Gear (silentgear) 2.6.13
 
 ## Trait Types
 
@@ -38,7 +38,7 @@ They are not especially useful when just defined by a data pack.
 ### [Accelerate](https://github.com/SilentChaos512/Silent-Gear/tree/1.16.x/src/generated/resources/data/silentgear/silentgear_traits/accelerate.json)
 - Gains harvest speed, attack speed, and ranged speed as damaged
 - Found On:
-  - Materials: **Azure Electrum** _(Main, Tool Rod)_, **material.silentgear.fine_silk_cloth** _(Grip)_
+  - Materials: **Azure Electrum** _(Main, Tool Rod)_, **Fine Silk Cloth** _(Grip)_
 - Conditions: (Gear Type: tool)
 - ID: `silentgear:accelerate`
 - Type: `silentgear:stat_modifier_trait`
@@ -149,8 +149,8 @@ They are not especially useful when just defined by a data pack.
 - Type: `silentgear:stat_modifier_trait`
 - Max Level: 5
 - Extra Info:
-  - Armor: -0.075 * level * damage * value
   - Harvest Speed: 0.25 * level * damage * value
+  - Armor: -0.075 * level * damage * value
 
 ### [Confetti!](https://github.com/SilentChaos512/Silent-Gear/tree/1.16.x/src/generated/resources/data/silentgear/silentgear_traits/confetti.json)
 - I like big boom boom
@@ -193,8 +193,8 @@ They are not especially useful when just defined by a data pack.
 - Type: `silentgear:stat_modifier_trait`
 - Max Level: 5
 - Extra Info:
-  - Armor: 0.05 * level * damage * value
   - Attack Damage: -0.1667 * level * damage * value
+  - Armor: 0.05 * level * damage * value
 
 ### [Cure Poison](https://github.com/SilentChaos512/Silent-Gear/tree/1.16.x/src/generated/resources/data/silentgear/silentgear_traits/cure_poison.json)
 - Removes poison effect when equipped
@@ -279,7 +279,7 @@ They are not especially useful when just defined by a data pack.
 ### [Flexible](https://github.com/SilentChaos512/Silent-Gear/tree/1.16.x/src/generated/resources/data/silentgear/silentgear_traits/flexible.json)
 - Gear occasionally takes less damage (cancels with Brittle)
 - Found On:
-  - Materials: **Azure Electrum** _(Tool Rod)_, **Azure Silver** _(Tool Rod)_, **Blaze Gold** _(Tool Rod)_, **Blaze Rod** _(Tool Rod)_, **Bone** _(Tool Rod)_, **End Rod** _(Tool Rod)_, **material.silentgear.fine_silk** _(Bowstring)_, **material.silentgear.fine_silk_cloth** _(Lining)_, **Flax** _(Binding)_, **material.silentgear.fluffy_string** _(Binding)_, **Leather** _(Grip, Lining)_, **Netherrack** _(Main, Tool Rod)_, **Netherwood** _(Main, Tool Rod)_, **Sinew** _(Binding, Bowstring)_, **String** _(Binding)_, **Wooden** _(Main, Tool Rod)_, **Wool** _(Grip, Lining)_
+  - Materials: **Azure Electrum** _(Tool Rod)_, **Azure Silver** _(Tool Rod)_, **Blaze Gold** _(Tool Rod)_, **Blaze Rod** _(Tool Rod)_, **Bone** _(Tool Rod)_, **End Rod** _(Tool Rod)_, **Fine Silk** _(Bowstring)_, **Fine Silk Cloth** _(Lining)_, **Flax** _(Binding)_, **Fluffy String** _(Binding)_, **Leather** _(Grip, Lining)_, **Netherrack** _(Main, Tool Rod)_, **Netherwood** _(Main, Tool Rod)_, **Sinew** _(Binding, Bowstring)_, **String** _(Binding)_, **Wooden** _(Main, Tool Rod)_, **Wool** _(Grip, Lining)_
 - ID: `silentgear:flexible`
 - Type: `silentgear:durability_trait`
 - Max Level: 5
@@ -405,8 +405,8 @@ Something may happen if you mine certain blocks with this
 - Max Level: 5
 - Cancels With: `silentgear:eroded`
 - Extra Info:
-  - Ranged Damage: -0.1667 * level * damage * value
   - Attack Damage: 0.1667 * level * damage * value
+  - Ranged Damage: -0.1667 * level * damage * value
 
 ### [Kitty Vision](https://github.com/SilentChaos512/Silent-Gear/tree/1.16.x/src/generated/resources/data/silentgear/silentgear_traits/kitty_vision.json)
 - Gives night vision on helmets and curios
@@ -444,7 +444,7 @@ Something may happen if you mine certain blocks with this
 ### [Lucky](https://github.com/SilentChaos512/Silent-Gear/tree/1.16.x/src/generated/resources/data/silentgear/silentgear_traits/lucky.json)
 - Adds luck when held (this is not Fortune)
 - Found On:
-  - Materials: **material.silentgear.fine_silk** _(Binding)_, **Lapis Lazuli** _(Tip Upgrade, Adornment)_
+  - Materials: **Fine Silk** _(Binding)_, **Lapis Lazuli** _(Tip Upgrade, Adornment)_
 - ID: `silentgear:lucky`
 - Type: `silentgear:attribute_trait`
 - Max Level: 7
@@ -542,8 +542,8 @@ Higher levels increase range
 - Max Level: 5
 - Cancels With: `silentgear:eroded`
 - Extra Info:
-  - Magic Damage: -0.15 * level * damage * value
   - Enchantability: 0.1 * level * damage * value
+  - Magic Damage: -0.15 * level * damage * value
 
 ### [Racker](https://github.com/SilentChaos512/Silent-Gear/tree/1.16.x/src/generated/resources/data/silentgear/silentgear_traits/racker.json)
 - Places netherrack at the cost of durability
@@ -811,3 +811,4 @@ When void damage is taken, the player is launched upward and given a levitation 
 - ID: `silentgear:nc_radiation_protection`
 - Type: `silentgear:nbt_trait`
 - Max Level: 5
+
