@@ -119,13 +119,13 @@ or
 
 ```json
 "main": {
-  "tag": "minecraft:iron_ingot"
+  "item": "minecraft:iron_ingot"
 }
 ```
 
 Tags should be preferred in most cases for maximum compatibility with other mods.
 
-Silent Gear also provides several ingredient types. The "exclusion ingredient" is sometimes useful when working when child materials:
+Silent Gear also provides several ingredient types. The "exclusion ingredient" (moving to Silent Lib in the near future, with type `silentlib:exclusion`) is sometimes useful when working when child materials:
 
 ```json
 "main": {
@@ -197,11 +197,11 @@ List of operations, in the order they are executed
 - MAX (maximum) - Raises the value to this if the value is lower (mainly used by harvest level stat)
 - MUL1 (multiply base) -  Multiplies the value computed from AVG and MAX (ignores other MUL1 operations)
 - MUL2 (multiply total) - Multiplies the total value (includes other MUL2 operations)
-- ADD (add/subtract) - Value is added to stat. This is done _after_ all other operations
+- ADD (add/subtract) - Value is added to stat. This is done _after_ all other operations. Tip for those not mathematically-inclined: adding a negative number is the same as subtracting.
 
 #### JSON
 
-Stats are serialized in a short of shorthand notation. The key is the stat ID and the value is the modifier. If the modifier is simply a number, then the **default operation** for that stat is used (usually AVG, or MAX for harvest level). If the value is an object, then it should contain a single key-value pair. The key is the operation (case insensitive) and the value is the modifier value (float).
+Stats are serialized in a sort of shorthand notation. The key is the stat ID (and sometimes a gear type) and the value is the modifier. If the modifier is simply a number, then the **default operation** for that stat is used (usually AVG, or MAX for harvest level). If the value is an object, then it should contain a single key-value pair. The key is the operation (case insensitive) and the value is the modifier value (float).
 
 Simple shorthand. This produces an AVG modifier with a value of 250 for the durability stat.
 
@@ -209,7 +209,7 @@ Simple shorthand. This produces an AVG modifier with a value of 250 for the dura
 "durability": 250
 ```
 
-This creates a MUL2 modifier with a value of 0.1 for melee damage. Multipliers are zero-based, so 0.1 multiples by 1.1. This modifier would be displayed as "x1.1".
+This creates a MUL2 modifier with a value of 0.1 for melee damage. Multipliers are zero-based, so 0.1 multiples by 1.1. This modifier would be displayed as "x1.1". A value of -0.2 would multiply by 0.8 and be shown as "x0.8"
 
 ```json
 "melee_damage": {
@@ -217,12 +217,21 @@ This creates a MUL2 modifier with a value of 0.1 for melee damage. Multipliers a
 }
 ```
 
+The keys for every stat modifier can also include a gear type in newer versions. These are entered as the stat ID and the gear type separated by a slash (`attack_speed/axe`, `enchantability/ranged_weapon`, etc.) If the gear type is omitted, the type is "all" (matches everything).
+
+This feature can be useful if you want to allow only certain types of armor to be crafted with a material, or to fine-tune stat values for particular gear types. _Just note that every modifier is displayed in the tooltip right now, so adding too many would create a huge tooltip window._
+
+```json
+"armor_durability/helmet": 25.0
+"armor/helmet": 2.0
+```
+
 ### Traits
 
 Traits, like stats, are also specified per part type. A material does not need to have traits for any part type in order to be craftable. Traits can optionally have conditions attached to them.
 
 Related pages:
-- Traits: https://github.com/SilentChaos512/Silent-Gear/wiki/Traits
+- Traits: https://github.com/SilentChaos512/Silent-Gear/wiki/Trait-List
 - Trait conditions: TODO
 
 ```json
