@@ -1,4 +1,4 @@
-Gear types are used to classify gear items for certain purposes. Example uses include assigning textures and blacklisting parts for gear crafting. There is a gear type for each item, but there are also broader categories so you do not need to list out everything single item. Mods can add additional gear types.
+Gear types are used to classify gear items for certain purposes. Example uses include assigning textures and blacklisting parts for gear crafting. There is a gear type for each item, but there are also broader categories so you do not need to list out every single item. Mods can add additional gear types.
 
 Gear type identifiers are like most others in Minecraft, but are **not namespaced** at time of writing (might change this later for consistency, but probably not). They allow just lowercase letters and underscores.
 
