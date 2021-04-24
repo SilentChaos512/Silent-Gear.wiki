@@ -4,7 +4,9 @@ Grades are one way of enhancing materials. Grades will apply a bonus multiplier 
 
 To check the grade on a material, view its stats in the tooltip (Ctrl key by default)
 
-**Possible grades:** E, D, C, B, A, S, SS, SSS
+**Possible grades:** E, D, C, B, A, S, SS, SSS, MAX
+
+_The MAX grade is only found in version 2.6.22 and higher_
 
 # How to Apply
 
@@ -30,6 +32,8 @@ Whether your lost your stuff in an unfortunate accident or you are a map/modpack
 
 ### With `/give`
 
+An item's grade is stored in its NBT, so graded items can be easily created with cheat commands. Note the NBT tag name is different in ancient versions. Modern versions use `SGear_Grade`.
+
 Something like this:
 
 1.14+: `/give @p <item>{SGear_Grade: "<grade>"} [count]`  
@@ -39,7 +43,7 @@ Where `<grade>` is replaced by the grade level (keep the quotes, not the bracket
 
 Here's a more specific example:
 
-1.14+: `/give @p minecraft:diamond{SGear_Grade: "SSS"} 64`  
-1.12.2: `/give @p minecraft:diamond 64 0 {silentgear_grade: "SSS"}`
+1.14+: `/give @p minecraft:diamond{SGear_Grade: "MAX"} 64`  
+1.12.2: `/give @p minecraft:diamond 64 0 {silentgear_grade: "MAX"}`
 
-This gives a stack of SSS grade diamonds. This will of course "work" on any item, but it's only *useful* for material items.
+This gives a stack of MAX grade diamonds. This will of course "work" on any item, but it's only *useful* for material items.
