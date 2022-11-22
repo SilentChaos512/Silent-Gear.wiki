@@ -18,9 +18,9 @@ Most tools require only a **tool head** and a **tool rod** to function, but supp
 Like harvest tools, these require a head (blade, etc.) and a rod to function. Upgrade support is also very similar to harvest tools.
 
 - **Dagger** - Low damage, very high attack speed. Reduces the invincibility time of the target.
-- **Katana** - Slightly faster and weaker than swords.
+- **Katana** - Slightly slower but stronger than swords. ~~In earlier versions, they are faster and weaker.~~
 - **Knife** - Similar to daggers. Has higher durability, but less damage and speed.
-- **Machete** - Slightly slower and stronger than swords. Can chop wood like an axe, but slower. Can clear small areas of plants, similar to sickles, but with a smaller area of effect.
+- **Machete** - Slightly faster and weaker than swords (~~slower but stronger in earlier versions~~). Can chop wood like an axe, but slower. Can clear small areas of plants, similar to sickles, but with a smaller area of effect.
 - **Spear** - Weaker than swords, but has a longer attack reach.
 - **Sword** - Just like vanilla swords, with similar damage and speed.
 
