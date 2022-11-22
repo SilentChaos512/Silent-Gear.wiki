@@ -28,7 +28,7 @@ Repair kits can **use partial units of material**. For example, if it only takes
 
 ### Emptying Repair Kits
 
-If for some reason you wish to **empty a repair kit**, just craft it with a stick. All stored materials will be deleted and you get an empty repair kit back.
+If for some reason you wish to **empty a repair kit**, just craft it with a stick. All stored materials will be deleted and you get an empty repair kit back. The stored materials are **not** returned.
 
 ## Repair Kit Configs
 
