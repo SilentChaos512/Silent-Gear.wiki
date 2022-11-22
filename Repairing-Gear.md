@@ -26,6 +26,8 @@ Craft a filled repair kit with a gear item to repair it. You can also **add addi
 
 Repair kits can **use partial units of material**. For example, if it only takes half an ingot to repair an item, the other half is left in the repair kit. Any extra materials added into the crafting grid during repairs will be completely consumed instead, even if they exceed the item's durability.
 
+### Emptying Repair Kits
+
 If for some reason you wish to **empty a repair kit**, just craft it with a stick. All stored materials will be deleted and you get an empty repair kit back.
 
 ## Repair Kit Configs
