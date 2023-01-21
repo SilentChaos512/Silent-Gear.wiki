@@ -62,6 +62,8 @@ When applied to a gear item, this will randomize its parts, with the main parts 
 
 ## `set_parts`
 
+**This format applies only to the updated function in version 3.2.0 for Minecraft 1.19.2**
+
 Allows specific parts to be set on a gear item. You can set the materials, as well as modifiers such as grade and starcharged. Remember that grades only apply to materials on main parts.
 
 ### Format
