@@ -2,7 +2,7 @@ Welcome to the Silent-Gear wiki! Below are **two sections**, one with pages that
 
 # For Players
 
-* [Starter Guide](https://github.com/SilentChaos512/Silent-Gear/wiki/Starter-Guide) - An incomplete walkthrough, but it will get you started and answer some common questions
+* Starter Guide [(Silent Gear 4)](https://github.com/SilentChaos512/Silent-Gear/wiki/Starter-Guide-(Silent-Gear-4))/[(Silent Gear 3)](https://github.com/SilentChaos512/Silent-Gear/wiki/Starter-Guide) - An incomplete walkthrough, but it will get you started and answer some common questions
 * [Blueprint Package](https://github.com/SilentChaos512/Silent-Gear/wiki/Blueprint-Package) - You may have spawned with this
 * [Gear Classes](https://github.com/SilentChaos512/Silent-Gear/wiki/Gear-Classes) - Descriptions of most gear items which can be crafted
 * [Parts](https://github.com/SilentChaos512/Silent-Gear/wiki/Parts) - A list of part types and their purposes
