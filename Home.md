@@ -10,7 +10,9 @@ Welcome to the Silent-Gear wiki! Below are **two sections**, one with pages that
 * [Synergy](https://github.com/SilentChaos512/Silent-Gear/wiki/Synergy) - Mixing materials for additional bonuses _(OUTDATED, but still useful)_
 * [Grades](https://github.com/SilentChaos512/Silent-Gear/wiki/Grades) - Grading and the material grader (formerly "part analyzer")
 * [Stats](https://github.com/SilentChaos512/Silent-Gear/wiki/Stats) - I recommend players at least skim over the list of stats
-* [Traits](https://github.com/SilentChaos512/Silent-Gear/wiki/Trait-List) - A list of traits, those things that many materials have
+* Traits- A list of traits, those things that many materials have
+  * [1.21.x (Silent Gear only)](https://github.com/SilentChaos512/Silent-Gear/wiki/Traits-(1.21.x))
+  * [Pre-1.21](https://github.com/SilentChaos512/Silent-Gear/wiki/Trait-List)
   * [Extended Trait List](https://github.com/SilentChaos512/Silent-Gear/wiki/Trait-List-with-Add-ons) - Generated with several add-on mods installed. May not be updated as regularly as the main list.
 * [Blueprint Book](https://github.com/SilentChaos512/Silent-Gear/wiki/Blueprint-Book) - Efficient storage for blueprints
 * [Commands](https://github.com/SilentChaos512/Silent-Gear/wiki/Commands) - List of available commands _(BADLY OUTDATED!)_
