@@ -8,8 +8,6 @@ See also: [Part Types](https://github.com/SilentChaos512/Silent-Gear/wiki/Part-T
 
 ## Examples
 
-> An example is worth a thousand words - Some intellectual
-
 Data packs are a vanilla Minecraft feature, so there is plenty of information and tutorials online. These examples should be more than enough to get you started, assuming you already know the basics of data packs from vanilla.
 
 ### Complete Data Pack
