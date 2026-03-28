@@ -1,3 +1,7 @@
+## Outdated Page!
+
+**This information applies to Minecraft versions 1.16.x to 1.20.x!**
+
 ## Introduction
 
 Materials are used to craft compound parts. Data packs should prefer to define materials instead of parts. Unlike parts, a single material can be used to craft multiple types of parts. For example, string can be used to make both bindings and bowstrings.
