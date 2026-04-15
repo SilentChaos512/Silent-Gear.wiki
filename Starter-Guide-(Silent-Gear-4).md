@@ -189,12 +189,14 @@ Materials are things that can be used to craft gear parts, which in turn are use
 
 This question cannot be properly answered in a wiki, considering the data-driven nature of the mod. Other mods, data packs, and mod packs can all add or modify materials.
 
+### Material Book
+
+A new item in recent versions (Silent Gear 4.1+). It is an in-game guide that details all loaded materials, even those from data packs. This is likely the quickest and easiest way to answer the question of what materials are available. If you did not spawn with one, they are fairly easy to craft.
+
 ### Spreadsheet Dump Command
 
-The best solution right now is the use the `/sgear_mats dump` command. This should be done on a singleplayer world with cheats enabled. The resulting TSV file can be imported into any spreadsheet program (Google Sheets, LibreOffice Calc, Excel, etc.) Clicking the path of the file in chat will attempt to open it.
+The previous best solution is the use the `/sgear_mats dump` command. This should be done on a singleplayer world with cheats enabled. The resulting TSV file can be imported into any spreadsheet program (Google Sheets, LibreOffice Calc, Excel, etc.) Clicking the path of the file in chat will attempt to open it.
 
 ### In JEI
 
-The easiest method is to search for "#material" in JEI (note the "#", which means "search in tooltip"). The results should be all items that can serve as a material.
-
-Normally, you cannot search the full material tooltip because it is collapsed. If you enable JEI's `search.SearchAdvancedTooltips` options, you will be able to search for some additional things, like categories and trait names. You can also hold the keys to expand the tooltip (Ctrl + Shift by default) while the world is loading to make the full tooltip searchable.
+In newer version, you can search JEI for "material" or a material category ("metal", "gem", etc.) to bring up materials. It may bring up other items as well however, so pay attention to the item tooltips.
