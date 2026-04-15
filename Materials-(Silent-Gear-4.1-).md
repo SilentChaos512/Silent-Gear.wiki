@@ -24,4 +24,19 @@ Material data files:
 
 # Specification
 
-TODO
+This is an outline of the JSON format. Many items are described in greater detail below.
+
+- `type` (string) - The material type, which is typically `silentgear:simple`
+- `parent` (string) - The parent for the material, which can be `silentgear:empty` if it has no parent. Most materials have no parent.
+- `crafting` (object) - An object containing crafting-related properties of the material
+  - `can_salvage` (boolean) - Indicates whether or not the material can be salvaged
+  - `categories` (list) - A list of **material categories** the material falls into (empty lists are highly discouraged)
+  - `gear_type_blacklist` (list) - A list of gear types the material is not allowed to be used in (may be empty)
+  - `ingredient` (ingredient string/object) - An ingredient (exactly like what is used in recipes) to match items to the material
+  - `part_substitutes` (object) - A map of part type -> ingredient that allows items to be substituted as parts made of this material for crafting purposes.
+- `display` (object) - Contains visual properties of the material
+  - `color` (string) - A color for the material, specified as a Silent Lib Color, which allows common CSS color names and an RGB hex format (e.g. "#FFDC143C")
+  - `equippable` (object, MC 1.21.11+ only) - An Equippable data component to attach to armor, which sets the visual properties of armor.
+  - `main_texture_type` (string) - A basic texture for parts made of this material (can be either "HIGH_CONTRAST" or "LOW_CONTRAST").
+  - `name` (text component object) - The name of the material displayed in game. Built-in materials use translated text, while data packs will typically use literal text.
+  - `name_prefix` (text component object) - An optional name prefix (may be `""` if no prefix is needed). Prefixes are rarely needed.
