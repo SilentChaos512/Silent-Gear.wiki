@@ -26,7 +26,7 @@ Pages useful for anyone creating a mod, mod pack, or data pack. Remember to **ch
 
 * [Gear Types](https://github.com/SilentChaos512/Silent-Gear/wiki/Gear-Types)
 * [Part Types](https://github.com/SilentChaos512/Silent-Gear/wiki/Part-Types)
-* [Materials](https://github.com/SilentChaos512/Silent-Gear/wiki/Materials) - Custom materials (Minecraft 1.15.2 and up)
+* Materials [1.21.1 and up](https://github.com/SilentChaos512/Silent-Gear/wiki/Materials-(1.21-and-up)) | [1.16.x-1.20.x](https://github.com/SilentChaos512/Silent-Gear/wiki/Materials-(1.16-to-1.20))
     * [~Old page on gear parts~](https://github.com/SilentChaos512/Silent-Gear/wiki/Gear-Parts) - Add new parts which can be used to craft tools and armor _(Minecraft 1.14.4 and 1.15.2 only)_
     * [~Even older Page for 1.12.2~](https://github.com/SilentChaos512/Silent-Gear/wiki/User-Defined-Materials-(Custom-Parts)) - _Why you do this to yourself?_
 * [Recipes and Ingredients](https://github.com/SilentChaos512/Silent-Gear/wiki/Recipes-and-Ingredients) - Change recipes, use materials in recipes, etc.
