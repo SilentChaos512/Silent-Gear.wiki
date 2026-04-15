@@ -40,3 +40,5 @@ This is an outline of the JSON format. Many items are described in greater detai
   - `main_texture_type` (string) - A basic texture for parts made of this material (can be either "HIGH_CONTRAST" or "LOW_CONTRAST").
   - `name` (text component object) - The name of the material displayed in game. Built-in materials use translated text, while data packs will typically use literal text.
   - `name_prefix` (text component object) - An optional name prefix (may be `""` if no prefix is needed). Prefixes are rarely needed.
+- `properties` (object) - A map of part type -> property map (property maps may be empty, but must exist for all supported part types)
+  - `<part_type_id> (object) - map of property -> property value
