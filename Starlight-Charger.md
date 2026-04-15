@@ -1,16 +1,14 @@
 # Introduction
 
-Much like the supercharger from Silent's Gems, the starlight charger can enhance materials substantially by applying the Star Charged enchantment to them. It also requires a pseudo multi-block structure with four pillars, just like the supercharger, but only cares about the caps of the pillars.
+The starlight charger can enhance materials substantially by applying the Star Charged enhancement to them. It also requires a pseudo multi-block structure with four pillars, but only cares about the caps of the pillars.
 
 ## Charge
 
 The starlight charger gains energy during the nighttime, but only when exposed to the sky. The stored charge is used when charging a material. The amount of charge used depends on the charge tier (determined by the catalyst and pillar caps) and the tier of the material.
 
-## Chargeability Stat
+## Chargeability
 
-Chargeability ("charge-ability", like enchantability) is a _stat_ that determines how well a material **responds to supercharging**. How exactly this affects different stats varies, but most multiply the enchantment level by chargeability and do something with that. Some stats will ignore chargeability. Some stats (like durability and armor durability) have exponential increases.
-
-The old chargeability stat from Silent's Gems is still respected by the starlight charger in 1.16.x. A new chargeability stat has been added to Silent Gear and will replace the Gems one completely in 1.17.
+Chargeability ("charge-ability", like enchantability) is a gear property (stat) that determines how well a material **responds to supercharging**. How exactly this affects different properties varies, but most multiply the starcharged level by chargeability and do something with that. Some properties will ignore chargeability. Some properties (like durability and armor durability) have exponential increases.
 
 ## Catalysts
 
@@ -26,11 +24,11 @@ Refer to the Minecraft wiki if you are not familiar with tags: https://minecraft
 
 ## Implementation Details
 
-Charging is done through an **enchantment** (mostly for the glow effect), which you can only get through the charger block/structure. The enchantment has no effect on anything but materials for main parts. It is _not transferred to crafted gear_ and has no effect on them, but the enchantment levels and other data on each part is saved in NBT (for stat recalculations, which Silent Gear does occasionally).
+Charging adds a **material modifier** to the item (or an enchantment in earlier versions of the mod), which you can only get through the charger block/structure. It is _not transferred to crafted gear_ and has no effect on them, but the materials used to craft gear parts save their original item data for property recalculations, which Silent Gear does occasionally.
 
 ### Enchanted Books
 
-Enchanted books with Star Changed are meant to be unobtainable. You will sometimes find these in some mod packs. The reason for that is unknown, but is likely the fault of some mod. **Star Charged enchanted books cannot be used for anything!**
+In earlier versions of Minecraft, you may encounter enchanted books with a "Star Charged" enchantment on them. These are not meant to be obtained and have no use.
 
 # Setup
 
