@@ -183,4 +183,187 @@ I will add more information to this section once the code is more fleshed out, a
 
 ### `main_texture_type`
 
-TODO
+Sets one of two texture types to be used for the main part, either "high_contrast" or "low_contrast". The low contrast texture has a flatter/duller appearance suitable for stone or wood, while the high contrast texture has darker shading and a highlight layer which makes the final gear item appear more shiny/metallic.
+
+This may be changed or removed in future versions when custom textures are possible again.
+
+### `name`
+
+The displayed name of the material, which may become part of the final gear item's name. Built-in materials use translatable text that references the language files, while data packs may prefer to simply use literal text.
+
+Translatable text:
+
+```json
+"name": {
+  "translate": "material.silentgear.diamond"
+},
+```
+
+or literal text:
+
+```json
+"name": {
+  "text": "My Material"
+},
+```
+
+### `name_prefix`
+
+An optional name prefix which will be added to the beginning of the final gear item's name. This will typically be left empty, like this:
+
+```json
+"name_prefix": ""
+```
+
+or you can add a prefix text component use the same format as `"name"` for special materials:
+
+```json
+"name_prefix": {
+  "translate": "material.silentgear.netherite"
+}
+```
+
+## `properties`
+
+A map of property maps which make up the real meat of the file. You can support as many part types as you want. Supported part types must be present in this map, but they need not contain any properties. The exception is `silentgear:main` parts, which must have either non-zero `durability` or `armor_durability` to be usable for crafting.
+
+For each property, you can also add a "property/gear_type" key to override the property on specific gear types. This is frequently used to set armor protection values and sometimes used to set the attack speed of axes and hoes independently to match vanilla items.
+
+Here is a trimmed down version of the [iron material JSON](https://github.com/SilentChaos512/Silent-Gear/blob/26.1.x/src/generated/resources/data/silentgear/silentgear_materials/iron.json) as an example:
+
+```json
+"properties": {
+  "silentgear:main": {
+    "armor": 15.0,
+    "armor/boots": 2.0,
+    "armor/chestplate": 6.0,
+    "armor/helmet": 2.0,
+    "armor/leggings": 5.0,
+    "armor_durability": 15.0,
+    "attack_damage": 2.0,
+    "attack_speed": 0.0,
+    "attack_speed/axe": -0.1,
+    "attack_speed/hoe": 0.0,
+    "charging_value": 0.7,
+    "draw_speed": 0.1,
+    "durability": 250.0,
+    "enchantment_value": 14.0,
+    "harvest_speed": 6.0,
+    "harvest_tier": {
+      "incorrect_blocks_for_tool": "silentgear:incorrect_for_iron_tools",
+      "level_hint": "2",
+      "name": "iron"
+    },
+    "magic_armor": 6.0,
+    "magic_damage": 1.0,
+    "projectile_accuracy": 1.1,
+    "projectile_speed": 1.0,
+    "ranged_damage": 1.0,
+    "rarity": 20.0,
+    "traits": [
+      {
+        "conditions": [],
+        "level": 3,
+        "trait": "silentgear:malleable"
+      }
+    ]
+  },
+  "silentgear:rod": {
+    ...
+  },
+  "silentgear:tip": {
+    ...
+  }
+}
+```
+
+It is worth noting that while most properties are numerical, a property can be literally anything as long as a property is registered by either Silent Gear or another mod.
+
+### Number properties
+
+Encoding as either a real number (floating point) or a number with an operation. Examples:
+
+A simple value (operation implied to be "AVERAGE", alias "AVG")
+
+```json
+"armor": "15.0"
+```
+
+or...
+
+```json
+"draw_speed": {
+  "operation": "ADD",
+  "value": 0.2
+},
+```
+
+which creates a +0.2 modifier, adding to the final property value on the gear item.
+
+### Boolean properties
+
+Represents a boolean value, either `true` or `false`. The only current example is the `silentgear:additive` property, which marks a material as only being usable for alloying and not direct gear crafting. The additive property defaults to false, so you do not need to add it to your JSON files unless you are making materials that only allow alloying (like redstone as a main part).
+
+```json
+"additive": true
+```
+
+### Harvest Tier property
+
+Encodes harvestability information into an object. It requires a string `name` and a block tag `incorrect_blocks_for_tool` which contains the blocks the material cannot mine. An optional `level_hint` string can be included to help players identify where the harvest tier falls in progression.
+
+- `name` (string) - A literal string displayed in the tooltip to name the harvest tier
+- `level_hint` (optional, string) - Gives the player a hint about the harvest tier. Displayed next to `name` in the tooltip. This has no actual effect on the harvest tier itself and is simply to make progression more obvious. All built-in materials display numerical values like "0" or "1.5", where "0" is wood and "4" is netherite.
+- `incorrect_blocks_for_tool` (string, block tag identifier without a leading "#") - The actual block tag that determines what this harvest tier can mine or not mine. This must be an existing **block tag**. You can create your own tags, or use one of the `incorrect_for_...` tags already defined by Silent Gear [here](https://github.com/SilentChaos512/Silent-Gear/tree/26.1.x/src/generated/resources/data/silentgear/tags/block).
+
+Example:
+
+```json
+"harvest_tier": {
+  "incorrect_blocks_for_tool": "silentgear:incorrect_for_iron_tools",
+  "level_hint": "2",
+  "name": "iron"
+}
+```
+
+### Trait List properties
+
+A list of trait instances, containing trait ID, level, and conditions. Encoded as a JSON array. Example taken from crimson steel:
+
+```json
+"traits": [
+  {
+    "conditions": [],
+    "level": 5,
+    "trait": "silentgear:malleable"
+  },
+  {
+    "conditions": [],
+    "level": 3,
+    "trait": "silentgear:hard"
+  },
+  {
+    "conditions": [
+      {
+        "type": "silentgear:or",
+        "values": [
+          {
+            "type": "silentgear:material_count",
+            "count": 3
+          },
+          {
+            "type": "silentgear:material_ratio",
+            "ratio": 0.33
+          }
+        ]
+      }
+    ],
+    "level": 1,
+    "trait": "silentgear:flame_ward"
+  }
+]
+```
+
+### Other Properties
+
+At the time of writing there are two additional properties, "kinetic weapon" and "swing animation" which I will not detail. These primarily exist for spears and currently have values calculated at runtime from other gear properties for all materials. You do not need to set these properties for spears to be craftable and usable.
