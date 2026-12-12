@@ -2,7 +2,7 @@
 
 Silent Gear allows additional tool/armor materials to be defined with JSON files. Place the files in `config/silentchaos512/silentgear/materials`. The file name must be in the form `type_name.json`, where `type` is the part type (main, rod, tip, bowstring, etc.) and `name` is your choice, but try to _make it unique so it does not override another part_.
 
-If you add a file with the same name as an existing material (main_iron.json, for example), you can override properties of the material. You only need to include the data you want to change when overriding. Also see the [material overrides page](https://github.com/SilentChaos512/Silent-Gear/wiki/Material-Overrides).
+If you add a file with the same name as an existing material (main_iron.json, for example), you can override properties of the material. You only need to include the data you want to change when overriding. Also see the material overrides page _(no longer exists)_.
 
 **Updated for 0.4.2 on Minecraft 1.12.2.** If something seems off, go bug me on my **Discord server** (https://discord.gg/gh84eWK).
 
@@ -191,4 +191,4 @@ tip_dirt.json
 
 Other part types will be more or less identical, so I won't give specific examples. Check the link under the "Where are the files?" section near the top if you need something more specific. Otherwise, just change the `type` field to the appropriate type, like "grip" or "binding".
 
-**Note:** As of 0.2.0, there are no binding materials defined by the mod. They can only be added as custom parts. If you want to require bindings in tool recipes, see the [equipment overrides](https://github.com/SilentChaos512/Silent-Gear/wiki/Equipment-Overrides) page.
+**Note:** As of 0.2.0, there are no binding materials defined by the mod. They can only be added as custom parts. If you want to require bindings in tool recipes, see the equipment overrides _(page no longer exists)_ page.
